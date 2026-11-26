@@ -332,11 +332,11 @@ SOFTWARE.
 
 </style>
 <style data-embedded>
-/* Ambitious Entrepreneurship deck runtime styles. Updated: 2026-11-08. Status: ready.
+/* Ambitious Entrepreneurship deck runtime styles. Updated: 2026-11-26. Status: ready.
    Owned by the course-design skill. Link after fonts.css and tokens.css and
    before archetypes.css. Decks link this file and never copy it.
    Sections: 1 stage, 2 slide frame, 3 generated chrome, 4 type roles,
-   5 components, 6 builds and motion, 7 print, 8 presenter view.
+   5 components, 6 builds and motion, 7 print, 8 presenter view, 9 jump.
    Rules: nothing on a slide under 24 px, text at least 4.5:1, blue marks the
    subject, grey marks context, red only the one key number and OPEN. */
 
@@ -907,7 +907,7 @@ html.is-print:not(.show-all) .slide [data-hold] { display: none !important; }
   .slide { contain: size; }
   .slide [data-step] { opacity: 1 !important; visibility: visible !important; }
   html:not(.show-all) .slide[data-hold], html:not(.show-all) .slide [data-hold] { display: none !important; }
-  .presenter-bar, .presenter-notes { display: none !important; }
+  .presenter-bar, .presenter-notes, .jump, .deck-guest { display: none !important; }
 }
 
 /* ---------- 8. Presenter view (?presenter, opened with P) ---------- */
@@ -917,24 +917,99 @@ html.is-presenter .slide.is-current { display: flex; }
 html.is-presenter .slide.is-next { display: flex; left: auto; right: 32px; transform-origin: 100% 0; transform: scale(var(--p-next, 0.25)); }
 .presenter-bar { position: fixed; left: 32px; right: 32px; top: 24px; display: flex; gap: 40px; align-items: baseline; font-size: 28px; }
 .presenter-bar b { font-family: var(--font-mono); font-weight: 600; }
+.presenter-bar .p-count, .presenter-bar .p-time { flex: none; white-space: nowrap; }
 .presenter-notes { position: fixed; right: 32px; bottom: 32px; top: var(--p-notes-top, 400px); width: var(--p-notes-w, 600px); overflow: auto; font-size: 26px; line-height: 1.45; padding: 24px 28px; border-radius: 12px; background: hsl(220 16% 14%); }
 .presenter-notes:empty::before { content: "No notes on this slide."; color: hsl(220 10% 60%); }
+.presenter-bar .p-back { margin-left: auto; white-space: nowrap; color: var(--marker); font-weight: 600; }
+.presenter-bar .p-back:empty { display: none; }
 
-/* Break clock (2026-11-08). A break slide's countdown with minus and plus
-   buttons and the time the room is back, built by deck.js from
-   <div class="break-clock" data-break="15" data-back="Back at #">. Buttons and
-   the end time are room-only, a break slide is held back from the PDF anyway. */
-.break-clock { display: grid; justify-items: start; gap: 28px; margin-top: 48px; }
-.break-clock .brk-row { display: flex; align-items: center; gap: 28px; }
-.break-clock .timer { font-size: 168px; padding: 20px 64px; border-width: 5px; gap: 28px; }
-.brk-step { width: 88px; height: 88px; border-radius: 50%; border: 3px solid currentColor; background: transparent; color: inherit; cursor: pointer; position: relative; opacity: 0.55; transition: opacity 0.15s; }
+/* ---------- 9. Jump to any slide (G, R back; deck.js) ----------
+   The search panel opens in the window where G was pressed, so in the presenter
+   view the room never sees it. A slide of another deck opens as a guest frame
+   over this one, so full screen stays on. Screen pixels, not slide pixels. */
+.jump { position: fixed; inset: 0; z-index: 3000; display: flex; justify-content: center; align-items: flex-start; padding: 7vh 24px 0; background: hsl(220 16% 6% / 0.55); font-family: var(--font-sans); }
+.jump[hidden] { display: none; }
+.jump-box { width: min(1180px, 100%); max-height: 86vh; display: flex; flex-direction: column; overflow: hidden; border-radius: 16px; background: var(--background); color: var(--foreground); box-shadow: 0 24px 80px hsl(220 30% 4% / 0.5); }
+.jump-input { box-sizing: border-box; width: 100%; margin: 0; padding: 26px 32px; border: 0; border-bottom: 1px solid var(--border); outline: none; font: 500 34px/1.2 var(--font-sans); color: var(--foreground); background: transparent; }
+.jump-input::placeholder { color: var(--muted-foreground); }
+.jump-input::-webkit-search-cancel-button { display: none; }
+.jump-list { list-style: none; margin: 0; padding: 6px 0; overflow: auto; }
+.jump-list:empty { display: none; }
+.jump-hit { display: grid; grid-template-columns: 76px 64px 1fr; column-gap: 18px; row-gap: 2px; align-items: baseline; padding: 12px 32px; cursor: pointer; }
+.jump-hit:hover { background: var(--muted); }
+.jump-hit.is-sel { background: var(--primary-tint); box-shadow: inset 6px 0 0 var(--primary); }
+.jump-mod { font: 600 22px var(--font-mono); color: var(--primary); }
+.jump-n { font: 600 24px var(--font-mono); color: var(--muted-foreground); text-align: right; }
+.jump-t { font-size: 27px; font-weight: 600; line-height: 1.25; }
+.jump-meta { grid-column: 3; font-size: 19px; line-height: 1.35; color: var(--muted-foreground); }
+.jump-tag { display: inline-block; margin-left: 8px; padding: 1px 10px; border-radius: 999px; font: 600 16px/1.5 var(--font-sans); font-style: normal; vertical-align: 3px; background: var(--sticky); color: var(--foreground); }
+.jump-tag.is-here { background: var(--context); color: var(--context-foreground); }
+.jump-note { display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 14px 32px 18px; border-top: 1px solid var(--border); font-size: 19px; line-height: 1.4; color: var(--muted-foreground); }
+.jump-note:empty { display: none; }
+.deck-guest { position: fixed; inset: 0; z-index: 2000; width: 100%; height: 100%; border: 0; background: hsl(220 16% 6%); }
+
+/* Break (2026-11-12): end time first, a small editable countdown below.
+   The quiet, thirty-second SVG loop is specific to a break, at Bastian's
+   request; teaching slides keep the usual no-decorative-loops rule. */
+.break-copy { width: 940px; position: relative; z-index: 1; }
+.break-clock { display: grid; justify-items: start; gap: 36px; margin-top: 30px; }
+.break-clock .brk-back { margin: 0; font-size: 80px; line-height: 1.15; font-weight: 700; letter-spacing: -0.035em; }
+.brk-back-prefix { display: block; }
+.break-clock .brk-time { font-size: 184px; font-weight: 800; line-height: 1.2; letter-spacing: -0.055em; font-variant-numeric: tabular-nums; color: var(--marker); }
+.break-clock .brk-row { display: flex; align-items: center; gap: 18px; }
+.brk-caption { font-size: 30px; font-weight: 500; margin-right: 6px; }
+.break-clock .timer { font-family: var(--font-mono); font-size: 42px; font-weight: 500; line-height: 1; padding: 14px 22px; border-width: 2px; border-radius: 14px; gap: 12px; background: transparent; }
+.brk-step { width: 48px; height: 48px; border-radius: 50%; border: 2px solid currentColor; background: transparent; color: inherit; cursor: pointer; position: relative; opacity: 0.75; transition: opacity 0.15s; }
 .brk-step:hover, .brk-step:focus-visible { opacity: 1; }
-.brk-step::before, .brk-plus::after { content: ""; position: absolute; left: 50%; top: 50%; width: 36px; height: 5px; margin: -2.5px 0 0 -18px; border-radius: 3px; background: currentColor; }
+.brk-step:focus-visible, .break-clock .timer:focus-visible { outline: 3px solid var(--marker); outline-offset: 6px; }
+.brk-step::before, .brk-plus::after { content: ""; position: absolute; left: 50%; top: 50%; width: 20px; height: 3px; margin: -1.5px 0 0 -10px; border-radius: 3px; background: currentColor; }
 .brk-plus::after { transform: rotate(90deg); }
-.break-clock .brk-back { margin: 0; font-size: 56px; font-weight: 700; letter-spacing: -0.01em; }
 [data-archetype="closing"] .break-clock .timer { border-color: var(--primary-foreground); color: var(--primary-foreground); }
 [data-archetype="closing"] .break-clock .timer.is-running { background: var(--primary-foreground); color: var(--primary); }
-[data-archetype="closing"][data-variant="break"] .statement { font-size: 120px; }
+[data-archetype="closing"][data-variant="break"] .statement { font-size: 40px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; }
+[data-archetype="closing"][data-variant="break"] .signoff { margin-top: 64px; font-size: 32px; line-height: 1.4; max-width: 900px; }
+.break-art { position: absolute; width: 680px; height: 680px; right: 100px; top: 174px; pointer-events: none; }
+.break-art svg { width: 100%; height: 100%; overflow: visible; }
+.brk-halo { fill: hsl(0 0% 100% / 0.035); stroke: hsl(0 0% 100% / 0.14); }
+.brk-orbit { stroke: hsl(0 0% 100% / 0.22); }
+.brk-morph { fill: hsl(0 0% 100% / 0.08); animation: brk-form 30s ease-in-out infinite, brk-flight 30s ease-in-out infinite; }
+.brk-scene { opacity: 0; }
+.brk-coffee { opacity: 1; animation: brk-coffee 30s ease-in-out infinite; }
+.brk-rocket { animation: brk-rocket 30s ease-in-out infinite, brk-flight 30s ease-in-out infinite; }
+.brk-apple { animation: brk-apple 30s ease-in-out infinite; }
+.brk-water { animation: brk-water 30s ease-in-out infinite; }
+.brk-chat { animation: brk-chat 30s ease-in-out infinite; }
+.brk-steam { stroke: var(--marker); animation: brk-steam 3s ease-in-out infinite; }
+.brk-saucer { stroke-width: 5; }
+.brk-window, .brk-leaf, .brk-flame, .brk-drop { fill: var(--marker); stroke: var(--marker); }
+.brk-flame { transform-origin: 300px 428px; animation: brk-flame 0.9s ease-in-out infinite alternate; }
+.brk-water-level { fill: var(--marker); transform-origin: 300px 409px; animation: brk-empty 30s ease-in-out infinite; }
+.brk-drop { animation: brk-drop 30s ease-in-out infinite; }
+.brk-words { stroke: var(--marker); }
+.brk-word-one, .brk-word-two, .brk-word-three { stroke-dasharray: 150; stroke-dashoffset: 150; animation: brk-words 30s ease-in-out infinite; }
+.brk-word-two { animation-delay: 0.7s; }
+.brk-word-three { animation-delay: 1.4s; }
+.break-art * { animation-play-state: paused; }
+.slide.is-current .break-art * { animation-play-state: running; }
+@keyframes brk-form {
+  0%, 14%, 100% { d: path("M300 240 C340 240 380 240 420 240 C419 267 418 296 414 320 C410 351 398 378 380 392 C361 406 331 410 300 410 C269 410 239 406 220 392 C202 378 190 351 186 320 C182 296 181 267 180 240 C220 240 260 240 300 240Z"); }
+  20%, 34% { d: path("M300 130 C321 147 342 190 350 220 C359 257 362 302 360 340 C360 369 353 400 343 420 C331 414 315 405 300 405 C285 405 269 414 257 420 C247 400 240 369 240 340 C238 302 241 257 250 220 C258 190 279 147 300 130Z"); }
+  40%, 47% { d: path("M300 240 C329 218 367 214 390 230 C413 247 425 282 420 310 C418 349 403 387 380 408 C356 431 324 418 300 415 C276 418 244 431 220 408 C197 387 182 349 180 310 C175 282 187 247 210 230 C233 214 271 218 300 240Z"); }
+  51%, 54% { d: path("M300 240 C329 218 367 214 390 230 C349 237 352 297 390 310 C378 347 403 387 380 408 C356 431 324 418 300 415 C276 418 244 431 220 408 C197 387 182 349 180 310 C175 282 187 247 210 230 C233 214 271 218 300 240Z"); }
+  60%, 74% { d: path("M300 205 C335 205 370 205 405 205 C400 239 395 277 390 310 C383 353 377 392 370 420 C347 422 324 422 300 422 C276 422 253 422 230 420 C223 392 217 353 210 310 C205 277 200 239 195 205 C230 205 265 205 300 205Z"); }
+  80%, 94% { d: path("M300 205 C348 202 407 200 430 220 C449 235 455 265 450 290 C447 324 434 344 410 355 C385 367 341 370 300 370 C267 372 233 410 210 420 C221 399 225 378 208 365 C169 355 149 286 160 250 C171 210 240 202 300 205Z"); }
+}
+@keyframes brk-coffee { 0%, 14%, 100% { opacity: 1; } 18%, 96% { opacity: 0; } }
+@keyframes brk-rocket { 0%, 16%, 38%, 100% { opacity: 0; } 20%, 34% { opacity: 1; } }
+@keyframes brk-apple { 0%, 36%, 58%, 100% { opacity: 0; } 40%, 54% { opacity: 1; } }
+@keyframes brk-water { 0%, 56%, 78%, 100% { opacity: 0; } 60%, 74% { opacity: 1; } }
+@keyframes brk-chat { 0%, 76%, 98%, 100% { opacity: 0; } 80%, 94% { opacity: 1; } }
+@keyframes brk-flight { 0%, 20%, 40%, 100% { transform: translateY(0); } 34% { transform: translateY(-32px); } }
+@keyframes brk-steam { 0%, 100% { transform: translateY(6px); opacity: 0.55; } 50% { transform: translateY(-10px); opacity: 1; } }
+@keyframes brk-flame { from { transform: scaleY(0.8); } to { transform: scaleY(1.12); } }
+@keyframes brk-empty { 0%, 60%, 100% { transform: scaleY(1); } 73%, 78% { transform: scaleY(0.06); } }
+@keyframes brk-drop { 0%, 60%, 74%, 100% { opacity: 0; transform: translateY(0); } 63% { opacity: 1; } 69% { opacity: 0; transform: translateY(65px); } }
+@keyframes brk-words { 0%, 80%, 100% { stroke-dashoffset: 150; } 85%, 94% { stroke-dashoffset: 0; } }
 
 </style>
 <style data-embedded>
@@ -4303,7 +4378,7 @@ window.AEAnchors["build-measure-learn"] = {
 
 </script>
 <script data-embedded>
-/* Ambitious Entrepreneurship deck runtime. Updated: 2026-11-11. Status: ready.
+/* Ambitious Entrepreneurship deck runtime. Updated: 2026-11-26. Status: ready.
    Owned by the course-design skill. One classic script, no modules and no
    fetch, so a deck also runs from file://. Load it at the end of <body>.
 
@@ -4324,8 +4399,12 @@ window.AEAnchors["build-measure-learn"] = {
 
    URL: ?print (every slide, final state, held-back slides left out),
    ?print&all (held-back slides kept), ?presenter, #n (slide number).
+   The jump adds from= (the places R goes back to), jump= (the fingerprint of the
+   slide to land on), step=, t0= (the presenter's clock) and guest (a deck shown
+   inside another deck's window).
    Keys: arrows, space, PageUp/PageDown, Home/End, P presenter, T timer,
-   - and + a break's minutes (break-clock), F full screen. */
+   - and + a break's minutes (break-clock), F full screen, G (or /) jump to any
+   slide of any module deck, R back to where the jump started. */
 (function () {
   "use strict";
   var deck = document.querySelector("main.deck");
@@ -4337,6 +4416,13 @@ window.AEAnchors["build-measure-learn"] = {
   var SIGNATURE = "<b>Ambitious</b> Entrepreneurship · Dr. Bastian Burger";
   var mod = deck.dataset.module || "";
   var modTitle = deck.dataset.moduleTitle || "";
+  // The jump (G) runs where deck.js loads as a file from design/, because it finds
+  // the index of the module decks next to itself (deck-index.js). The student build
+  // embeds deck.js inline, without a path, so there the jump stays off. Each slide's
+  // title, label, text and fingerprint are read now, before the runtime adds to it.
+  var selfSrc = (document.currentScript && document.currentScript.src) || "";
+  var jumpBase = /\/deck\.js(?:[?#].*)?$/.test(selfSrc) && !params.has("print") ? new URL("./", selfSrc) : null;
+  var pristine = jumpBase ? slides.map(readSlide) : [];
 
   function make(tag, cls, html) {
     var e = document.createElement(tag);
@@ -4350,6 +4436,35 @@ window.AEAnchors["build-measure-learn"] = {
     });
   }
   function pad(n) { return String(n).padStart(2, "0"); }
+
+  // Letters and digits only, lower case, and FNV-1a over them: the same fingerprint
+  // scripts/deck_outline.py writes into the index, so a jump that lands on a deck
+  // renumbered since then still finds its slide by the title.
+  function normKey(s) { return String(s || "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ""); }
+  function fingerprint(title, text) {
+    var key = normKey(title) || Array.from(normKey(text)).slice(0, 80).join(""), h = 0x811c9dc5;
+    Array.from(key).forEach(function (c) { h = Math.imul(h ^ c.codePointAt(0), 16777619) >>> 0; });
+    return ("0000000" + h.toString(16)).slice(-8);
+  }
+  function readSlide(s) {
+    var title = null, label = null, all = [], rest = [];
+    s.querySelectorAll("h1, h2").forEach(function (h) { if (!title && !h.closest("aside.notes")) title = h; });
+    s.querySelectorAll(".label").forEach(function (l) { if (!label && !l.closest("aside.notes")) label = l; });
+    var walk = document.createTreeWalker(s, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, { acceptNode: function (n) {
+      if (n.nodeType === 3) return NodeFilter.FILTER_ACCEPT;
+      if (n.matches("aside.notes, script, style, template")) return NodeFilter.FILTER_REJECT;
+      return n.tagName === "IMG" ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
+    } });
+    for (var n = walk.nextNode(); n; n = walk.nextNode()) {
+      if (n.nodeType === 1) { if (n.alt) rest.push(n.alt); continue; }
+      var t = n.nodeValue.replace(/\s+/g, " ").trim();
+      if (!t) continue;
+      all.push(t);
+      if (!(title && title.contains(n)) && !(label && label.contains(n))) rest.push(t);
+    }
+    var clean = function (el) { return el ? el.textContent.replace(/\s+/g, " ").trim() : ""; };
+    return { title: clean(title), label: clean(label), text: rest.join(" ").slice(0, 300), fp: fingerprint(clean(title), all.join("")) };
+  }
 
   /* ---------- Transfer feedback in print ---------- */
   // A question stays unanswered on its first page. Its explanation follows on
@@ -4534,6 +4649,7 @@ window.AEAnchors["build-measure-learn"] = {
     if (!extra) all++;
     s._logicalNumber = studentPrint ? shown : all;
     if (s.dataset.chapter && chapters.indexOf(s.dataset.chapter) >= 0) chapter = chapters.indexOf(s.dataset.chapter);
+    s._chapter = chapter >= 0 ? chapters[chapter] : "";
     if (s.hasAttribute("data-block") && chapter >= 0) blockStart = chapter;
     var state = function (k) { return k < chapter && k >= blockStart ? "done" : k === chapter ? "now" : ""; };
 
@@ -4723,13 +4839,17 @@ window.AEAnchors["build-measure-learn"] = {
     t.textContent = fmt(t._left);
     t.classList.toggle("is-running", !!t._run);
     t.classList.toggle("is-done", t._left === 0);
+    if (t._breakTick) t._breakTick();
   }
-  function setTimer(t, run, left) {
+  function setTimer(t, run, left, deadline) {
     if (t._run) { clearInterval(t._run); t._run = null; }
     t._left = left;
+    // A running break keeps one wall-clock deadline, shared by both windows.
+    // Recomputing now + rounded seconds independently can flicker by a minute.
+    if (t._breakTick) t._deadline = deadline === undefined ? (run ? Date.now() + left * 1000 : null) : deadline;
     if (run) {
       t._run = setInterval(function () {
-        t._left = Math.max(0, t._left - 1);
+        t._left = Math.max(0, t._breakTick ? Math.ceil((t._deadline - Date.now()) / 1000) : t._left - 1);
         if (t._left === 0) { clearInterval(t._run); t._run = null; }
         renderTimer(t);
       }, 1000);
@@ -4746,24 +4866,35 @@ window.AEAnchors["build-measure-learn"] = {
   // move together, a running clock keeps running (Bastian, 2026-11-05).
   function adjustTimer(t, min) {
     t._total = Math.max(60, Math.min(180 * 60, t._total + min * 60));
-    setTimer(t, !!t._run, Math.max(0, Math.min(180 * 60, t._left + min * 60)));
+    var left = Math.max(0, Math.min(180 * 60, t._left + min * 60));
+    var end = t._run && t._breakTick ? t._deadline + (left - t._left) * 1000 : undefined;
+    setTimer(t, !!t._run, left, end);
     timerSync(t);
   }
 
   /* ---------- Break clock ---------- */
   // <div class="break-clock" data-break="15" data-back="Back at #"> becomes a
-  // countdown with minus and plus buttons (one minute, Shift five) and a line
-  // that reads now plus the time left, so "back at" is right even when the
-  // session runs late. The - and + keys do the same on the current slide
-  // (Bastian, Things, 2026-11-05: break slides with an editable duration).
-  function clock(sec) {
-    var d = new Date(Date.now() + sec * 1000);
+  // large end-time sentence above a small countdown and its controls.
+  // The sentence reads now plus the time left, including before starting.
+  // Bastian, 2026-11-12; original editable break: Things, 2026-11-05.
+  function clock(sec, deadline) {
+    var d = new Date(deadline == null ? Date.now() + sec * 1000 : deadline);
     return pad(d.getHours()) + ":" + pad(d.getMinutes());
   }
   deck.querySelectorAll(".break-clock[data-break]").forEach(function (b) {
-    var t = make("div", "timer"), row = make("div", "brk-row");
-    var back = make("p", "brk-back room-only"), tpl = b.dataset.back || "Back at #";
+    var t = make("button", "timer"), row = make("div", "brk-row");
+    var back = make("p", "brk-back"), tpl = b.dataset.back || "Back at #";
+    var parts = tpl.split("#"), time = make("strong", "brk-time");
+    var prefix = make("span", "brk-back-prefix");
+    var label = make("span", "brk-caption");
+    label.textContent = b.dataset.remaining || "Time left";
+    prefix.textContent = parts[0];
+    back.appendChild(prefix);
+    back.appendChild(time);
+    back.appendChild(document.createTextNode(parts.slice(1).join("#")));
+    t.type = "button";
     t.dataset.timer = b.dataset.break;
+    row.appendChild(label);
     [["brk-minus", "One minute less (Shift: five)", -1], ["brk-plus", "One minute more (Shift: five)", 1]].forEach(function (d, k) {
       var btn = make("button", "brk-step room-only " + d[0]);
       btn.type = "button";
@@ -4773,17 +4904,18 @@ window.AEAnchors["build-measure-learn"] = {
       if (k === 0) row.appendChild(btn);
       else { row.appendChild(t); row.appendChild(btn); }
     });
-    b.appendChild(row);
     b.appendChild(back);
-    function tick() { back.textContent = tpl.replace("#", clock(t._left || 0)); }
+    b.appendChild(row);
+    function tick() { time.textContent = clock(t._left || 0, t._deadline); }
     b._tick = tick;
+    t._breakTick = tick;
     setInterval(tick, 1000);
   });
   deck.querySelectorAll(".timer[data-timer]").forEach(function (t) {
     t._total = Math.round(parseFloat(t.dataset.timer) * 60) || 0;
     t._left = t._total;
     t._run = null;
-    t.setAttribute("role", "timer");
+    if (t.tagName !== "BUTTON") t.setAttribute("role", "timer");
     t.title = "Click or press T to start and pause";
     t.addEventListener("click", function (ev) { ev.stopPropagation(); toggleTimer(t); });
     renderTimer(t);
@@ -4802,11 +4934,14 @@ window.AEAnchors["build-measure-learn"] = {
   /* ---------- Presenting ---------- */
   var presenter = params.has("presenter");
   var cur = -1, step = 0, presenterWin = null;
+  // A deck from another module opens inside this window as a guest (see Jump below).
+  var isGuest = params.has("guest") && window.parent !== window;
+  var deckKey = location.pathname;
   root.classList.add(presenter ? "is-presenter" : "is-present");
 
-  var bar, notes, started = Date.now();
+  var bar, notes, started = parseInt(params.get("t0"), 10) || Date.now();
   if (presenter) {
-    bar = make("div", "presenter-bar", '<b class="p-count"></b><span class="p-time">0:00</span><span>Arrows navigate · T timer · - + break minutes · both windows follow each other</span>');
+    bar = make("div", "presenter-bar", '<b class="p-count"></b><span class="p-time">0:00</span><span>Arrows navigate · T timer · - + break minutes' + (jumpBase ? " · G jump" : "") + ' · both windows follow each other</span><span class="p-back"></span>');
     notes = make("div", "presenter-notes");
     document.body.appendChild(bar);
     document.body.appendChild(notes);
@@ -4826,15 +4961,21 @@ window.AEAnchors["build-measure-learn"] = {
     root.style.setProperty("--p-notes-w", Math.round(1920 * pnext) + "px");
   }
 
+  // The other window: the presenter view for the room's window, the room's window
+  // for the presenter view, and for a guest deck the window around it, which passes
+  // messages on. Every message names its deck, so two windows that show different
+  // decks for a moment never move each other.
+  function partner() { return isGuest ? window.parent : presenter ? window.opener : presenterWin; }
   function post(msg) {
-    try { if (presenterWin && !presenterWin.closed) presenterWin.postMessage(msg, "*"); } catch (e) { /* closed */ }
-    try { if (presenter && window.opener) window.opener.postMessage(msg, "*"); } catch (e) { /* closed */ }
+    msg.deck = deckKey;
+    var p = partner();
+    try { if (p && !p.closed) p.postMessage(msg, "*"); } catch (e) { /* closed */ }
   }
   var transferReturn = null, returnButton = null;
-  function sync() { post({ aeDeck: true, i: cur, n: step, transferReturn: transferReturn }); }
+  function sync() { post({ aeDeck: true, i: cur, n: step, transferReturn: transferReturn, trail: trailText() }); }
   timerSync = function (t) {
     var at = slides.indexOf(t.closest("section.slide"));
-    post({ aeTimer: true, i: at, run: !!t._run, left: t._left, total: t._total });
+    post({ aeTimer: true, i: at, run: !!t._run, left: t._left, total: t._total, deadline: t._deadline });
   };
 
   function show(i, n, remote) {
@@ -4883,13 +5024,19 @@ window.AEAnchors["build-measure-learn"] = {
   }
   function openPresenter() {
     var url = location.href.split("#")[0].split("?")[0] + "?presenter#" + (cur + 1);
+    // A guest asks the window around it, which opens the presenter view on its own
+    // deck and then sends it to this one, so both windows stack the decks alike.
+    if (isGuest) { post({ aeOpenPresenter: true, presenter: goMessage(url.split("?")[0], cur + 1, step, null).presenter }); return; }
     presenterWin = window.open(url, "ae-presenter", "width=1440,height=900");
   }
 
   document.addEventListener("keydown", function (e) {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
+    // While another deck is shown as a guest, keys belong to it.
+    if (guest) { e.preventDefault(); guest.focus(); return; }
+    if (jumpBox && !jumpBox.hidden) return;
     if (e.target.closest && e.target.closest("input, textarea, select, [contenteditable='true']")) return;
-    if (e.key === " " && e.target.closest && e.target.closest(".transfer button, .transfer-return")) return;
+    if (e.key === " " && e.target.closest && e.target.closest(".transfer button, .transfer-return, .break-clock button")) return;
     switch (e.key) {
       case "ArrowRight": case "ArrowDown": case "PageDown": case " ": e.preventDefault(); next(); break;
       case "ArrowLeft": case "ArrowUp": case "PageUp": case "Backspace": e.preventDefault(); prev(); break;
@@ -4902,9 +5049,12 @@ window.AEAnchors["build-measure-learn"] = {
         if (bt) { e.preventDefault(); adjustTimer(bt, e.key === "+" || e.key === "=" ? 1 : -1); }
         break;
       case "f": case "F":
-        if (document.fullscreenElement) document.exitFullscreen();
+        if (isGuest) post({ aeFull: true });
+        else if (document.fullscreenElement) document.exitFullscreen();
         else if (root.requestFullscreen) root.requestFullscreen();
         break;
+      case "g": case "G": case "/": if (jumpBase) { e.preventDefault(); jumpOpen(); } break;
+      case "r": case "R": if (jumpBase) { e.preventDefault(); jumpBack(); } break;
     }
   });
 
@@ -5146,6 +5296,310 @@ window.AEAnchors["build-measure-learn"] = {
     });
   }
 
+  /* ---------- Jump to any slide (G, then R to come back) ---------- */
+  // Bastian teaches from the room's questions and jumps across decks on purpose. At
+  // the START session of 25 November he searched for slides ten times, five of them
+  // in other decks (session record item 1, 2026-11-26). G opens a search over the
+  // title, label, chapter and text of every slide of the thirteen module decks, held
+  // slides included, because he presents from the source. Enter goes there and both
+  // windows follow. A slide of another deck opens inside this window as a guest, so
+  // the room's full screen stays on and this deck keeps its place underneath. R goes
+  // back, step by step, across decks too. The other decks come from deck-index.js
+  // (scripts/deck_outline.py --index), this deck from its own slides, so its numbers
+  // are always current.
+  var TRAIL_MAX = 10, HITS = 8;
+  var trail = readTrail(params.get("from")), guest = null, jumpData = null, pendingGo = null;
+  var jumpBox = null, jumpInput = null, jumpList = null, jumpNote = null, jumpHits = [], jumpSel = 0;
+  function hereRef() {
+    var a = jumpBase.pathname.split("/").slice(0, -1), b = location.pathname.split("/"), k = 0;
+    while (k < a.length && k < b.length - 1 && a[k] === b[k]) k++;
+    return new Array(a.length - k + 1).join("../") + b.slice(k).join("/");
+  }
+  function trailText() {
+    return trail.map(function (t) { return t.ref + "." + t.n + "." + t.s; }).join(",");
+  }
+  function readTrail(v) {
+    return String(v || "").split(",").map(function (e) {
+      var m = /^(.+)\.(\d+)\.(\d+)$/.exec(e);
+      return m && { ref: m[1], n: +m[2], s: +m[3] };
+    }).filter(Boolean).slice(-TRAIL_MAX);
+  }
+  function placeName(t) {
+    var file = decodeURIComponent(t.ref.split("/").pop() || ""), m = /^(M\d\d)_/.exec(file), path = new URL(t.ref, jumpBase).pathname;
+    var known = ((window.AEDeckIndex && window.AEDeckIndex.decks) || []).filter(function (d) { return new URL(d.path, jumpBase).pathname === path; })[0];
+    return (known ? known.id : m ? m[1] : file.replace(/\.html?$/, "")) + " · " + t.n;
+  }
+  function writeTrailUrl() {
+    if (!jumpBase) return;
+    var q = [];
+    if (isGuest) q.push("guest");
+    if (presenter) q.push("presenter");
+    if (presenter && params.has("t0")) q.push("t0=" + started);
+    if (trail.length) q.push("from=" + encodeURIComponent(trailText()));
+    try { history.replaceState(null, "", location.pathname + (q.length ? "?" + q.join("&") : "") + location.hash); } catch (e) { /* file: rules */ }
+    if (presenter) bar.querySelector(".p-back").textContent = trail.length ? "R back to " + placeName(trail[trail.length - 1]) : "";
+  }
+  function pushTrail() {
+    trail.push({ ref: hereRef(), n: cur + 1, s: step });
+    trail = trail.slice(-TRAIL_MAX);
+    writeTrailUrl();
+  }
+
+  // Each top window (the room's and the presenter view) shows another deck as a
+  // guest in a frame over its own. Both get the same message and each opens its half.
+  function openGuest(href) {
+    if (!guest) {
+      guest = make("iframe", "deck-guest");
+      guest.title = "Slide from another deck";
+      guest.setAttribute("allow", "fullscreen");
+      guest.addEventListener("load", function () { try { guest.focus(); } catch (e) { /* gone */ } });
+      document.body.appendChild(guest);
+    }
+    guest.src = href;
+  }
+  function closeGuest() {
+    if (!guest) return;
+    guest.remove();
+    guest = null;
+    try { window.focus(); } catch (e) { /* fine */ }
+  }
+  function applyGo(d) {
+    var u;
+    try { u = new URL(presenter ? d.presenter : d.audience, location.href); } catch (e) { return; }
+    if (u.origin !== location.origin) return;
+    jumpClose();
+    if (u.pathname !== location.pathname) {
+      // The presenter view's guest keeps counting from this window's start.
+      if (presenter) u.searchParams.set("t0", started);
+      openGuest(u.href);
+      return;
+    }
+    closeGuest();
+    var q = new URLSearchParams(u.search), n = parseInt(u.hash.slice(1), 10);
+    trail = readTrail(q.get("from"));
+    show(n > 0 ? n - 1 : cur, parseInt(q.get("step"), 10) || 0, true);
+    writeTrailUrl();
+  }
+  function goMessage(url, n, s, fp) {
+    var tail = ["guest", trail.length ? "from=" + encodeURIComponent(trailText()) : "", fp ? "jump=" + fp : "", s ? "step=" + s : ""]
+      .filter(Boolean).join("&") + "#" + n;
+    return { aeGo: true, audience: url + "?" + tail, presenter: url + "?presenter&" + tail };
+  }
+  function openDeck(url, n, s, fp) {
+    var msg = goMessage(url, n, s, fp);
+    post(msg);
+    // A guest leaves the move to the window around it, which also tells the other window.
+    if (!isGuest) applyGo(msg);
+  }
+
+  // A missing index is asked for again on the next G, so writing it during a
+  // session helps without a reload.
+  function jumpLoad(done) {
+    if (window.AEDeckIndex) return done();
+    var sc = document.createElement("script");
+    sc.src = new URL("deck-index.js", jumpBase).href + (/^https?:$/.test(location.protocol) ? "?" + Date.now() : "");
+    sc.onload = sc.onerror = function () { sc.remove(); done(); };
+    document.head.appendChild(sc);
+  }
+  function fold(v) {
+    return " " + String(v || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ") + " ";
+  }
+  // A slide without a title (a quote, a photo) is searched by its first words as its title.
+  function row(n, t, l, c, x, h, fp) {
+    return { n: n, t: t, l: l, c: c, x: x, h: !!h, fp: fp, ft: fold(t || x), fl: fold(l), fc: fold(c), fx: fold(x) };
+  }
+  function jumpBuild() {
+    var idx = window.AEDeckIndex || null, decks = [], here = -1, stale = false;
+    var own = pristine.map(function (q, k) { return row(k + 1, q.title, q.label, slides[k]._chapter, q.text, slides[k].hasAttribute("data-hold"), q.fp); });
+    ((idx && idx.decks) || []).forEach(function (d) {
+      var url = new URL(d.path, jumpBase), rows = d.slides.map(function (r) { return row(r[0], r[1], r[2], d.chapters[r[3]] || "", r[4], r[5], r[6]); });
+      if (url.pathname === location.pathname) {
+        here = decks.length;
+        var sig = function (list) { return list.map(function (r) { return r.n + ":" + r.fp; }).join(); };
+        stale = sig(rows) !== sig(own);
+        rows = own;
+      }
+      decks.push({ id: d.id, title: d.title, url: url.href.split(/[?#]/)[0], f: fold(d.id + " " + d.title), rows: rows });
+    });
+    if (here < 0) {
+      decks.unshift({ id: mod || "This deck", title: modTitle, url: location.href.split(/[?#]/)[0], f: fold(mod + " " + modTitle), rows: own });
+      here = 0;
+    }
+    return { decks: decks, here: here, stale: stale && !!idx, idx: idx };
+  }
+  // "four" also finds "4", "prototypes" also finds "prototype", and small words
+  // ("of", "the", "where") count only when nothing else was typed.
+  var NUMBER_WORDS = "zero one two three four five six seven eight nine ten eleven twelve".split(" ");
+  var SMALL = " a an and are as at be by do does for from how i in is it its my of on or our the this that to was we were what when where which who why with you your ";
+  function forms(w) {
+    var list = [w], k = NUMBER_WORDS.indexOf(w);
+    if (k >= 0) list.push(String(k));
+    else if (/^\d+$/.test(w) && +w < NUMBER_WORDS.length) list.push(NUMBER_WORDS[+w]);
+    if (w.length > 3 && /s$/.test(w)) list.push(w.slice(0, /(ch|sh|x|ss)es$/.test(w) ? -2 : -1));
+    return list;
+  }
+  function wordScore(r, w) {
+    return Math.max.apply(null, forms(w).map(function (f) {
+      // A number or a two-letter word ("4", "AI") matches only as a whole word.
+      var whole = f.length < 3 || /^\d+$/.test(f);
+      var has = function (field, start) { return field.indexOf(whole ? " " + f + " " : start ? " " + f : f) >= 0; };
+      if (has(r.ft, true)) return 6;
+      if (has(r.ft)) return 4;
+      if (has(r.fl)) return 3;
+      if (has(r.fc)) return 2;
+      return has(r.fx) ? 1 : 0;
+    }));
+  }
+  // Slides that match more of the words come first, then by where they match: title,
+  // label, chapter, text. A word that names a deck ("prototyping") counts for all of
+  // its slides, but a slide still has to match one other word. A number is a slide
+  // number, and M02 or a first number up to 12 picks the deck ("M02 47", "2 47"). A
+  // deck alone lists where its chapters start.
+  function jumpSearch(q) {
+    var words = fold(q).trim().split(" ").filter(Boolean), only = null, nums = [];
+    words = words.filter(function (w) {
+      var m = /^m(\d{1,2})$/.exec(w);
+      if (m) { only = "m" + pad(+m[1]); return false; }
+      if (/^\d{1,3}$/.test(w)) { nums.push(+w); return false; }
+      return true;
+    });
+    if (nums.length > 1 && !only && nums[0] <= 12) only = "m" + pad(nums.shift());
+    var num = nums.length ? nums.shift() : null, hits = [];
+    words = words.concat(nums.map(String));
+    var big = words.filter(function (w) { return SMALL.indexOf(" " + w + " ") < 0; });
+    if (big.length || num != null || only) words = big;
+    if (!words.length && num == null && !only) return hits;
+    jumpData.decks.forEach(function (d, di) {
+      if (only && fold(d.id).trim() !== only) return;
+      var named = words.filter(function (w) { return d.f.indexOf(" " + w) >= 0; });
+      d.rows.forEach(function (r, ri) {
+        var matched = named.length, content = 0, score = 2 * named.length;
+        if (num != null) {
+          if (r.n === num) score += 10;
+          else if (r.ft.indexOf(" " + num + " ") >= 0 || r.fx.indexOf(" " + num + " ") >= 0) score += 1;
+          else return;
+          matched++; content++;
+        }
+        words.forEach(function (w) {
+          var ws = wordScore(r, w);
+          if (named.indexOf(w) >= 0) { if (ws) { content++; score += ws; } return; }
+          if (ws) { matched++; content++; score += ws; }
+        });
+        // Only a deck was named: list where its chapters start.
+        if (!content && (words.length > named.length || num != null || (ri && r.c === d.rows[ri - 1].c))) return;
+        hits.push({ d: di, r: r, matched: matched, score: score + (di === jumpData.here ? 0.5 : 0) });
+      });
+    });
+    return hits.sort(function (a, b) { return b.matched - a.matched || b.score - a.score || a.d - b.d || a.r.n - b.r.n; });
+  }
+  function titleOf(r) {
+    return r.t || (r.x.length > 72 ? r.x.slice(0, 72).replace(/\s+\S*$/, "") + " …" : r.x) || "Slide " + r.n;
+  }
+  function jumpRender() {
+    if (!jumpBox) return;
+    var q = jumpInput.value;
+    jumpHits = jumpData ? jumpSearch(q) : [];
+    jumpSel = Math.max(0, Math.min(jumpSel, Math.min(jumpHits.length, HITS) - 1));
+    jumpList.innerHTML = jumpHits.slice(0, HITS).map(function (h, k) {
+      var d = jumpData.decks[h.d], r = h.r;
+      return '<li class="jump-hit' + (k === jumpSel ? " is-sel" : "") + '" role="option" aria-selected="' + (k === jumpSel) + '" data-k="' + k + '">' +
+        '<span class="jump-mod">' + esc(d.id) + '</span><span class="jump-n">' + r.n + '</span><span class="jump-t">' + esc(titleOf(r)) +
+        (r.h ? ' <i class="jump-tag">held</i>' : "") + (h.d === jumpData.here ? ' <i class="jump-tag is-here">this deck</i>' : "") +
+        '</span><span class="jump-meta">' + esc([d.title, r.c, r.l].filter(Boolean).join(" · ")) + "</span></li>";
+    }).join("");
+    var note = [];
+    if (!jumpData) note.push("Reading the index …");
+    else if (!q.trim()) note.push("Words of a title, label or chapter. A number is a slide: 47, or M02 47. Enter goes, Esc closes, R comes back.");
+    else if (!jumpHits.length) note.push("Nothing found.");
+    else if (jumpHits.length > HITS) note.push((jumpHits.length - HITS) + " more. Add a word or a deck (M02) to narrow it.");
+    if (jumpData && !jumpData.idx) note.push("Only this deck: the index of the module decks is missing. Run python3 scripts/deck_outline.py --index");
+    else if (jumpData && jumpData.stale) note.push("The index is older than this deck, so another deck's numbers may be off. The jump still lands on the slide's title. Refresh: python3 scripts/deck_outline.py --index");
+    else if (jumpData && q.trim() === "") note.push(jumpData.decks.length + " decks · index of " + jumpData.idx.generated);
+    jumpNote.innerHTML = note.map(function (t) { return "<span>" + esc(t) + "</span>"; }).join("");
+  }
+  function jumpOpen() {
+    if (!jumpBox) {
+      jumpBox = make("div", "jump");
+      jumpBox.hidden = true;
+      jumpBox.setAttribute("role", "dialog");
+      jumpBox.setAttribute("aria-label", "Jump to a slide");
+      var panel = make("div", "jump-box");
+      jumpInput = make("input", "jump-input");
+      jumpInput.type = "search";
+      jumpInput.placeholder = "Jump to a slide in any deck";
+      jumpInput.setAttribute("aria-label", "Search the slides of every module deck");
+      jumpInput.setAttribute("autocomplete", "off");
+      jumpInput.spellcheck = false;
+      jumpList = make("ul", "jump-list");
+      jumpList.setAttribute("role", "listbox");
+      jumpNote = make("p", "jump-note");
+      panel.append(jumpInput, jumpList, jumpNote);
+      jumpBox.appendChild(panel);
+      document.body.appendChild(jumpBox);
+      jumpInput.addEventListener("input", function () { jumpSel = 0; jumpRender(); });
+      jumpInput.addEventListener("keydown", function (ev) {
+        var shown = Math.min(jumpHits.length, HITS);
+        if (ev.key === "ArrowDown" || ev.key === "ArrowUp") {
+          ev.preventDefault();
+          if (shown) { jumpSel = (jumpSel + (ev.key === "ArrowDown" ? 1 : shown - 1)) % shown; jumpRender(); }
+        } else if (ev.key === "Enter") {
+          ev.preventDefault();
+          if (shown) jumpTo(jumpHits[jumpSel]); else jumpClose();
+        } else if (ev.key === "Escape" || (ev.key === "Backspace" && !jumpInput.value)) {
+          ev.preventDefault();
+          jumpClose();
+        }
+        ev.stopPropagation();
+      });
+      jumpList.addEventListener("mousedown", function (ev) { ev.preventDefault(); });
+      jumpList.addEventListener("click", function (ev) {
+        var li = ev.target.closest(".jump-hit");
+        if (li) jumpTo(jumpHits[+li.dataset.k]);
+      });
+      jumpBox.addEventListener("click", function (ev) { if (ev.target === jumpBox) jumpClose(); });
+    }
+    jumpBox.hidden = false;
+    jumpInput.value = "";
+    jumpSel = 0;
+    jumpInput.focus();
+    jumpRender();
+    jumpLoad(function () {
+      if (!jumpData || (!jumpData.idx && window.AEDeckIndex)) jumpData = jumpBuild();
+      jumpRender();
+    });
+  }
+  function jumpClose() {
+    if (!jumpBox || jumpBox.hidden) return;
+    jumpBox.hidden = true;
+    jumpInput.blur();
+  }
+  function jumpTo(hit) {
+    if (!hit) return;
+    var d = jumpData.decks[hit.d], r = hit.r;
+    jumpClose();
+    if (hit.d === jumpData.here) {
+      if (r.n - 1 === cur) return;
+      pushTrail();
+      show(r.n - 1, 0);
+      return;
+    }
+    pushTrail();
+    openDeck(d.url, r.n, 0, r.fp);
+  }
+  function jumpBack() {
+    var to = trail.pop();
+    if (!to) return;
+    var url = new URL(to.ref, jumpBase);
+    if (url.pathname === location.pathname) {
+      writeTrailUrl();
+      show(Math.min(slides.length, to.n) - 1, to.s);
+      return;
+    }
+    writeTrailUrl();
+    openDeck(url.href.split(/[?#]/)[0], to.n, to.s, null);
+  }
+  if (jumpBase && presenter) writeTrailUrl();
+
   deck.addEventListener("click", function (e) {
     var link = e.target.closest("a[data-goto]");
     if (!link) return;
@@ -5166,20 +5620,46 @@ window.AEAnchors["build-measure-learn"] = {
 
   window.addEventListener("message", function (e) {
     var d = e.data;
-    if (!d) return;
-    if (d.aeHello && e.source === presenterWin) {
+    if (!d || typeof d !== "object") return;
+    var mate = partner(), fromMate = !!mate && e.source === mate;
+    // With a guest deck open, this window passes every message between the guest
+    // and the other window on and only handles a jump itself.
+    if (guest) {
+      var inner = guest.contentWindow;
+      if (e.source === inner) {
+        if (d.aeGo) applyGo(d);
+        else if (d.aeFull) { if (document.fullscreenElement) document.exitFullscreen(); else if (root.requestFullscreen) root.requestFullscreen(); return; }
+        else if (d.aeOpenPresenter && !presenter && typeof d.presenter === "string") { pendingGo = { aeGo: true, presenter: d.presenter }; openPresenter(); return; }
+        try { if (mate && !mate.closed) mate.postMessage(d, "*"); } catch (x) { /* closed */ }
+      } else if (fromMate) {
+        // A presenter view opened from inside a guest says hello on this window's
+        // deck, and gets the jump to the guest's deck as its answer.
+        if (pendingGo && d.aeHello) { var go = pendingGo; pendingGo = null; post(go); return; }
+        if (d.aeGo) applyGo(d);
+        else try { if (inner) inner.postMessage(d, "*"); } catch (x) { /* gone */ }
+      }
+      return;
+    }
+    if (d.aeGo) { if (fromMate && !isGuest) applyGo(d); return; }
+    if (d.deck && d.deck !== deckKey) return;
+    if (d.aeHello && fromMate) {
       sync();
       transferBoxes.forEach(function (b) { if (b._sendTransfer) b._sendTransfer(); });
     }
-    if (d.aeDeck) { transferReturn = d.transferReturn || null; show(d.i, d.n, true); }
-    if (d.aeTransfer && (e.source === presenterWin || (presenter && e.source === window.opener))) {
+    if (d.aeDeck) {
+      if (fromMate) greeted = true;
+      transferReturn = d.transferReturn || null;
+      if (typeof d.trail === "string") { trail = readTrail(d.trail); writeTrailUrl(); }
+      show(d.i, d.n, true);
+    }
+    if (d.aeTransfer && fromMate) {
       var sourceSlide = document.getElementById(d.id), tb = sourceSlide && sourceSlide.querySelector("[data-transfer]");
       if (tb && tb._receiveTransfer) tb._receiveTransfer(d.state);
     }
     if (d.aeToggle) { var el = byPath(d.i, d.k); if (el) applyToggle(el, d.cls, d.on); }
     if (d.aeTimer && slides[d.i]) {
       var t = slides[d.i].querySelector(".timer[data-timer]");
-      if (t) { if (d.total) t._total = d.total; setTimer(t, d.run, d.left); }
+      if (t) { if (d.total) t._total = d.total; setTimer(t, d.run, d.left, d.deadline); }
     }
   });
 
@@ -5210,11 +5690,26 @@ window.AEAnchors["build-measure-learn"] = {
 
   window.addEventListener("resize", fit);
   fit();
-  var start = hashSlide();
-  show(start >= 0 ? start : 0, 0, true);
-  if (presenter && window.opener) {
-    try { window.opener.postMessage({ aeHello: true }, "*"); } catch (e) { /* no opener */ }
+  var start = hashSlide(), want = params.get("jump");
+  // Landed from a jump: the index said slide n, but a deck edited since then may
+  // have moved it, so the slide with the expected fingerprint nearest to n wins.
+  if (want && pristine.length && (start < 0 || start >= pristine.length || pristine[start].fp !== want)) {
+    var best = -1;
+    pristine.forEach(function (q, k) { if (q.fp === want && (best < 0 || Math.abs(k - start) < Math.abs(best - start))) best = k; });
+    if (best >= 0) start = best;
   }
+  show(start >= 0 ? start : 0, parseInt(params.get("step"), 10) || 0, true);
+  if (jumpBase && (params.has("jump") || params.has("step") || params.has("from"))) writeTrailUrl();
+  // The presenter view says hello until the other window answers, because after a
+  // jump that window may still be loading its deck.
+  var greeted = false, hellos = 0;
+  function hello() {
+    var mate = partner();
+    if (!presenter || greeted || !mate || hellos++ > 40) return;
+    try { mate.postMessage({ aeHello: true, deck: deckKey }, "*"); } catch (e) { return; }
+    setTimeout(hello, 250);
+  }
+  hello();
 })();
 
 </script>

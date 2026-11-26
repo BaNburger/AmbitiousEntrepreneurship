@@ -1,6 +1,6 @@
 # Photo credits
 
-Updated: 2026-11-02.
+Updated: 2026-11-26.
 
 Stock photos in this folder come from Pexels under the [Pexels License](https://www.pexels.com/license/) or from Pixabay under the [Pixabay Content License](https://pixabay.com/service/license-summary/). They keep their own licence and are not covered by the course's CC BY-NC-SA licence. The slide that shows a photo credits it in its source line.
 
@@ -23,7 +23,7 @@ Stock photos in this folder come from Pexels under the [Pexels License](https://
 | `m05-demo-call.jpg` | [Pixabay 10542985](https://pixabay.com/photos/woman-headphones-computer-smile-10542985/) | [MUSIC_AND_WALLPAPER](https://pixabay.com/users/MUSIC_AND_WALLPAPER-56751111/) | 2026-11-02 | A smiling woman with a headset on a video call at her laptop |
 | `m05-gym.jpg` | [Pixabay 4998981](https://pixabay.com/photos/fitness-gym-active-workout-4998981/) | [lewisgoodphotos](https://pixabay.com/users/lewisgoodphotos-15859574/) | 2026-11-02 | An empty gym with machines |
 | `m05-bodyweight.jpg` | [Pixabay 1685972](https://pixabay.com/photos/sport-fitness-exercise-pilates-1685972/) | [Keifit](https://pixabay.com/users/Keifit-2065861/) | 2026-11-02 | A man doing a bodyweight exercise, mountain climbers |
-| `m05-writing-check.jpg` | [Pixabay 2672195](https://pixabay.com/photos/cheques-administration-hand-2672195/) | [5317367](https://pixabay.com/users/5317367-5317367/) | 2026-11-02 | A hand writing a paper check |
+| `m05-writing-check.jpg` | [Pixabay 2672195](https://pixabay.com/photos/cheques-administration-hand-2672195/) | 5317367 | 2026-11-02 | A hand writing a paper check |
 | `m05-notebook.jpg` | [Pixabay 865110](https://pixabay.com/photos/female-diary-journal-write-865110/) | [picjumbo_com](https://pixabay.com/users/picjumbo_com-2130229/) | 2026-11-02 | A person with a red notebook, writing |
 | `m05-music-player.jpg` | [Pixabay 1428165](https://pixabay.com/photos/ipod-music-mp3-player-songs-1428165/) | [mikefoster](https://pixabay.com/users/mikefoster-424423/) | 2026-11-02 | A classic pocket music player with a click wheel |
 | `m05-coffee.jpg` | [Pixabay 3941624](https://pixabay.com/photos/pedestrian-heaven-holiday-city-3941624/) | [t_watanabe](https://pixabay.com/users/t_watanabe-8471648/) | 2026-11-02 | A hand holding a takeaway coffee cup in a busy street |
