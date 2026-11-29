@@ -1,6 +1,6 @@
 # Framework 02: The Validation Hierarchy
 
-Updated: 2026-11-17.
+Updated: 2026-11-29.
 
 **Know what your evidence is worth. Climb from what people say to what they do to what they pay, one rung at a time, and let your agent place every result on the pyramid.**
 
@@ -388,7 +388,7 @@ The team's records with names removed: interview log, pain map, test cards, traf
 | Slide | What it shows | Where |
 |---|---|---|
 | It's a signal until somebody pays | The pyramid as the course's cornerstone | [Kickoff (M00), p. 51](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=51) |
-| AI critics are not on the pyramid | What doesn't count | [Finding ideas (M02), p. 59](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=59) |
+| AI critics are not on the pyramid | What doesn't count | [Finding ideas (M02), p. 61](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=61) |
 | From today you stand on rung two | Interviews | [The problem space (M03), p. 41](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=41) |
 | Climb from what they say to what they pay | Every rung, explained | [Validating problems (M04), pp. 16 to 18](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=16) |
 | A survey counts only when it asks about the past | The survey rule and a four-step how-to | [Validating problems (M04), pp. 19 to 23](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=19) |

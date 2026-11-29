@@ -1,10 +1,10 @@
 # Framework 01: The Mom Test
 
-Updated: 2026-11-17.
+Updated: 2026-11-29.
 
 **Ask about their life, not your idea, and about the last time, not the future. Then let your agent prepare, rehearse and log every conversation.**
 
-> Framework 01 · The Mom Test · Taught in [Finding ideas (M02)](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=65) and [The problem space (M03)](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=40) · Used in every module that talks to people
+> Framework 01 · The Mom Test · Taught in [Finding ideas (M02)](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=67) and [The problem space (M03)](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=40) · Used in every module that talks to people
 
 ## What you learned
 
@@ -341,9 +341,9 @@ The Pain Map, one row per segment. If it does not exist, create it with these co
 
 | Slide | What it shows | Where |
 |---|---|---|
-| The Mom Test | Talk about their life, the past, and less than 30% | [Finding ideas (M02), p. 66](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=66) |
-| Five questions | The story of the last time | [Finding ideas (M02), p. 67](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=67) |
-| Record it. Ask first | The consent sentence | [Finding ideas (M02), p. 69](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=69) |
+| The Mom Test | Talk about their life, the past, and less than 30% | [Finding ideas (M02), p. 68](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=68) |
+| Five questions | The story of the last time | [Finding ideas (M02), p. 69](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=69) |
+| Record it. Ask first | The consent sentence | [Finding ideas (M02), p. 71](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=71) |
 | Four tips | Last time, don't lead, never pitch, their words | [The problem space (M03), pp. 43 to 46](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=43) |
 | End with a next step | One conversation, start to finish | [The problem space (M03), p. 50](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=50) |
 | How many conversations | About 20 per segment | [The problem space (M03), p. 51](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=51) |

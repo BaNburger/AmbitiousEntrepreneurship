@@ -1,6 +1,6 @@
 # Framework 05: The Playbook
 
-Updated: 2026-11-17.
+Updated: 2026-11-29.
 
 **Run the course as one loop after another, toward first revenue and then toward 10x. Each step says what you do, what your agent does and how to split your time so that somebody sells every day.**
 
@@ -192,7 +192,7 @@ When an output is wrong, fix the skill, not the output. Add the rule it broke, s
 
 ### Skill: score-ideas
 
-Step 02, from [Finding ideas (M02), p. 40](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=40). Ask it "Three new talks, names swapped. Fill the Ideas sheet. Name who told us. Whatever nobody said stays assumed."
+Step 02, from [Finding ideas (M02), p. 41](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=41). Ask it "Three new talks, names swapped. Fill the Ideas sheet. Name who told us. Whatever nobody said stays assumed."
 
 ````markdown
 ---
