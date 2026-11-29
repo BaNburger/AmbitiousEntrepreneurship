@@ -1,4 +1,4 @@
-<!-- Updated: 2026-11-17 -->
+<!-- Updated: 2026-11-29 -->
 
 ![Ambitious Entrepreneurship — Big ambition. Real evidence. An open course for building a startup in the age of AI.](media/front-page/header.png)
 
@@ -11,6 +11,8 @@ AI made building cheap. Finding out what to build, and who will pay for it, is s
 **[Start the course →](modules/00-kickoff/)** &nbsp; · &nbsp; **[Download everything ↓](https://github.com/BaNburger/AmbitiousEntrepreneurship/archive/refs/heads/main.zip)** &nbsp; · &nbsp; **[⭐ Star on GitHub](https://github.com/BaNburger/AmbitiousEntrepreneurship)**
 
 12 modules + kickoff · 10 frameworks with skills for your agent · Editable templates · [CC BY-NC-SA 4.0](LICENSE.md)
+
+**Looking for one idea?** Open the [concept index](CONCEPTS.md), or search your computer for "AE" and the idea's name once you have downloaded the course, for example "AE evidence pyramid". Your AI assistant finds it in the index too.
 
 **Useful for your next venture?** Click **Star** at the top of this GitHub page to save the course and help other founders discover it. You need a free GitHub account to star; you can read and download without one.
 
