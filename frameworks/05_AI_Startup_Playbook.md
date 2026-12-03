@@ -1,6 +1,6 @@
 # Framework 05: The Playbook
 
-Updated: 2026-11-29.
+Updated: 2026-12-03.
 
 **Run the course as one loop after another, toward first revenue and then toward 10x. Each step says what you do, what your agent does and how to split your time so that somebody sells every day.**
 
@@ -297,7 +297,7 @@ The repository or its last five versions, and what changed.
 
 ### Skill: write-outreach
 
-Step 08, from [Finding first users (M08), pp. 42 to 43](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=42). Ask it "Lena's first message, from her interview. Her words, our price, one next step, under 75 words."
+Step 08, from [Finding first users (M08), pp. 54 to 55](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=54). Ask it "Lena's first message, from her interview. Her words, our price, one next step, under 75 words."
 
 ````markdown
 ---
@@ -332,7 +332,7 @@ The person's interview notes or Interview Log row, the offer and its price.
 
 ### Skill: update-pipeline
 
-Step 08, from [Finding first users (M08), pp. 47 to 48](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=47). Never drop the thread. Ask it "Call with Lena just ended, recorded with her consent. Update her row. When do I follow up?"
+Step 08, from [Finding first users (M08), pp. 61 to 62](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=61). Never drop the thread. Ask it "Call with Lena just ended, recorded with her consent. Update her row. When do I follow up?"
 
 ````markdown
 ---
@@ -368,7 +368,7 @@ The Pipeline, one row per person asked, then per payment.
 
 ### Skill: count-funnel
 
-Step 08, from [Finding first users (M08), pp. 60 to 61](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=60). Ask it "Count the Pipeline sheet per channel, reached to paid. Where do most people drop? Where do we double down?"
+Step 08, from [Finding first users (M08), pp. 74 to 75](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=74). Ask it "Count the Pipeline sheet per channel, reached to paid. Where do most people drop? Where do we double down?"
 
 ````markdown
 ---
@@ -403,7 +403,7 @@ Reads the Pipeline. Reached is every row, replied is reply yes or no, talked is 
 
 ### Skill: log-objections
 
-Step 08, from [Finding first users (M08), pp. 82 to 83](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=82). Heard three times? Change the offer or the product. Ask it "Today's calls. Log every no word for word, with its category. Count the repeats."
+Step 08, from [Finding first users (M08), pp. 95 to 96](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=95). Heard three times? Change the offer or the product. Ask it "Today's calls. Log every no word for word, with its category. Count the repeats."
 
 ````markdown
 ---

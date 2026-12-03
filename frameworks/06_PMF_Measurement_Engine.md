@@ -1,6 +1,6 @@
 # Framework 06: Product-Market Fit
 
-Updated: 2026-11-17.
+Updated: 2026-12-03.
 
 **Ask who would miss you, then count who came back. What people say points the way, what they do decides. Build only what makes paying customers stay.**
 
@@ -50,7 +50,7 @@ Superhuman shows the move ([Vohra, 2018](https://review.firstround.com/how-super
 
 ![Active by outcome](media/pmf-active-by-outcome.png "Active by the outcome, 5 of 6. By minutes, all 6 would look fine. Made up."){: style="max-height: 70mm" }
 
-Bastian's rule of thumb for growth, month over month, is that more than 10% is a must, more than 20% is good and more than 25% is outstanding.
+A rule of thumb for growth, month over month: more than 10% is a must, more than 20% is good and more than 25% is outstanding.
 
 ## Which kind of fit
 

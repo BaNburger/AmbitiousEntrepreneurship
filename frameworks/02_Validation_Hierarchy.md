@@ -1,6 +1,6 @@
 # Framework 02: The Validation Hierarchy
 
-Updated: 2026-11-29.
+Updated: 2026-12-03.
 
 **Know what your evidence is worth. Climb from what people say to what they do to what they pay, one rung at a time, and let your agent place every result on the pyramid.**
 
@@ -24,7 +24,7 @@ The lecture puts the first three rungs in one line. Anecdotes diagnose. Intervie
 
 Each rung below says what it is, what counts, how to build the test and how long it takes. The examples follow the recruiting venture the later lectures use. The venture and its numbers are made up.
 
-### Problem space, rungs 1 to 3
+### Problem phase, rungs 1 to 3
 
 Is the problem real, who has it, and how many?
 
@@ -50,7 +50,7 @@ Is the problem real, who has it, and how many?
 
 **When a survey counts.** A survey earns rung 3 only when it tests what your interviews suggested, with closed questions about what people did, sent to people who already acted, such as your sign-ups. A survey about the future or about your solution counts as opinion, however many people answer it. People overstate what they would do and pay when nothing is at stake ([Murphy et al., 2005](https://doi.org/10.1007/s10640-004-3332-z), 28 studies, [Schmidt and Bijmolt, 2020](https://doi.org/10.1007/s11747-019-00666-6), 77 studies).
 
-### Solution space, rungs 4 to 6
+### Solution phase, rungs 4 to 6
 
 Does your solution solve it, and will someone pay?
 
@@ -401,7 +401,7 @@ The team's records with names removed: interview log, pain map, test cards, traf
 | Find where your segment converts | The TurbineTrack example and the traffic-sources skill | [Validating problems (M04), pp. 92 and 93](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=92) |
 | Every prototype answers one question | Rungs 3 to 6, module by module | [Prototyping (M06), p. 20](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=20) |
 | Will they pay? Then ask for money | Rung six | [The kill decision (M07), p. 38](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=38) |
-| From today you climb to the wallet | Rung six, in practice | [Finding first users (M08), p. 93](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=93) |
+| From today you climb to the wallet | Rung six, in practice | [Finding first users (M08), p. 106](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=106) |
 
 ## Go deeper
 

@@ -1,6 +1,6 @@
 # Photo credits
 
-Updated: 2026-11-02.
+Updated: 2026-12-03.
 
 Stock photos in this folder come from Pexels under the [Pexels License](https://www.pexels.com/license/) or from Pixabay under the [Pixabay Content License](https://pixabay.com/service/license-summary/). They keep their own licence and are not covered by the course's CC BY-NC-SA licence. The slide that shows a photo credits it in its source line.
 
@@ -27,3 +27,12 @@ Stock photos in this folder come from Pexels under the [Pexels License](https://
 | `m08-sales-talk.jpg` | [Pixabay 594091](https://pixabay.com/photos/meeting-brainstorming-business-594091/) | [StartupStockPhotos](https://pixabay.com/users/StartupStockPhotos-690514/) | 2026-11-02 | People around a table with notebooks, drinks and a laptop |
 | `m08-recruiter.jpg` | [Pixabay 4702060](https://pixabay.com/photos/woman-work-office-whiteboard-4702060/) | [This_is_Engineering](https://pixabay.com/users/This_is_Engineering-11384528/) | 2026-11-02 | A smiling woman stands by a whiteboard in an office |
 | `m08-head-hr.jpg` | [Pixabay 2773007](https://pixabay.com/photos/woman-women-office-work-business-2773007/) | [ernestoeslava](https://pixabay.com/users/ernestoeslava-6289958/) | 2026-11-02 | A woman at a desk signs a document |
+| `m08-car-lot.jpg` | [Pixabay 2138927](https://pixabay.com/photos/car-dealer-auto-sales-automobile-2138927/) | [andreas160578](https://pixabay.com/users/andreas160578-2383079/) | 2026-12-03 | Used cars on a dealer's lot in Germany |
+| `m08-late-night.jpg` | [Pixabay 1627703](https://pixabay.com/photos/work-workaholic-writer-programmer-1627703/) | [51581](https://pixabay.com/users/51581-51581/) | 2026-12-03 | A man works on a laptop at night on a bench under a lamp |
+| `m08-animal-elephant.jpg` | [Pixabay 1822636](https://pixabay.com/photos/elephant-trunk-tusks-forest-jungle-1822636/) | [sasint](https://pixabay.com/users/sasint-3639875/) | 2026-12-03 | An elephant in a forest |
+| `m08-animal-whale.jpg` | [Pixabay 2052650](https://pixabay.com/photos/sea-humpback-whale-tail-ocean-2052650/) | [12019](https://pixabay.com/users/12019-12019/) | 2026-12-03 | The tail of a humpback whale above the sea |
+| `m08-animal-deer.jpg` | [Pixabay 984573](https://pixabay.com/photos/animal-mammal-fallow-deer-stag-984573/) | [LubosHouska](https://pixabay.com/users/LubosHouska-198496/) | 2026-12-03 | A fallow deer stag |
+| `m08-animal-rabbit.jpg` | [Pixabay 1882699](https://pixabay.com/photos/rabbit-hare-bunny-ears-grass-1882699/) | [12019](https://pixabay.com/users/12019-12019/) | 2026-12-03 | A rabbit in the grass |
+| `m08-animal-mouse.jpg` | [Pixabay 1708347](https://pixabay.com/photos/mouse-rodent-mammal-nager-nature-1708347/) | [Alexas_Fotos](https://pixabay.com/users/Alexas_Fotos-686414/) | 2026-12-03 | A wood mouse |
+| `m08-animal-fly.jpg` | [Pixabay 1122462](https://pixabay.com/photos/housefly-insect-animal-wings-fly-1122462/) | [ROverhate](https://pixabay.com/users/ROverhate-1759589/) | 2026-12-03 | A housefly, close up |
+| `m08-animal-brontosaurus.jpg` | [Pixabay 4475295](https://pixabay.com/photos/dinosaur-primeval-times-lizards-4475295/) | [Frank_P_AJJ74](https://pixabay.com/users/Frank_P_AJJ74-1589101/) | 2026-12-03 | A life-size brontosaurus model in a park |

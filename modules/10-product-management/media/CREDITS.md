@@ -1,6 +1,6 @@
 # Photo credits
 
-Updated: 2026-11-02.
+Updated: 2026-12-03.
 
 Stock photos in this folder come from Pexels under the [Pexels License](https://www.pexels.com/license/) or from Pixabay under the [Pixabay Content License](https://pixabay.com/service/license-summary/). They keep their own licence and are not covered by the course's CC BY-NC-SA licence. The slide that shows a photo credits it in its source line.
 
@@ -25,3 +25,5 @@ Stock photos in this folder come from Pexels under the [Pexels License](https://
 | `m10-laptop-dashboard.jpg` | [Pixabay 6062423](https://pixabay.com/photos/laptop-work-coffee-chart-man-6062423/) | [Firmbee](https://pixabay.com/users/Firmbee-663163/) | 2026-11-02 | A person at a cafe table reads a dashboard on a laptop |
 | `m10-writing-laptop.jpg` | [Pixabay 2562325](https://pixabay.com/photos/man-writing-laptop-computer-write-2562325/) | [StockSnap](https://pixabay.com/users/StockSnap-894430/) | 2026-11-02 | A man writes in a notebook next to his laptop |
 | `m10-product-team.jpg` | [Pixabay 5382501](https://pixabay.com/photos/job-office-team-business-internet-5382501/) | [RonaldCandonga](https://pixabay.com/users/RonaldCandonga-17383039/) | 2026-11-02 | A product team around a table with laptops showing charts |
+| `m10-receipts.jpg` | [Pixabay 8206242](https://pixabay.com/photos/finance-money-business-receipts-8206242/) | [u_mevs2b9d3l](https://pixabay.com/users/u_mevs2b9d3l-38986608/) | 2026-12-03 | A calculator on a pile of paper receipts |
+| `m10-dashboard-desk.jpg` | [Pixabay 1841158](https://pixabay.com/photos/analysis-analytics-business-charts-1841158/) | [Pexels](https://pixabay.com/users/Pexels-2286921/) | 2026-12-03 | A tablet showing a dashboard of charts on a desk beside printed reports |
