@@ -1,19 +1,19 @@
 # Workshop 10: Feature Graveyard
 
-Updated: 2026-11-17.
+Updated: 2026-12-06.
 
 > Module 10 · Product Management & Growth · Workshop · [Goals M10-LG1 to LG4](README.md)
 
 ![KPI tree](media/kpi-tree.png "Step 2 draws yours."){: style="max-height: 52mm" }
 
-By the start of Module 11, your team knows which customers your product keeps and why, has built only what they need to stay and pay again, and runs each week on one number your records feed. Today you count who stayed, pick the number and bury the rest. Examples are made up, a recruiter tool.
+By the start of Module 11, your team knows which customers your product keeps and why, has built only what they need to stay and pay again, and runs each week on one number your records feed. Today you count who stayed, set your tree and bury the rest. Examples are made up, a recruiter tool.
 
 ## The 90 minutes
 
 | Time | Step | You leave with |
 |---|---|---|
 | 25′ | 1 · Count who stayed | A line, customers marked, question sent |
-| 30′ | 2 · One number, every bet | North Star, tree, every request a bet |
+| 30′ | 2 · One number, every bet | Your tree, every request a bet |
 | 35′ | 3 · Bury, choose, commit | No's sent, build or grow, Now list, targets |
 
 ### Step 1 · Count who stayed (25′)
@@ -35,17 +35,17 @@ By the start of Module 11, your team knows which customers your product keeps an
 
 **Goal.** One number, and every idea as a bet.
 
-1. **Pick your North Star (5′),** the weekly count of value paying customers get. Not revenue.
-2. **Break it into 3 to 5 drivers (7′),** each with an owner, a baseline and a lever.
+1. **Put your number on top (5′),** growth rate for a startup, margin for a small business.
+2. **Break it into 3 to 5 drivers (7′),** each with an owner, a baseline and a lever. One counts what customers get.
 3. **Write every request, idea and fix as a bet (10′).** Who asked, do they pay, which driver, what effect. An AI drafts rows, names out.
 4. **Keep two kinds (4′).** Asked by a payer and deepens their outcome, or fixes why someone left.
 5. **Rank the keepers (4′)** by impact and effort, or [RICE](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/).
 
 | Good | Weak |
 |---|---|
-| North Star, finalists nudged who replied, 41 a week. Bet, an alert 3 paying agencies asked for, nudges 9 to 12. | North Star, revenue. Backlog, dark mode, AI chat. |
+| Top, growth 5 to 6 agencies. Driver, finalists who replied, 41 a week. Bet, an alert 3 paying agencies asked for, nudges 9 to 12. | Top, page views. Backlog, dark mode, AI chat. |
 
-**Output.** North Star, tree, every request a bet.
+**Output.** Your tree, every request a bet.
 
 ### Step 3 · Bury, choose, commit (35′)
 

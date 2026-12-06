@@ -1,6 +1,6 @@
 # Homework 10: Product Management & Growth
 
-Updated: 2026-11-17.
+Updated: 2026-12-06.
 
 **Reach €3,000 cumulative revenue from outside your social graph, shown in your payment dashboard or on paid numbered invoices.** The learning floor is €1,000 cumulative.
 
@@ -22,7 +22,7 @@ By the start of Module 11, your team knows which customers your product keeps an
 |---|---|---|
 | Staying | 5 of 7 back, 2 lost, reasons in their words | "Retention 71%" |
 | Building | 2 bets shipped, 1 hit its effect | 6 features nobody asked for |
-| Rhythm | 41 nudges replied, read every Monday | A dashboard nobody opens |
+| Rhythm | Your tree read every Monday, growth from 5 to 6 | A dashboard nobody opens |
 
 Made up, a recruiter tool.
 
@@ -65,7 +65,7 @@ In your records.
 
 - **[Pipeline](../../frameworks/05_AI_Startup_Playbook.md#your-records).** "Back on (used or paid, date)" and "Lost, reason in their words".
 - **[Bets](../../frameworks/06_PMF_Measurement_Engine.md#your-records).** One row per request, idea or fix, its expected effect written first, the result after.
-- **[KPI Tracker](../../frameworks/06_PMF_Measurement_Engine.md#your-records).** "North Star" and your drivers under M10, plus "Very disappointed, of n asked".
+- **[KPI Tracker](../../frameworks/06_PMF_Measurement_Engine.md#your-records).** Your growth rate or margin on top, your drivers under it, in the Product management (M10) column, plus "Very disappointed, of n asked".
 - **[Kill Criteria Log](../../frameworks/03_Build_Measure_Learn.md#your-records).** Line, date, result.
 - **Read-out.** Facts, Numbers, Quotes, Images from these.
 
@@ -80,7 +80,7 @@ In your records.
 
 ## What Module 11 needs
 
-Your North Star and its numbers, who stays and why, build or grow, your pipeline founder.
+Your KPI tree and its numbers, who stays and why, build or grow, your pipeline founder.
 
 ## Pre-read for Module 11
 

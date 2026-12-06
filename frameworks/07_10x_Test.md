@@ -1,6 +1,6 @@
 # Framework 07: The 10x Test
 
-Updated: 2026-11-17.
+Updated: 2026-12-06.
 
 **If your customers won't buy your crappy first version, it isn't 10x. Find the one thing that is ten times better than what they use today, never the price, and let your agent check the claim against what people did.**
 
@@ -250,9 +250,9 @@ The team's 10x line, its Interview Log with demo rows, its Use Log and payment r
 | The killer use case | OpenClaw, and "Why haven't we always done it like this?" | [The solution space (M05), pp. 49 to 51](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=49) |
 | Cut it | Your first dummy is smaller than you think | [The solution space (M05), pp. 56 to 59](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=56) |
 | Every demo lands in your log | The log-demo skill | [The solution space (M05), p. 107](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=107) |
-| Four questions before you build again | For whom is it 10x better? | [Prototyping (M06), p. 93](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=93) |
+| Four questions before you build again | For whom is it 10x better? | [Prototyping (M06), p. 94](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=94) |
 | Score nine questions on artifacts | Question 5, ten times better | [The kill decision (M07), p. 50](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=50) |
-| Price the outcome, not your effort | They get 5 to 10 times what they pay | [From prototype to product (M09), p. 17](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=17) |
+| Price the outcome, not your effort | They get 5 to 10 times what they pay | [From prototype to product (M09), p. 18](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=18) |
 
 ## Go deeper
 

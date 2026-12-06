@@ -1,6 +1,6 @@
 # Framework 05: The Playbook
 
-Updated: 2026-12-03.
+Updated: 2026-12-06.
 
 **Run the course as one loop after another, toward first revenue and then toward 10x. Each step says what you do, what your agent does and how to split your time so that somebody sells every day.**
 
@@ -23,15 +23,15 @@ The steps climb the [validation hierarchy](02_Validation_Hierarchy.md) through i
 The lectures teach the same few rules again and again. Here they are in one place.
 
 1. **Run one loop a week, at least.** Start at Learn. The smallest test that reaches a real person, by name, by Friday ([Kickoff (M00), pp. 42 to 57](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=42)).
-2. **Keep every step under 4 hours.** A step that takes longer was too big. Steps inside it take minutes ([Kickoff (M00), p. 56](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=56), [Prototyping (M06), p. 77](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=77)).
+2. **Keep every step under 4 hours.** A step that takes longer was too big. Steps inside it take minutes ([Kickoff (M00), p. 56](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=56), [Prototyping (M06), p. 78](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=78)).
 3. **Think three hours, build one.** Of four hours for a prototype, spend three on what to build ([The solution space (M05), p. 61](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=61)).
-4. **Talk to people every day.** Fifteen a week is three a day ([Kickoff (M00), p. 55](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=55)). Test your prototype every day, with co-founders today, classmates tomorrow and your segment's canteen the day after. Only your segment counts toward the bar ([Prototyping (M06), p. 88](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=88)).
-5. **Split the work.** One founder leads the build, everyone brings users ([Prototyping (M06), p. 108](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=108)).
-6. **Sell every single day.** At least one founder, named on the pipeline. Building never pauses selling ([Product management and growth (M10), p. 82](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=82)). During a raise, one founder raises and the others keep selling ([Fundraising and Demo Day (M12), p. 40](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=40)).
-7. **Let your numbers pick build or grow.** They find you but don't stay? Build. They love it but can't find you? Grow ([Product management and growth (M10), p. 72](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=72)).
+4. **Talk to people every day.** Fifteen a week is three a day ([Kickoff (M00), p. 55](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=55)). Test your prototype every day, with co-founders today, classmates tomorrow and your segment's canteen the day after. Only your segment counts toward the bar ([Prototyping (M06), p. 89](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=89)).
+5. **Split the work.** One founder leads the build, everyone brings users ([Prototyping (M06), p. 109](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=109)).
+6. **Sell every single day.** At least one founder, named on the pipeline. Building never pauses selling ([Product management and growth (M10), p. 91](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=91)). During a raise, one founder raises and the others keep selling ([Fundraising and Demo Day (M12), p. 44](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=44)).
+7. **Let your numbers pick build or grow.** They find you but don't stay? Build. They love it but can't find you? Grow ([Product management and growth (M10), p. 81](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=81)).
 8. **Put the rocks in first.** What must happen next and keeps slipping goes into the week first, each with an owner and a day ([Founder health (M11), p. 129](../modules/11-founder-health/M11_Lecture_Founder-Health.pdf#page=129)).
-9. **Keep the process light.** One board with one thing in progress per person, one meeting every Monday that reads your numbers, and a plan hung on a date the world sets, such as a trade fair or Demo Day ([Product management and growth (M10), pp. 74 to 76](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=74)). At five people, Scrum and OKRs are overkill.
-10. **Zoom out every quarter.** Does your kill line still hold? ([The kill decision (M07), p. 77](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=77))
+9. **Keep the process light.** One board with one thing in progress per person, one meeting every Monday that reads your numbers, and a plan hung on a date the world sets, such as a trade fair or Demo Day ([Product management and growth (M10), pp. 83 to 85](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=83)). At five people, Scrum and OKRs are overkill.
+10. **Zoom out every quarter.** Does your kill line still hold? ([The kill decision (M07), p. 80](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=80))
 11. **Hand the typing to your agent.** If you do it twice, write it down, then turn it into a skill. Founders talk, decide and sell. Agents fill the records.
 
 ![Agent loop](media/pb-agent-loop.png "One iteration, from the brief to a version a user can try, takes 4 hours at most.")
@@ -228,7 +228,7 @@ The Ideas record, one row per idea.
 
 ### Skill: project-brief
 
-Step 06, from [Prototyping (M06), pp. 64 to 65](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=64). Ask it "Draft our project instructions from these files, eight headings. Leave Do not build empty, I write that one."
+Step 06, from [Prototyping (M06), pp. 65 to 66](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=65). Ask it "Draft our project instructions from these files, eight headings. Leave Do not build empty, I write that one."
 
 ````markdown
 ---
@@ -263,7 +263,7 @@ The MVP sentence, the map of the app's parts, the Interview Log with names remov
 
 ### Skill: review-before-users
 
-Step 06, from [Prototyping (M06), p. 70](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=70). A second agent, in a fresh session. Ask it "New version, before anyone else uses it. Attack it. Check every finding against the code before you report it."
+Step 06, from [Prototyping (M06), p. 71](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=71). A second agent, in a fresh session. Ask it "New version, before anyone else uses it. Attack it. Check every finding against the code before you report it."
 
 ````markdown
 ---
@@ -438,7 +438,7 @@ The Pipeline. This skill writes objection and objection_category. If the Pipelin
 
 ### Skill: log-price-test
 
-Step 09, from [From prototype to product (M09), pp. 22 to 23](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=22). Your price is a guess. Write the line first. Ask it "Log this test before anyone sees the price. Per recruiter seat, €99 a month, two months free on annual."
+Step 09, from [From prototype to product (M09), pp. 27 to 28](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=27). Your price is a guess. Write the line first. Ask it "Log this test before anyone sees the price. Per recruiter seat, €99 a month, two months free on annual."
 
 ````markdown
 ---
@@ -471,7 +471,7 @@ The Kill Criteria Log, one row per test. If it does not exist, create it with th
 
 ### Skill: follow-up-sequence
 
-Step 09, from [From prototype to product (M09), pp. 39 to 40](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=39). Write the follow-up once, then let it run. Ask it "Turn the follow-ups that worked with our first customers into this sequence. Keep our words. A reply goes to a founder."
+Step 09, from [From prototype to product (M09), pp. 44 to 45](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=44). Write the follow-up once, then let it run. Ask it "Turn the follow-ups that worked with our first customers into this sequence. Keep our words. A reply goes to a founder."
 
 ````markdown
 ---
@@ -504,7 +504,7 @@ The follow-ups that worked with the first customers, and the events the product 
 
 ### Skill: test-agent
 
-Step 09, from [From prototype to product (M09), pp. 67 to 68](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=67). Hand one chore to an agent you tested. Ask it "Run the trial-end agent on these 10 past cases, names removed. The expected answers are in the sheet. Log passes and cost."
+Step 09, from [From prototype to product (M09), pp. 70 to 71](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=70). Hand one chore to an agent you tested. Ask it "Run the trial-end agent on these 10 past cases, names removed. The expected answers are in the sheet. Log passes and cost."
 
 ````markdown
 ---
@@ -539,7 +539,7 @@ The agent's instructions, ten past cases from the team's records with names remo
 
 ### Skill: file-receipts
 
-Step 09, from [From prototype to product (M09), pp. 83 to 84](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=83). One team account, receipts from euro one. Ask it "File this month's invoices and the provider's fee statement in Receipts 2026. What is missing?"
+Step 09, from [From prototype to product (M09), pp. 96 to 97](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=96). One team account, receipts from euro one. Ask it "File this month's invoices and the provider's fee statement in Receipts 2026. What is missing?"
 
 ````markdown
 ---
@@ -646,7 +646,7 @@ Tools are examples, not endorsements. Fees and tools as checked in October 2026,
 | Conversations | Your call tool's recording, a [Whisper](https://github.com/openai/whisper)-based transcriber | Ask before you record, store it privately, take names out before any AI sees it |
 | Taking money | [Stripe Payment Links](https://docs.stripe.com/payment-links), 1.5% + €0.25 for standard EEA cards. [PayPal Business](https://www.paypal.com/business), 2.99% + €0.39. A numbered invoice from 001 with [Lexware Office](https://office.lexware.de) or [sevdesk](https://sevdesk.de) | One team account, never a private one. Send the link while you are still talking |
 | Checkout in the product | The provider's hosted checkout. Deploys from [Vercel](https://vercel.com), [Netlify](https://www.netlify.com) or [Cloudflare Pages](https://pages.cloudflare.com) | Count a payment when the provider's webhook says so, never from the success page. Secret keys live only on the server |
-| Team operations | Any sheet, any board | One North Star with an owner per driver, one board, one thing in progress per person |
+| Team operations | Any sheet, any board | One KPI tree with growth or margin on top and an owner per driver, one board, one thing in progress per person |
 
 **Before you trust an agent with real work,** read these four.
 
@@ -665,15 +665,15 @@ Tools are examples, not endorsements. Fees and tools as checked in October 2026,
 | Speed matters | Ship weekly, 15 users a week, 4 hours per step | [Kickoff (M00), pp. 54 to 56](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=54) |
 | One dummy per founder | Every founder builds one in 4 hours | [The solution space (M05), p. 26](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=26) |
 | Spend three hours thinking | Of four hours for a prototype | [The solution space (M05), p. 61](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=61) |
-| The agent loop | Brief, one step, test, review, save | [Prototyping (M06), p. 63](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=63) |
-| Test every day | Fast and approximate today, slow and accurate later | [Prototyping (M06), p. 88](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=88) |
-| Zoom out every quarter | Does your kill line still hold? | [The kill decision (M07), p. 77](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=77) |
-| The three stages | Problem space, solution space, growth phase | [Product management and growth (M10), p. 71](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=71) |
-| Build or grow | Your numbers decide | [Product management and growth (M10), p. 72](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=72) |
-| Heartbeats, one board, the weekly meeting | Light process for a small team | [Product management and growth (M10), pp. 74 to 76](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=74) |
-| The standing rule | Every day, at least one founder sells | [Product management and growth (M10), p. 82](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=82) |
+| The agent loop | Brief, one step, test, review, save | [Prototyping (M06), p. 64](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=64) |
+| Test every day | Fast and approximate today, slow and accurate later | [Prototyping (M06), p. 89](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=89) |
+| Zoom out every quarter | Does your kill line still hold? | [The kill decision (M07), p. 80](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=80) |
+| The three stages | Problem space, solution space, growth phase | [Product management and growth (M10), p. 78](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=78) |
+| Build or grow | Your numbers decide | [Product management and growth (M10), p. 81](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=81) |
+| Heartbeats, one board, the weekly meeting | Light process for a small team | [Product management and growth (M10), pp. 83 to 85](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=83) |
+| The standing rule | Every day, at least one founder sells | [Product management and growth (M10), p. 91](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=91) |
 | Pack the scary bits first | A week your team can hold that still sells | [Founder health (M11), p. 129](../modules/11-founder-health/M11_Lecture_Founder-Health.pdf#page=129) |
-| During a raise | One founder raises, the others keep selling | [Fundraising and Demo Day (M12), p. 40](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=40) |
+| During a raise | One founder raises, the others keep selling | [Fundraising and Demo Day (M12), p. 44](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=44) |
 
 The skill slides are linked at each skill above.
 

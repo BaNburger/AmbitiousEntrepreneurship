@@ -1,6 +1,6 @@
 # Framework 03: Build, Measure, Learn
 
-Updated: 2026-11-17.
+Updated: 2026-12-06.
 
 **One hypothesis, the smallest build, a line before the data, then a decision. Run the loop in a day, because speed is the only edge you have over a big company.**
 
@@ -111,7 +111,7 @@ A made-up day.
 
 Every loop ends in a decision. After a single test the decision is small, persevere and take the next step, or change the one thing the line says. For the venture as a whole, decide in three moves, in this order. The course runs them in The kill decision (M07), and you run them again whenever your records cross a line.
 
-1. **Your Kill Criteria Log decides first.** A line you crossed decides, and you do what it said. Overriding a line needs an artifact and a plain sentence in your read-out that you overrode your own line.
+1. **Your Kill Criteria Log speaks first.** A line you crossed starts the decision, and you do what it said. Overriding a line needs an artifact and a plain sentence in your read-out that you overrode your own line. The line is a number you picked, so it does not end the thinking: the call weighs problem, solution, traction, team, money and your life, and many founders make it too late.
 2. **The scorecard scores the rest.** Nine questions, each scored on an artifact, never on an opinion.
 3. **Announce the verdict** out loud, with the line or the score behind it. It stays provisional until the test of your monkey has run. Then you confirm it or change it.
 
@@ -153,7 +153,7 @@ Change one thing at a time. Change everything and you aren't pivoting, you're st
 
 ### Example: a scored verdict
 
-The made-up recruiting venture of the course, scored in The kill decision (M07). No open line was crossed, so the score decides.
+The made-up recruiting venture of the course, scored in The kill decision (M07). No open line was crossed, so the score carries it.
 
 | # | Score | Artifact |
 |---|---|---|
@@ -510,8 +510,8 @@ Reads the crossed row of the Kill Criteria Log and links the page in the Verdict
 | Four questions before you build | One iteration, 4 hours | [Prototyping (M06), pp. 77 and 93](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=93) |
 | List it | The pre-mortem and the check-assumptions skill | [The kill decision (M07), pp. 18 to 23](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=18) |
 | Rank it | Monkey first, the map, the feedback-to-hypotheses skill, test cheaply | [The kill decision (M07), pp. 31 to 39](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=31) |
-| Judge it | The log first, then nine questions, the read-the-log skill | [The kill decision (M07), pp. 46 to 56](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=46) |
-| Close it | The kill ritual, the kill-page skill, restart | [The kill decision (M07), pp. 63 to 72](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=63) |
+| Judge it | The log first, then nine questions, the read-the-log skill | [The kill decision (M07), pp. 46 to 58](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=46) |
+| Close it | The kill ritual, the kill-page skill, restart | [The kill decision (M07), pp. 65 to 75](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=65) |
 
 ## Go deeper
 

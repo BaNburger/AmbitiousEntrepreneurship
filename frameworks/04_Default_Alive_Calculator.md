@@ -1,6 +1,6 @@
 # Framework 04: Default Alive or Default Dead?
 
-Updated: 2026-11-17.
+Updated: 2026-12-06.
 
 **Will revenue cover your costs before the cash runs out? Work it out month by month, with the pay each founder needs, and look at the answer every month.**
 
@@ -135,11 +135,11 @@ The KPI Tracker from framework 06, one row per metric and one column per date. T
 | Slide | What it shows | Where |
 |---|---|---|
 | The cash constraint | Your startup is a loop that runs while cash is above zero | [Kickoff (M00), p. 40](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=40) |
-| The first question | Default alive or default dead? | [Fundraising and Demo Day (M12), p. 35](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=35) |
-| Work out yours | Three numbers, one answer, month by month | [Fundraising and Demo Day (M12), pp. 36 to 37](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=36) |
-| Unit economics | A customer who pays back three times what they cost | [Fundraising and Demo Day (M12), p. 38](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=38) |
-| Sources of money | Raise from strength, never to survive | [Fundraising and Demo Day (M12), p. 39](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=39) |
-| Transfer question | Profitable in month six, out of cash in month four | [Fundraising and Demo Day (M12), pp. 47 to 48](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=47) |
+| The first question | Default alive or default dead? | [Fundraising and Demo Day (M12), p. 36](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=36) |
+| Work out yours | Three numbers, one answer, month by month | [Fundraising and Demo Day (M12), pp. 37 to 38](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=37) |
+| Unit economics | A customer who pays back three times what they cost | [Fundraising and Demo Day (M12), p. 39](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=39) |
+| Sources of money | Raise from strength, never to survive | [Fundraising and Demo Day (M12), p. 43](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=43) |
+| Transfer question | Profitable in month six, out of cash in month four | [Fundraising and Demo Day (M12), pp. 51 to 52](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=51) |
 
 ## Go deeper
 

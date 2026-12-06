@@ -1,6 +1,6 @@
 # Homework 07: The Kill Decision
 
-Updated: 2026-11-17.
+Updated: 2026-12-06.
 
 **Test your monkey with 10 people per student from your segment against a line logged first, decide Go, Pivot or Kill on your Kill Criteria Log and scorecard, and bring the verdict and your next offer to the Module 08 check-in.** The learning floor is the scored verdict and the offer per team and 5 such people per student.
 
@@ -10,7 +10,7 @@ Updated: 2026-11-17.
 
 ![Critical by known](media/assumption-map.png "Test the critical unknown first, the monkey.")
 
-![GPK scorecard](media/gpk-scorecard.png "Your log decides first. The score decides the rest.")
+![GPK scorecard](media/gpk-scorecard.png "Your log speaks first. The score carries the rest, then you make the call.")
 
 ## What you come back with
 

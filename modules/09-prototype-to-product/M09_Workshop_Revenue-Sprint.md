@@ -1,12 +1,12 @@
 # Workshop 09: Revenue Sprint
 
-Updated: 2026-11-17.
+Updated: 2026-12-06.
 
 > Module 09 · From Prototype to Product · Workshop · [Goals M09-LG1 to LG4](README.md)
 
 ![Price from value](media/price-from-value.png "Step 1 places your test price.")
 
-![Payment webhook](media/payment-webhook.png "Step 2 builds this, in test mode.")
+![Payment recorded](media/payment-webhook.png "Step 2 builds this, in test mode.")
 
 By the start of Module 10, your team sells one offer at a price you tested, customers pay for it inside your live product without a founder in the sale, and the same offer sells again without custom work. Today you price it, build it and send people to it. Examples are made up, a tool nudging recruiters about quiet finalists.
 
@@ -40,8 +40,8 @@ By the start of Module 10, your team sells one offer at a price you tested, cust
 **Goal.** A test payment lands in your product's records.
 
 1. **Count the steps from yes to paid (5′),** then cut some.
-2. **Brief your coding agent (5′),** ask and webhook, in small steps.
-3. **Build in test mode (30′).** A hosted checkout, then a webhook that checks the signature and records each payment once. Stripe's test card is 4242 4242 4242 4242.
+2. **Brief your coding agent (5′),** the ask and the payment, in small steps.
+3. **Build in test mode (30′).** A hosted checkout or a payment link. Your agent makes the product record each payment once. Stripe's test card is 4242 4242 4242 4242.
     - Watch out. Secret keys live on the server. Never in the code, the chat or a public variable.
     - Watch out. Builder takes payments? Keep it till it stops you.
     - Selling B2B? An order form that issues the numbered invoice counts.

@@ -1,6 +1,6 @@
 # Framework 06: Product-Market Fit
 
-Updated: 2026-12-03.
+Updated: 2026-12-06.
 
 **Ask who would miss you, then count who came back. What people say points the way, what they do decides. Build only what makes paying customers stay.**
 
@@ -10,7 +10,7 @@ Updated: 2026-12-03.
 
 ![Leaky bucket](media/pmf-leaky-bucket.png "A model, 20 new a month. Who leaves sets your ceiling."){: style="max-height: 55mm" }
 
-![KPI tree](media/pmf-kpi-tree.png "One North Star, a few drivers, an owner each."){: style="max-height: 60mm" }
+![KPI tree](media/pmf-kpi-tree.png "Growth or margin on top, a few drivers, an owner each."){: style="max-height: 60mm" }
 
 ![Build or grow](media/pmf-build-or-grow.png "They leave? Build. They can't find you? Grow."){: style="max-height: 45mm" }
 
@@ -38,8 +38,8 @@ Superhuman shows the move ([Vohra, 2018](https://review.firstround.com/how-super
 
 ## How to act on it
 
-1. **Pick a North Star** that counts what customers get, not what you get. "Finalists nudged who replied, per week" for the recruiter tool, not revenue, sign-ups or page views. Revenue follows from it.
-2. **Draw the KPI tree.** Under the North Star, new customers, retention and engagement, each driver with one owner and one lever.
+1. **Put your number on top.** The growth rate for a startup, the profit margin for a small business, as you chose in Team foundations (M01). What customers get is a driver under engagement: "Finalists nudged who replied, per week" for the recruiter tool, not sign-ups or page views.
+2. **Draw the KPI tree.** Under the top, new customers, retention and engagement, each driver with one owner and one lever.
 3. **Count active by the outcome.** "Reached the outcome in the last 7 days", not "5 minutes on the site". Your product already writes a row each time.
 4. **Write every request as a bet** before you build it. Who asked, do they pay, which driver it moves, the effect you expect by when. Afterwards, the result.
 5. **Keep what payers need, bury the rest.** A bet survives if a paying customer asked and it deepens their outcome, or if it fixes why someone left.
@@ -99,11 +99,11 @@ Your agent keeps these records in any spreadsheet, Notion table or file your tea
 date_first_used,user,role_segment,in_segment,brought_by,came_from,without_help,reached_outcome,came_back,what_stopped_them,fix_shipped,asked_to_pay
 ```
 
-**KPI Tracker.** One row per metric, one column per module or Monday. The North Star and its drivers sit on top.
+**KPI Tracker.** One row per metric, one column per module or Monday. The top of your tree and its drivers sit first.
 
 | Row | What goes in |
 |---|---|
-| North Star | Your weekly count of what customers get |
+| Top of the tree | Your growth rate (startup) or profit margin (small business), per week |
 | One row per driver | Its number, with the owner and the lever in the row name |
 | Activated users | Reached the outcome |
 | Came back unprompted | From the Use Log |
@@ -244,9 +244,9 @@ The KPI Tracker, one row per metric and one column per Monday.
 `metric,owner,lever,<date>,<date>,…`
 
 ## Steps
-1. Open the KPI Tracker. If it does not exist, create it with the columns under Record and one row per metric: the North Star, one row per driver with owner and lever, activated users, came back unprompted, asks made, paying customers, repeat customers, very disappointed of n asked, revenue, burn, cash, runway.
+1. Open the KPI Tracker. If it does not exist, create it with the columns under Record and one row per metric: the top of the tree, one row per driver with owner and lever, activated users, came back unprompted, asks made, paying customers, repeat customers, very disappointed of n asked, revenue, burn, cash, runway.
 2. Add today's column.
-3. Count the North Star and every driver from the event and payment records, the way the team defined them.
+3. Count the top of the tree and every driver from the event and payment records, the way the team defined them.
 4. Fill the other rows from the Use Log, the Pipeline and the bank export.
 5. Compare each number with last week's. Flag every driver that did not move, and name its owner.
 
@@ -256,7 +256,7 @@ The KPI Tracker, one row per metric and one column per Monday.
 - A number you cannot count from the records stays empty and is named.
 
 ## Good and weak
-- Good: "North Star 41, up from 33. Agencies active 5 of 6. Flat: nudges per agency at 9 (Jonas), reply rate at 91% (Jonas)."
+- Good: "Growth +20% in 7 days, 5 to 6 paying agencies. Finalists nudged who replied 41, up from 33. Agencies active 5 of 6. Flat: nudges per agency at 9 (Jonas), reply rate at 91% (Jonas)."
 - Weak: "Metrics look good this week."
 
 ## Check before you answer
@@ -388,7 +388,7 @@ description: Prepares the team's weekly Monday review in four items from the KPI
 # monday-review
 
 ## Steps
-1. The tree. The North Star and every driver against the week before, with owners. Name what did not move.
+1. The tree. The top of the tree and every driver against the week before, with owners. Name what did not move.
 2. Last week's bets. Each shipped bet against its expected effect, hit or missed, with the number.
 3. The coming week. The Now list, one bet per founder, and the no's drafted but not yet sent.
 4. Selling. Who is on the pipeline, how many asks were made, who follows up with whom.
@@ -412,16 +412,17 @@ description: Prepares the team's weekly Monday review in four items from the KPI
 
 | Slide | What it shows | Where |
 |---|---|---|
-| Two questions per user | The Use Log and the log-session skill | [Prototyping (M06), pp. 91 to 92](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=91) |
-| Churn | Your mathematical limit to growth | [Product management and growth (M10), p. 18](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=18) |
-| Retention and cohorts | Count from records, per cohort, in counts | [Product management and growth (M10), pp. 19 to 21](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=19) |
-| The Sean Ellis question | A compass, with its 95% range | [Product management and growth (M10), p. 22](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=22) |
-| Compass and verdict | What they say points, what they do decides | [Product management and growth (M10), p. 23](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=23) |
-| Ideal customer | Superhuman from 22% to 58% | [Product management and growth (M10), pp. 24 to 25](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=24) |
-| North Star and KPI tree | One number, an owner per driver, active by outcome | [Product management and growth (M10), pp. 34 to 41](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=34) |
-| Bets, the filter, RICE | Build less, refuse more | [Product management and growth (M10), pp. 52 to 59](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=52) |
-| Saying no | A no with a workaround keeps the customer | [Product management and growth (M10), pp. 60 to 61](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=60) |
-| Build or grow and the Monday review | The tree decides, the week runs on one meeting | [Product management and growth (M10), pp. 72 to 78](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=72) |
+| Two questions per user | The Use Log and the log-session skill | [Prototyping (M06), pp. 92 to 93](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=92) |
+| Churn | Your mathematical limit to growth | [Product management and growth (M10), pp. 18 to 20](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=18) |
+| Retention and cohorts | Count from records, per cohort, in counts | [Product management and growth (M10), pp. 22 to 25](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=22) |
+| The Sean Ellis question | A compass, with its 95% range | [Product management and growth (M10), p. 27](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=27) |
+| Compass and verdict | What they say points, what they do decides | [Product management and growth (M10), p. 28](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=28) |
+| Ideal customer | Superhuman from 22% to 58% | [Product management and growth (M10), pp. 29 to 30](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=29) |
+| KPI tree | Growth or margin on top, an owner per driver, active by outcome | [Product management and growth (M10), pp. 39 to 49](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=39) |
+| User stories, RICE, Now, Next, Later | Rank the requests of paying users | [Prototype to product (M09), pp. 74 to 81](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=74) |
+| Bets and the filter | Build less, refuse more | [Product management and growth (M10), pp. 58 to 65](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=58) |
+| Saying no | A no with a workaround keeps the customer | [Product management and growth (M10), pp. 67 to 68](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=67) |
+| Build or grow and the Monday review | The tree decides, the week runs on one meeting | [Product management and growth (M10), pp. 81 to 87](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=81) |
 
 ## Go deeper
 
