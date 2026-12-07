@@ -1,10 +1,10 @@
 # Framework 02: The Validation Hierarchy
 
-Updated: 2026-12-03.
+Updated: 2026-12-07.
 
 **Know what your evidence is worth. Climb from what people say to what they do to what they pay, one rung at a time, and let your agent place every result on the pyramid.**
 
-> Framework 02 · The validation hierarchy · Taught in [Validating problems (M04)](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=14) · The cornerstone of every module, from [Kickoff (M00)](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=51) to [Finding first users (M08)](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=93)
+> Framework 02 · The validation hierarchy · Taught in [Validating problems (M04)](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=14) · The cornerstone of every module, from [Kickoff (M00)](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=51) to [Finding first users (M08)](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=112)
 
 ## What you learned
 
@@ -401,7 +401,7 @@ The team's records with names removed: interview log, pain map, test cards, traf
 | Find where your segment converts | The TurbineTrack example and the traffic-sources skill | [Validating problems (M04), pp. 92 and 93](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=92) |
 | Every prototype answers one question | Rungs 3 to 6, module by module | [Prototyping (M06), p. 20](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=20) |
 | Will they pay? Then ask for money | Rung six | [The kill decision (M07), p. 38](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=38) |
-| From today you climb to the wallet | Rung six, in practice | [Finding first users (M08), p. 106](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=106) |
+| From today you climb to the wallet | Rung six, in practice | [Finding first users (M08), p. 112](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=112) |
 
 ## Go deeper
 

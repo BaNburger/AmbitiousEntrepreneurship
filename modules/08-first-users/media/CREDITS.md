@@ -1,6 +1,6 @@
 # Photo credits
 
-Updated: 2026-12-03.
+Updated: 2026-12-07.
 
 Stock photos in this folder come from Pexels under the [Pexels License](https://www.pexels.com/license/) or from Pixabay under the [Pixabay Content License](https://pixabay.com/service/license-summary/). They keep their own licence and are not covered by the course's CC BY-NC-SA licence. The slide that shows a photo credits it in its source line.
 
@@ -36,3 +36,4 @@ Stock photos in this folder come from Pexels under the [Pexels License](https://
 | `m08-animal-mouse.jpg` | [Pixabay 1708347](https://pixabay.com/photos/mouse-rodent-mammal-nager-nature-1708347/) | [Alexas_Fotos](https://pixabay.com/users/Alexas_Fotos-686414/) | 2026-12-03 | A wood mouse |
 | `m08-animal-fly.jpg` | [Pixabay 1122462](https://pixabay.com/photos/housefly-insect-animal-wings-fly-1122462/) | [ROverhate](https://pixabay.com/users/ROverhate-1759589/) | 2026-12-03 | A housefly, close up |
 | `m08-animal-brontosaurus.jpg` | [Pixabay 4475295](https://pixabay.com/photos/dinosaur-primeval-times-lizards-4475295/) | [Frank_P_AJJ74](https://pixabay.com/users/Frank_P_AJJ74-1589101/) | 2026-12-03 | A life-size brontosaurus model in a park |
+| `m08-executive-office.jpg` | [Pixabay 730681](https://pixabay.com/photos/office-sitting-room-executive-730681/) | [MagicDesk](https://pixabay.com/users/MagicDesk-930274/) | 2026-12-03 | An empty executive office with a large desk and a view through floor-to-ceiling windows |
