@@ -1,6 +1,6 @@
 # Workshop 10: Feature Graveyard
 
-Updated: 2026-12-06.
+Updated: 2026-12-08.
 
 > Module 10 · Product Management & Growth · Workshop · [Goals M10-LG1 to LG4](README.md)
 
@@ -14,7 +14,7 @@ By the start of Module 11, your team knows which customers your product keeps an
 |---|---|---|
 | 25′ | 1 · Count who stayed | A line, customers marked, question sent |
 | 30′ | 2 · One number, every bet | Your tree, every request a bet |
-| 35′ | 3 · Bury, choose, commit | No's sent, build or grow, Now list, targets |
+| 35′ | 3 · Bury, choose, commit | No's sent, yeses placed, Now list, targets |
 
 ### Step 1 · Count who stayed (25′)
 
@@ -49,19 +49,19 @@ By the start of Module 11, your team knows which customers your product keeps an
 
 ### Step 3 · Bury, choose, commit (35′)
 
-**Goal.** Say no, pick the stretch, commit.
+**Goal.** Say no, place your yeses, commit.
 
 1. **Bury the rest (7′),** one line each on why.
 2. **Write the no (8′)** to each paying customer who asked, with a way around. Send one now.
-3. **Choose build or grow (5′).** They stay but few find you? Grow. They find you but leave? Build.
+3. **Place your yeses (5′),** one per founder, each on a branch. Leaving? Retention. Few new? New customers. Less use? Engagement.
 4. **Set Now, Next, Later (5′)** against a date you can't move, like Demo Day. One Now bet per founder at most.
 5. **Commit to the bar (10′).** "Reach €3,000 cumulative revenue from outside your social graph, shown in your payment dashboard or on paid numbered invoices. The learning floor is €1,000 cumulative." Name your pipeline founder, each founder's target and your midweek pace.
 
 | Good | Weak |
 |---|---|
-| To Lena, "No ATS sync this month. Export the CSV instead." 5 of 6 stay, few find us. Grow. | "Great idea, it's on our roadmap!" Nine features in Now. |
+| To Lena, "No ATS sync this month. Export the CSV instead." 2 of 6 left. Two yeses to retention. | "Great idea, it's on our roadmap!" Nine features in Now. |
 
-**Output.** No's sent, build or grow, Now list, targets.
+**Output.** No's sent, yeses placed, Now list, targets.
 
 ## Arrived empty-handed?
 

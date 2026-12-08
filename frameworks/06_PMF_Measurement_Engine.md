@@ -1,6 +1,6 @@
 # Framework 06: Product-Market Fit
 
-Updated: 2026-12-06.
+Updated: 2026-12-08.
 
 **Ask who would miss you, then count who came back. What people say points the way, what they do decides. Build only what makes paying customers stay.**
 
@@ -12,7 +12,7 @@ Updated: 2026-12-06.
 
 ![KPI tree](media/pmf-kpi-tree.png "Growth or margin on top, a few drivers, an owner each."){: style="max-height: 60mm" }
 
-![Build or grow](media/pmf-build-or-grow.png "They leave? Build. They can't find you? Grow."){: style="max-height: 45mm" }
+![Your yeses on the tree](media/pmf-yeses-on-the-tree.png "One yes per founder, each on a branch of your tree. Made up."){: style="max-height: 30mm" }
 
 ## The idea
 
@@ -41,12 +41,12 @@ Superhuman shows the move ([Vohra, 2018](https://review.firstround.com/how-super
 1. **Put your number on top.** The growth rate for a startup, the profit margin for a small business, as you chose in Team foundations (M01). What customers get is a driver under engagement: "Finalists nudged who replied, per week" for the recruiter tool, not sign-ups or page views.
 2. **Draw the KPI tree.** Under the top, new customers, retention and engagement, each driver with one owner and one lever.
 3. **Count active by the outcome.** "Reached the outcome in the last 7 days", not "5 minutes on the site". Your product already writes a row each time.
-4. **Write every request as a bet** before you build it. Who asked, do they pay, which driver it moves, the effect you expect by when. Afterwards, the result.
+4. **Write every request as a bet** before you build it. Who asked, do they pay, which branch of your tree it moves and the driver it changes (no branch, no bet), the effect you expect by when. Afterwards, the result.
 5. **Keep what payers need, bury the rest.** A bet survives if a paying customer asked and it deepens their outcome, or if it fixes why someone left.
 6. **Rank the keepers with RICE,** reach × impact × confidence ÷ effort ([McBride, Intercom](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/)). The score sorts the list, it doesn't decide. A fix for why customers leave can jump the queue.
 7. **Say no kindly,** even to a customer who pays. Say why, and give them a way to get the job done today.
 8. **Read the tree every Monday.** The tree against last week, last week's bets against their expected effect, the coming week's Now list and the no's to send, and who sells.
-9. **Build or grow?** They find you but don't stay? Build. They love it but can't find you? Grow. Every quarter, decide go, pivot or kill per initiative on the line you wrote when it started.
+9. **Spend your yeses where the tree is stuck.** You have about one yes per founder per stretch, each on a branch of your tree. They find you but don't stay? Retention. They stay but few find you? New customers, and one founder keeps selling. They stay but use it less? Engagement. Tech debt gets the time the bets leave and takes a bet's place when it gets severe. Every quarter, decide go, pivot or kill per initiative on the line you wrote when it started.
 
 ![Active by outcome](media/pmf-active-by-outcome.png "Active by the outcome, 5 of 6. By minutes, all 6 would look fine. Made up."){: style="max-height: 70mm" }
 
@@ -189,7 +189,7 @@ The Use Log, one row per user.
 
 ### Skill: count-keepers
 
-Reads who came back, per cohort and in counts, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=21). Ask it "Fill the Pipeline from these rows and my call with Agency 2. Counts, not percentages."
+Reads who came back, per cohort and in counts, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=25). Ask it "Fill the Pipeline from these rows and my call with Agency 2. Counts, not percentages."
 
 ````markdown
 ---
@@ -229,7 +229,7 @@ The Pipeline, one row per person asked, then per payment. This skill writes back
 
 ### Skill: fill-tracker
 
-Fills the KPI Tracker every Monday, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=40). Ask it "Fill today's column from the records. Flag every driver that did not move."
+Fills the KPI Tracker every Monday, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=50). Ask it "Fill today's column from the records. Flag every driver that did not move."
 
 ````markdown
 ---
@@ -266,7 +266,7 @@ The KPI Tracker, one row per metric and one column per Monday.
 
 ### Skill: write-bet
 
-Turns a request into a bet before anyone builds, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=53). Ask it "Turn Lena's message into a bet. Who asked, do they pay, which driver."
+Turns a request into a bet before anyone builds, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=65). Ask it "Turn Lena's message into a bet. Who asked, do they pay, which branch?"
 
 ````markdown
 ---
@@ -292,6 +292,7 @@ Bets, one row per request, idea or fix.
 ## Rules
 - Never write the expected effect yourself. It is the guess the founders want to be held to.
 - Today's date goes in date_written. Nothing is built before it.
+- A request that moves no branch of the tree is no bet. "A nicer look" or "investors want AI" names no branch, so say so and draft a kind no.
 
 ## Good and weak
 - Good: "Quiet-finalist alert in Slack. Asked by Lena and 2 more agencies, all paying. Driver: nudges per agency, now 9. Expected effect: for you to write."
@@ -304,7 +305,7 @@ Bets, one row per request, idea or fix.
 
 ### Skill: score-bets
 
-Ranks the keepers with RICE, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=57). Ask it "Score these bets with RICE. Reach from the Pipeline. Ask us for impact and confidence."
+Ranks the keepers with RICE, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=68). Ask it "Score these bets with RICE. Reach from the Pipeline. Ask us for impact and confidence."
 
 ````markdown
 ---
@@ -341,7 +342,7 @@ Bets. This skill fills reach and score, and only copies impact, confidence and e
 
 ### Skill: kind-no
 
-Drafts the no to a request you buried, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=61). Ask it "Draft the no to Lena on the ATS sync. Say why, and give her a way to get the job done today."
+Drafts the no to a request you buried, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=71). Ask it "Draft the no to Lena on the ATS sync. Say why, and give her a way to get the job done today."
 
 ````markdown
 ---
@@ -377,7 +378,7 @@ Bets. This skill fills told_no_on once a founder has sent the no.
 
 ### Skill: monday-review
 
-Prepares the weekly meeting, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=77). Ask it "Prepare the Monday review from the KPI Tracker, the board and the Pipeline."
+Prepares the weekly meeting, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=89). Ask it "Prepare the Monday review from the KPI Tracker, the board and the Pipeline."
 
 ````markdown
 ---
@@ -418,11 +419,11 @@ description: Prepares the team's weekly Monday review in four items from the KPI
 | The Sean Ellis question | A compass, with its 95% range | [Product management and growth (M10), p. 27](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=27) |
 | Compass and verdict | What they say points, what they do decides | [Product management and growth (M10), p. 28](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=28) |
 | Ideal customer | Superhuman from 22% to 58% | [Product management and growth (M10), pp. 29 to 30](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=29) |
-| KPI tree | Growth or margin on top, an owner per driver, active by outcome | [Product management and growth (M10), pp. 39 to 49](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=39) |
+| KPI tree | Growth or margin on top, an owner per driver, active by outcome | [Product management and growth (M10), pp. 39 to 51](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=39) |
 | User stories, RICE, Now, Next, Later | Rank the requests of paying users | [Prototype to product (M09), pp. 74 to 81](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=74) |
-| Bets and the filter | Build less, refuse more | [Product management and growth (M10), pp. 58 to 65](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=58) |
-| Saying no | A no with a workaround keeps the customer | [Product management and growth (M10), pp. 67 to 68](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=67) |
-| Build or grow and the Monday review | The tree decides, the week runs on one meeting | [Product management and growth (M10), pp. 81 to 87](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=81) |
+| Bets and the filter | Build less, refuse more | [Product management and growth (M10), pp. 60 to 68](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=60) |
+| Saying no | A no with a workaround keeps the customer | [Product management and growth (M10), pp. 70 to 71](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=70) |
+| Your yeses and the Monday review | The tree decides where they go, the week runs on one meeting | [Product management and growth (M10), pp. 84 to 90](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=84) |
 
 ## Go deeper
 

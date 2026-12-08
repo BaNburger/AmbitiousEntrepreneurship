@@ -1,6 +1,6 @@
 # Homework 10: Product Management & Growth
 
-Updated: 2026-12-06.
+Updated: 2026-12-08.
 
 **Reach €3,000 cumulative revenue from outside your social graph, shown in your payment dashboard or on paid numbered invoices.** The learning floor is €1,000 cumulative.
 
@@ -12,7 +12,7 @@ Updated: 2026-12-06.
 
 ![KPI tree](media/kpi-tree.png "One number, a few drivers, an owner each."){: style="max-height: 60mm" }
 
-![Build or grow](media/build-or-grow.png "Pick the stretch from your tree."){: style="max-height: 45mm" }
+![Yeses on the tree](media/yeses-on-the-tree.png "One yes per founder, each on a branch of your tree. Made up."){: style="max-height: 30mm" }
 
 ## What you come back with
 
@@ -80,7 +80,7 @@ In your records.
 
 ## What Module 11 needs
 
-Your KPI tree and its numbers, who stays and why, build or grow, your pipeline founder.
+Your KPI tree and its numbers, who stays and why, where your yeses went, your pipeline founder.
 
 ## Pre-read for Module 11
 

@@ -1,6 +1,6 @@
 # Framework 05: The Playbook
 
-Updated: 2026-12-07.
+Updated: 2026-12-08.
 
 **Run the course as one loop after another, toward first revenue and then toward 10x. Each step says what you do, what your agent does and how to split your time so that somebody sells every day.**
 
@@ -27,10 +27,10 @@ The lectures teach the same few rules again and again. Here they are in one plac
 3. **Think three hours, build one.** Of four hours for a prototype, spend three on what to build ([The solution space (M05), p. 61](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=61)).
 4. **Talk to people every day.** Fifteen a week is three a day ([Kickoff (M00), p. 55](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=55)). Test your prototype every day, with co-founders today, classmates tomorrow and your segment's canteen the day after. Only your segment counts toward the bar ([Prototyping (M06), p. 89](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=89)).
 5. **Split the work.** One founder leads the build, everyone brings users ([Prototyping (M06), p. 109](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=109)).
-6. **Sell every single day.** At least one founder, named on the pipeline. Building never pauses selling ([Product management and growth (M10), p. 91](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=91)). During a raise, one founder raises and the others keep selling ([Fundraising and Demo Day (M12), p. 44](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=44)).
-7. **Let your numbers pick build or grow.** They find you but don't stay? Build. They love it but can't find you? Grow ([Product management and growth (M10), p. 81](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=81)).
+6. **Sell every single day.** At least one founder, named on the pipeline. Building never pauses selling ([Product management and growth (M10), p. 94](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=94)). During a raise, one founder raises and the others keep selling ([Fundraising and Demo Day (M12), p. 44](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=44)).
+7. **Spend your yeses where the tree is stuck.** About one yes per founder per stretch, each on a branch of your KPI tree. They find you but don't stay? Retention. They stay but few find you? New customers. They use it less? Engagement. Tech debt gets the time the bets leave ([Product management and growth (M10), p. 84](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=84)).
 8. **Put the rocks in first.** What must happen next and keeps slipping goes into the week first, each with an owner and a day ([Founder health (M11), p. 129](../modules/11-founder-health/M11_Lecture_Founder-Health.pdf#page=129)).
-9. **Keep the process light.** One board with one thing in progress per person, one meeting every Monday that reads your numbers, and a plan hung on a date the world sets, such as a trade fair or Demo Day ([Product management and growth (M10), pp. 83 to 85](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=83)). At five people, Scrum and OKRs are overkill.
+9. **Keep the process light.** One board with one thing in progress per person, one meeting every Monday that reads your numbers, and a plan hung on a date the world sets, such as a trade fair or Demo Day ([Product management and growth (M10), pp. 86 to 88](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=86)). At five people, Scrum and OKRs are overkill.
 10. **Zoom out every quarter.** Does your kill line still hold? ([The kill decision (M07), p. 80](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=80))
 11. **Hand the typing to your agent.** If you do it twice, write it down, then turn it into a skill. Founders talk, decide and sell. Agents fill the records.
 
@@ -112,7 +112,7 @@ Each step names the module's core question, what you do, the bar its homework se
 
 **10 · Product management and growth (M10).** What do you build next, and what do you refuse to build?
 
-- **Do.** Count who stays and who leaves, focus on one number and its drivers, write every request as a bet, and run the week on build or grow.
+- **Do.** Count who stays and who leaves, focus on one number and its drivers, write every request as a bet, and spend the week's yeses where the tree is stuck.
 - **Bar.** "Reach €3,000 cumulative revenue from outside your social graph, shown in your payment dashboard or on paid numbered invoices. The learning floor is €1,000 cumulative." ([Homework 10](../modules/10-product-management/M10_Homework.md))
 - **Your agent.** [count-keepers](06_PMF_Measurement_Engine.md#skill-count-keepers), [fill-tracker](06_PMF_Measurement_Engine.md#skill-fill-tracker), [write-bet](06_PMF_Measurement_Engine.md#skill-write-bet), [score-bets](06_PMF_Measurement_Engine.md#skill-score-bets), [kind-no](06_PMF_Measurement_Engine.md#skill-kind-no), [monday-review](06_PMF_Measurement_Engine.md#skill-monday-review).
 
@@ -668,10 +668,10 @@ Tools are examples, not endorsements. Fees and tools as checked in October 2026,
 | The agent loop | Brief, one step, test, review, save | [Prototyping (M06), p. 64](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=64) |
 | Test every day | Fast and approximate today, slow and accurate later | [Prototyping (M06), p. 89](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=89) |
 | Zoom out every quarter | Does your kill line still hold? | [The kill decision (M07), p. 80](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=80) |
-| The three stages | Problem space, solution space, growth phase | [Product management and growth (M10), p. 78](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=78) |
-| Build or grow | Your numbers decide | [Product management and growth (M10), p. 81](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=81) |
-| Heartbeats, one board, the weekly meeting | Light process for a small team | [Product management and growth (M10), pp. 83 to 85](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=83) |
-| The standing rule | Every day, at least one founder sells | [Product management and growth (M10), p. 91](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=91) |
+| The three stages | Problem phase, solution phase, growth phase | [Product management and growth (M10), p. 81](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=81) |
+| Your yeses | One per founder, where the tree is stuck | [Product management and growth (M10), p. 84](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=84) |
+| Heartbeats, one board, the weekly meeting | Light process for a small team | [Product management and growth (M10), pp. 86 to 88](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=86) |
+| The standing rule | Every day, at least one founder sells | [Product management and growth (M10), p. 94](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=94) |
 | Pack the scary bits first | A week your team can hold that still sells | [Founder health (M11), p. 129](../modules/11-founder-health/M11_Lecture_Founder-Health.pdf#page=129) |
 | During a raise | One founder raises, the others keep selling | [Fundraising and Demo Day (M12), p. 44](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=44) |
 
