@@ -1,6 +1,6 @@
 # Workshop 09: Revenue Sprint
 
-Updated: 2026-12-06.
+Updated: 2026-12-08.
 
 > Module 09 · From Prototype to Product · Workshop · [Goals M09-LG1 to LG4](README.md)
 
@@ -10,7 +10,7 @@ Updated: 2026-12-06.
 
 By the start of Module 10, your team sells one offer at a price you tested, customers pay for it inside your live product without a founder in the sale, and the same offer sells again without custom work. Today you price it, build it and send people to it. Examples are made up, a tool nudging recruiters about quiet finalists.
 
-**Bring.** Laptops, your repository and coding agent, your Module 08 records, and a team payment account. Live mode may need your trade registration.
+**Bring.** Laptops, your repository and coding agent, your records, and a team payment account. Live mode may need your trade registration.
 
 ## The 90 minutes
 
@@ -26,8 +26,8 @@ By the start of Module 10, your team sells one offer at a price you tested, cust
 
 1. **Name the unit (4′)** that grows with their value. Seat, use, outcome or once.
 2. **Price from value (6′),** what the problem costs them and what they pay today. Cost is only the floor.
-3. **Pick the price to test (5′)** from your Module 08 price. Survey answers can pick it, only payments test it.
-4. **Log your line (5′)** in the Kill Criteria Log with your midweek date, before anyone sees the price. A kill line is a result you count, a date, and what you do if you cross it, written down before the data comes in. Or adopt the homework's.
+3. **Pick the price to test (5′)** from your last price. Survey answers can pick it, only payments test it.
+4. **Log your line (5′),** yours or the homework's, in the Kill Criteria Log with your midweek date, before anyone sees the price. A kill line is your guess before the data: what you expect to count, and the date you sit down and decide. It is a tripwire, not a scoreboard. Results come late and in small numbers, so you cannot watch it in real time. Watch your pace every day.
 
 | Good | Weak |
 |---|---|
@@ -59,8 +59,8 @@ By the start of Module 10, your team sells one offer at a price you tested, cust
 
 1. **Check the plumbing (4′).** Money lands on the team's account. Invoices carry a number and, under €25,000, the § 19 line.
 2. **Switch to live (4′).** Not verified yet? Invoice meanwhile.
-3. **Send the first people (7′)** to the product, Module 08's "not now" first.
-4. **Commit to the bar (5′).** "Run your price test, let customers pay inside your live product without a founder in the sale, and reach €1,000 cumulative revenue from outside your social graph, with the same offer bought by more than one customer. The learning floor is €500 cumulative, with at least one payment made inside your product." Each founder names a count. Set your midweek euros.
+3. **Send the first people (7′)** to the product, your "not now" list first.
+4. **Commit to the bar (5′).** "Run your price test, let customers pay inside your live product without a founder in the sale, and reach €1,000 cumulative revenue from outside your social graph, with the same offer bought by more than one customer. The learning floor is €500 cumulative, with at least one payment made inside your product." Each founder names a count.
 
 | Good | Weak |
 |---|---|

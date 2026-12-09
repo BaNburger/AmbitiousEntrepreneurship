@@ -1,8 +1,8 @@
 # Homework 00: Kickoff
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
-**Write 3 problem hypotheses and hold 15 problem conversations with named people, learning what the problem costs each of them today, and come back with 3 people who agreed to a next step.** The learning floor is 3 hypotheses and 5 conversations with 1 next step.
+**Write 3 problem hypotheses and hold 15 problem conversations with named people, learning what the problem costs each of them today, and come back with 3 people who agreed to a next step.** The learning floor is 3 hypotheses and 5 conversations with 1 next step. That is 3 conversations a day for the full bar.
 
 > Module 00 · Kickoff · Homework · [Goals M00-LG1 to LG4](README.md)
 
@@ -10,11 +10,11 @@ Updated: 2026-11-17.
 
 | ![Build-Measure-Learn](media/build-measure-learn.png) | ![Evidence pyramid](media/evidence-pyramid-paid.png) |
 |---|---|
-| You started the loop. Close it by Module 01. | You start at the bottom. It's a signal until somebody pays. |
+| You started the loop. Close it by Team foundations (M01). | You start at the bottom. It's a signal until somebody pays. |
 
 ## What you come back with
 
-Look for a problem, not a solution. Come back with one worth digging into, and with your first sales leads. Solutions come in Module 05.
+Look for a problem, not a solution. Come back with one worth digging into, and with your first sales leads. Solutions come in Solution space (M05).
 
 Paul Graham calls a good problem a [narrow, deep well](https://paulgraham.com/startupideas.html). A few people want it fixed badly, not many a little.
 
@@ -39,9 +39,11 @@ Give your riskiest hypothesis the first 10 conversations. One counts once held, 
 
 ## Your kill line
 
-A kill line is a result you count, a date, and what you do if you cross it. Log yours before your first conversation, or use this one from the [Validation Hierarchy](../../frameworks/02_Validation_Hierarchy.md).
+A kill line is your guess before the data: what you expect to count, and the date you sit down and decide. It is a tripwire, not a scoreboard. Results come late and in small numbers, so you cannot watch it in real time. Watch your pace every day.
 
-> If, by the start of Module 01, fewer than 3 of the first 10 people I talk to about a hypothesis describe the problem before I name it, I drop that hypothesis and test the next one.
+Log yours before your first conversation in this form, `By <date> we expect <count>. Under it, we sit down that day and decide: <switch segment, switch problem or kill>.` Or use this one from the [Validation Hierarchy](../../frameworks/02_Validation_Hierarchy.md).
+
+> By the start of Team foundations (M01), I expect at least 3 of the first 10 people I talk to about a hypothesis to describe the problem before I name it. Under it, I sit down that day and decide: test the next hypothesis, switch segment or kill.
 
 Under 10 conversations by then? It stays open.
 
@@ -70,7 +72,7 @@ In your team's own records.
 - **[Interview Log](../../frameworks/01_Mom_Test.md#your-records).** One row per conversation, right after it. Quote, cost, raised unprompted, next step.
 - **[Kill Criteria Log](../../frameworks/03_Build_Measure_Learn.md#your-records).** Ranked hypotheses, their evidence, your line and result.
 - **[Assumptions](../../frameworks/03_Build_Measure_Learn.md#your-records).** Your riskiest assumption first.
-- **Read-out.** One slide for Module 01, roles not names. Target against actual, Facts, Numbers, Quotes, Images, what you learned and need, who you'd build with.
+- **Read-out.** One slide for Team foundations (M01), roles not names. Target against actual, Facts, Numbers, Quotes, Images, what you learned and need, who you'd build with.
 
 ## By archetype
 
@@ -88,13 +90,13 @@ Read the [Sono Motors case](M00_Case_SonoMotors.md) at home this week with these
 2. Which belief about its customers did the Sion plan rest on, and what in the case tells you whether that belief had been tested by December 2022?
 3. You are Hahn and Christians on 8 December 2022. Is a 50-day call to prepay the equivalent of 3,500 Sions the right test of the demand you claim? What result, by what date, should end the Sion?
 
-## What Module 01 needs
+## What Team foundations (M01) needs
 
-Module 01 forms teams, so meet people who share your problem space now. Bring a one-minute pitch with who has your problem, its cost, one quote and the skill you miss.
+Team foundations (M01) forms teams, so meet people who share your problem space now. Bring a one-minute pitch with who has your problem, its cost, one quote and the skill you miss.
 
-## Pre-read for Module 01: ProGlove
+## Pre-read for Team foundations (M01): ProGlove
 
-A second case, for next week. Read the [ProGlove case](../01-team-foundations/M01_Case_ProGlove.md) before Module 01 and prepare these questions.
+A second case, for Team foundations (M01). Read the [ProGlove case](../01-team-foundations/M01_Case_ProGlove.md) before that session and prepare these questions.
 
 1. **(M01-LG1)** Draw the skill bars and the appetite of ProGlove's four founders and Manuel Bönisch across tech, product and sales, as they stood in autumn 2018. Use only what the case and Exhibits 2 and 4 show, and mark each entry as documented or your guess. Which gap would stop ProGlove from growing the way its founders and investors said they wanted?
 2. **(M01-LG1, M01-LG2)** The founders could close that gap by learning, by recruiting or by paying for help. Pick one route for autumn 2018 and argue it against the strongest alternative. Then say who would decide what at ProGlove the day after, and what each founder would do. "A bit of everything" is not a route.

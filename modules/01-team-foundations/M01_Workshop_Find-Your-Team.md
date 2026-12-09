@@ -1,8 +1,8 @@
-# Workshop 01: Find Your Team
+# Workshop 01: Find your team
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
-> Module 01 · Team & Foundations · Workshop · [Goals M01-LG1 to LG4](README.md)
+> Module 01 · Team foundations · Workshop · [Goals M01-LG1 to LG4](README.md)
 
 ![Founder skill bars](media/founder-skills.png "Steps 1 and 2. Draw yours, then lay them side by side.")
 
@@ -61,7 +61,7 @@ By the start of Module 02, your team has a written agreement on roles, time, mon
 
 1. **Give feedback (10′),** one piece each, round the circle. Name the situation, the behaviour, its impact and the change you ask for. The receiver says "thank you" and asks one question.
 2. **Commit to the bar (10′).** "Hold 10 conversations per student in your team's shared problem space, each with a named person and one verbatim quote, and end the week with a team agreement every founder confirmed after your end-of-week feedback round. The learning floor is 5 conversations per student and the confirmed agreement." Pick floor or full bar and a midweek day.
-3. **Book first talks (5′)** before you leave, from Module 00 contacts, co-founders' networks and intros.
+3. **Book first talks (5′)** before you leave, from Kickoff (M00) contacts, co-founders' networks and intros.
 
 | Good | Weak |
 |---|---|
@@ -71,7 +71,7 @@ By the start of Module 02, your team has a written agreement on roles, time, mon
 
 ## Arrived empty-handed?
 
-No problem space from Module 00? Pitch one from your own life or work. Still alone at the end? Book talks with people whose pitch you liked.
+No problem space from Kickoff (M00)? Pitch one from your own life or work. Still alone at the end? Book talks with people whose pitch you liked.
 
 ## Bring and use
 

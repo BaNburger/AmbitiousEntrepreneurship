@@ -1,18 +1,18 @@
 # Homework 06: Prototyping with AI
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
-**Put your MVP live, let 10 people per student from your segment use it without your help, and ship 2 fixes for what stopped them.** The learning floor is a live MVP per team, 5 such users per student and 1 fix.
+**Put your MVP live, let 10 people per student from your segment use it without your help, and ship 2 fixes for what stopped them.** The learning floor is a live MVP per team, 5 such users per student and 1 fix. Count your loops: versions a user tried, every day.
 
 > Module 06 · Prototyping with AI · Homework · [Goals M06-LG1 to LG4](README.md)
 
 ## What you learned
 
-![Pyramid](media/evidence-pyramid-functional.png "Rung five, a slice that works. Rung six needs a payment.")
+![Pyramid](media/evidence-pyramid-functional.png "Rung five, a slice that works. Rung six needs a payment."){: style="max-height:58mm" }
 
-![Every application ever](media/every-application-ever.png "Rebuild any part, keep what users entered.")
+![Every application ever](media/every-application-ever.png "Rebuild any part, keep what users entered."){: style="max-height:52mm" }
 
-![The agent loop](media/agent-loop.png "Brief, one step, test, save.")
+![The agent loop](media/agent-loop.png "Brief, one step, test, save."){: style="max-height:53mm" }
 
 ## What you come back with
 
@@ -38,11 +38,11 @@ Used means with their own real input. A user counts once per team, for whoever b
 
 ## Your kill line
 
-A kill line is a result you count, a date, and what you do if you cross it, written down before the data comes in. No line yet? Log this one.
+A kill line is your guess before the data: what you expect to count, and the date you sit down and decide. It is a tripwire, not a scoreboard. Results come late and in small numbers, so you cannot watch it in real time. Watch your pace every day. No line yet? Take this one.
 
-> If fewer than 3 of our first 10 users reach the outcome by Module 07, we rebuild the one feature instead of patching. If none comes back unprompted, we bring a pivot to Module 07.
+> By The kill decision (M07) we expect 3 of our first 10 users to reach the outcome. Under it, we sit down that day and decide: rebuild the one feature instead of patching, or pivot. If none comes back unprompted, a pivot is on the table.
 
-Per team. Unprompted means without your message. Under 10 users? Not passed.
+Per team. Unprompted means without your message. Under 10 users counts as under it.
 
 ## How to do it
 
@@ -58,13 +58,13 @@ Per team. Unprompted means without your message. Under 10 users? Not passed.
 
 ## Midweek check
 
-Five users each? Read the line. Behind? Change where you find users, not how hard you push.
+Behind five users each? Change where you find users, not how hard you push.
 
 ## Keep your records
 
 In your records and your builder's history.
 
-- **[Use Log](../../frameworks/06_PMF_Measurement_Engine.md#your-records).** One row per user: without help, outcome, came back, what stopped them.
+- **[Use Log](../../frameworks/06_PMF_Measurement_Engine.md#your-records).** One row per user: without help, outcome, came back, what stopped them, asked to pay.
 - **[Kill Criteria Log](../../frameworks/03_Build_Measure_Learn.md#your-records).** The MVP, method Prototype, rung Functional prototype, line and result.
 - **[KPI Tracker](../../frameworks/06_PMF_Measurement_Engine.md#your-records).** "Prototype Users", "Activated users (reached the outcome)", "Users who came back unprompted".
 - **Versions.** Your build log, each named by its change.
@@ -81,11 +81,11 @@ Record only with consent covering the course staff.
 | Deep tech | The smallest simulation or benchmark that proves the claim. |
 | Hardware | A works-like build. A person faking the electronics is fine. |
 
-## What Module 07 needs
+## What The kill decision (M07) needs
 
-Module 07 decides Go, Pivot or Kill. Bring your MVP and Use Log.
+The kill decision (M07) decides Go, Pivot or Kill. Bring your MVP and Use Log.
 
-## Pre-read for Module 07
+## Pre-read for The kill decision (M07)
 
 Read the [6Wunderkinder case](../07-rapid-validation/M07_Case_6Wunderkinder.md) and prepare these questions.
 

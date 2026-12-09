@@ -1,6 +1,6 @@
 # Workshop 12: Demo Day
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
 > Module 12 · Fundraising & Demo Day · Workshop · [Goals M12-LG3 and LG4](README.md)
 
@@ -54,7 +54,7 @@ By Demo Day, your team pitches its venture on proof, not promises, knows how big
 
 **Goal.** The course ends. Your company decides whether it does.
 
-1. **Read your company line,** the company's kill line. A kill line is a count, a date and an action, written before the data comes in. Crossed? Act on it, or argue the override.
+1. **Read your company line,** the company's kill line, as your [homework](M12_Homework.md#your-company-line) defines it. Under it? Sit down and decide today.
 2. **Draft your verdict** in the Verdict sheet. Go, Pivot or Kill, with the evidence, confirmed within seven days.
 3. **Going on? Write the plan** in your Team sheet. Who does what with how much time, the next revenue target and kill line, who owns the code, the brand and the money.
 4. **Book your next outside meeting** now.
@@ -62,7 +62,7 @@ By Demo Day, your team pitches its venture on proof, not promises, knows how big
 
 | Good | Weak |
 |---|---|
-| Go on. Lena sells, Tom builds, both full time until March, code and brand in the company. €20,000 by 1 March, or we stop. Angel call Tuesday, group on the 14th. | "Let's see after the exams." |
+| Go on. Lena sells, Tom builds, both full time until March, code and brand in the company. By 1 March we expect €20,000. Under it, we sit down that day and decide: change the plan, or stop. Angel call Tuesday, group on the 14th. | "Let's see after the exams." |
 
 **Output.** Verdict drafted, meeting booked, group date set.
 

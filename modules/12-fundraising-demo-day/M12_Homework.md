@@ -1,6 +1,6 @@
 # Homework 12: Fundraising & Demo Day
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
 **Reach €10,000 cumulative revenue from outside your social graph by Demo Day, rehearse your pitch with three outsiders who can repeat your problem and your one number, and within seven days of Demo Day write your verdict on the company with what it needs.** The learning floor is the Demo Day minimum of €2,000 verified with your evidence pack, one such outsider and your written verdict.
 
@@ -37,11 +37,13 @@ Made-up examples, a booking tool for physio practices.
 
 Revenue counts from outside your social graph only, with a payment dashboard or a paid numbered invoice as proof, and an argued kill is a result, not a failure. Your evidence pack is your records, the [Interview Log](../../frameworks/01_Mom_Test.md#your-records), the [Kill Criteria Log](../../frameworks/03_Build_Measure_Learn.md#your-records), the [Use Log and KPI Tracker](../../frameworks/06_PMF_Measurement_Engine.md#your-records) and the [Pipeline](../../frameworks/05_AI_Startup_Playbook.md#your-records) with each payment's proof. Outsiders are not in your team or course. Each counts once per team. Your one number shows people want this.
 
+Your pace: one founder sells every day, new names every week.
+
 ## Your company line
 
-A kill line is a count, a date and an action, written before the data comes in. Write the company's in your Kill Criteria Log before Demo Day, or take ours.
+A kill line is your guess before the data: what you expect to count, and the date you sit down and decide. It is a tripwire, not a scoreboard. Results come late and in small numbers, so you cannot watch it in real time. Watch your pace every day. Write it as "By &lt;date&gt; we expect &lt;count&gt;. Under it, we sit down that day and decide: &lt;switch segment, switch problem or kill&gt;." Write the company's in your Kill Criteria Log before Demo Day, or take ours.
 
-> If on Demo Day we are default dead and our revenue of the last four weeks is no higher than the four weeks before, we stop and close the company well.
+> By Demo Day we expect to be default alive, or our revenue of the last four weeks above the four weeks before. Under it, we sit down that day and decide: go on with a changed plan, or stop and close the company well.
 
 Default alive means revenue, growing as it has, covers costs before the cash runs out ([Graham, 2015](https://paulgraham.com/aord.html)). Add the pay each founder needs to go full time.
 
@@ -59,7 +61,7 @@ Default alive means revenue, growing as it has, covers costs before the cash run
 
 ## Midweek check
 
-Three days before Demo Day, check your revenue pace. Behind? Change channel or offer, not hours.
+Three days before Demo Day, check your pace. Behind? Change channel or offer, not hours.
 
 ## Keep your records
 

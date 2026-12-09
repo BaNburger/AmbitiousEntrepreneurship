@@ -1,6 +1,6 @@
 # Workshop 02: Idea Stress Test
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
 > Module 02 · Finding Ideas · Workshop · [Goals M02-LG1 to LG4](README.md)
 
@@ -8,7 +8,7 @@ Updated: 2026-11-17.
 
 ![A problem you want to have](media/fig-problem-you-want.png "Your pitch is the star.")
 
-By the start of Module 03, your team has picked one idea, knows why you are the team for its problem, and has heard named people describe the last time it hit them, the first names on your prospect list. They are who you sell to first. Today you pick it and meet the first.
+By the start of Problem space (M03), your team has picked one idea, knows why you are the team for its problem, and has heard named people describe the last time it hit them, the first names on your prospect list. They are who you sell to first. Today you pick it and meet the first.
 
 ## The 90 minutes
 
@@ -57,7 +57,7 @@ The examples follow one made-up team.
 
 **Goal.** Learn if people have this problem. Do NOT pitch.
 
-1. **Log your kill line (2′)** in the Kill Criteria Log today, checked midweek, or take the homework's default. A [kill line](../../frameworks/02_Validation_Hierarchy.md#the-kill-question) is a result you count, a date, and what you do if you cross it, written down before the data comes in.
+1. **Log your kill line (2′)** in the Kill Criteria Log today, with the date you sit down and decide, or take the [homework's default](M02_Homework.md#your-kill-line), which also says what a kill line is.
 2. **Write your script (8′).** Open on their day, "What does your day look like when you deal with [area]?" Let them raise the problem, or name it and log a no. Then ask about the last time, the hardest part, why, today's fix and what they dislike. End with an ask, like an intro.
 3. **Talk to someone (12′).** Hold one talk per team or book three, via your Interview Log, intros, other teams' contacts or the building. Friends, family and classmates don't count, but their intros do.
 4. **Commit (8′).** "Hold 15 problem conversations per student about the problem behind your chosen idea. The learning floor is 5 conversations per student." Each student picks floor or full bar. Set a midweek day and pace.

@@ -1,8 +1,8 @@
 # Homework 05: The Solution Space
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
-**Build one click dummy per founder and show the dummies in 15 guided demos per student with people from your segment, at least 7 per dummy, each ending in an ask that costs them something.** The learning floor is one click dummy per team and 5 such demos per student.
+**Build one click dummy per founder and show the dummies in 15 guided demos per student with people from your segment, at least 7 per dummy, each ending in an ask that costs them something.** The learning floor is one click dummy per team and 5 such demos per student. That is 3 demos a day, two loops of 7.
 
 > Module 05 · The Solution Space · Homework · [Goals M05-LG1 to LG4](README.md)
 
@@ -10,19 +10,19 @@ Updated: 2026-11-17.
 
 ![Pyramid](media/evidence-pyramid-mockup.png "You climb to rung four, the mock-up.")
 
-![One dummy per founder](media/one-dummy-per-founder.png "One dummy per founder. The line picks.")
+![One dummy per founder](media/one-dummy-per-founder.png "One dummy per founder. Set the line first.")
 
 ![One feature](media/one-feature.png "One feature, 10 times better.")
 
 ## What you come back with
 
-By the start of Module 06, your team has seen people from your segment try your solution as a click dummy, knows it beats what they use today by far, and holds those who asked for it, your first buyers.
+By the start of Prototyping (M06), your team has seen people from your segment try your solution as a click dummy, knows it beats what they use today by far, and holds those who asked for it, your first buyers.
 
 | | Good | Weak |
 |---|---|---|
 | 10x | "An hour, not a week", heard in 9 demos | "Faster", assumed |
 | Demos | 45 guided, 3 dummies | 12 friends clicked |
-| Asks | 8 trials booked, 1 deposit | "Keep me posted" |
+| Asks | App 3 of 7, kept. Two binned. 1 deposit paid | "Keep me posted" |
 
 Made up.
 
@@ -36,9 +36,9 @@ A demo counts for the student who led it, each person once per team but in every
 
 ## Your kill line
 
-A kill line is a result you count, a date, and what you do if you cross it, written down before the data comes in. No line yet? Log this one first.
+A kill line is your guess before the data: what you expect to count, and the date you sit down and decide. It is a tripwire, not a scoreboard. Results come late and in small numbers, so you cannot watch it in real time. Watch your pace every day. No line yet? Log this one first.
 
-> If fewer than 2 of the first 7 people from our segment who try a dummy accept its ask, we drop it and test the next solution. If every dummy falls under the line by the start of Module 06, we go back to the problem space. A dummy with fewer than 7 demos by then has not passed.
+> By the seventh demo of each dummy, we expect at least 2 of those 7 people from our segment to accept its ask. Under it, we sit down that day and decide whether to drop the dummy and test the next solution. If every dummy is under the line by the start of Prototyping (M06), going back to the problem space is on the table. A dummy with fewer than 7 demos by then counts as under it.
 
 Count it per dummy. A new solution is a type 1 pivot, a new problem a type 2.
 
@@ -48,10 +48,10 @@ Count it per dummy. A new solution is a type 1 pivot, a new problem a type 2.
 2. **Book sign-ups first,** then interviewees, then your segment's groups.
 3. **Let them drive.** Share the link in a call. Watch, stay quiet.
     - Watch out. Explaining makes it a pitch.
-4. **End with the ask,** a trial slot or a pre-order. Only a payment validates.
+4. **End with the ask,** a paid pilot or a pre-order. Only a payment validates.
 5. **Converge midweek.** Keep the dummy with the most accepted asks.
 6. **Write your MVP.** One feature, what stays manual, the price.
-7. **Put the winner behind your page's button** once your Module 04 result is logged. Those clicks are signal, not demos.
+7. **Put the winner behind your page's button** once your Validating problems (M04) result is logged. Those clicks are signal, not demos.
 8. **Get a blind second opinion.** Give an AI your raw notes, minus hypothesis and names. Note where it disagrees.
 
 ## Midweek check
@@ -76,11 +76,11 @@ In your records, with the columns each framework gives.
 | Deep tech | Show the outcome. Ask for a paid feasibility study or a letter of intent with numbers and conditions. |
 | Hardware | A render or 3D print that looks like it. Ask for a refundable €50 deposit. |
 
-## What Module 06 needs
+## What Prototyping (M06) needs
 
-Module 06 builds your winner. Bring the dummy, your MVP and your first buyers.
+Prototyping (M06) builds your winner. Bring the dummy, your MVP and your first buyers.
 
-## Pre-read for Module 06
+## Pre-read for Prototyping (M06)
 
 Read the [Langfuse case](../06-prototyping/M06_Case_Langfuse.md) and prepare these questions.
 

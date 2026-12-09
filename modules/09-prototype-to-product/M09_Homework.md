@@ -1,6 +1,6 @@
 # Homework 09: From Prototype to Product
 
-Updated: 2026-12-06.
+Updated: 2026-12-08.
 
 **Run your price test, let customers pay inside your live product without a founder in the sale, and reach €1,000 cumulative revenue from outside your social graph, with the same offer bought by more than one customer.** The learning floor is €500 cumulative, with at least one payment made inside your product.
 
@@ -30,23 +30,25 @@ Made up, a tool nudging recruiters about quiet finalists.
 
 | Per team | Floor | Full bar |
 |---|---|---|
-| Revenue from outside your social graph, since Module 08 | €500 | €1,000 |
+| Revenue from outside your social graph, since Finding first users (M08) | €500 | €1,000 |
 | Payments made inside your product | 1 | 1 or more |
 | Customers who bought the same offer | | 2 or more |
 
 Proof is your dashboard or a paid numbered invoice. An order form that issues the invoice counts as inside. A company counts once. Friends, family, classmates, course teams and test payments never count.
 
+Your pace: 3 named people a day see your price, 10 by your midweek date.
+
 ## Your kill line
 
-A kill line is a result you count, a date, and what you do if you cross it, written down before the data comes in ([Kill Question](../../frameworks/02_Validation_Hierarchy.md)). No line yet? Log this one.
+A kill line is your guess before the data: what you expect to count, and the date you sit down and decide. It is a tripwire, not a scoreboard. Results come late and in small numbers, so you cannot watch it in real time. Watch your pace every day. No line yet? Log this one ([Kill Question](../../frameworks/02_Validation_Hierarchy.md)).
 
-> If none of the first 10 named people from our segment we send to our price pays by [midweek date], we change the structure, not the amount, before the next 10.
+> By [midweek date] we expect 1 of 10 named people from our segment to pay our price. Under it, we sit down that day and decide whether to change the structure, not the amount, before the next 10.
 
 Count across the team. Under 10 sent counts as none paid.
 
 ## How to do it
 
-1. **Send people to the product, not to you.** Module 08's "not now" first, then your payers' channel and your segment's groups.
+1. **Send people to the product, not to you.** Your "not now" list first, then your payers' channel and your segment's groups.
 2. **Put the ask where they reach the outcome,** with the price.
 3. **Cut a step to paid** every day.
 4. **Let follow-ups run without you.**
@@ -58,14 +60,12 @@ Count across the team. Under 10 sent counts as none paid.
 
 ## Midweek check
 
-Behind your euros? Read your line, change the structure first. Paid by hand? Find the step.
+Read your line and decide. Under 10 sent? Send today too. Paid by hand? Find the step.
 
 ## Keep your records
 
-In your records and your product.
-
 - **[Kill Criteria Log](../../frameworks/03_Build_Measure_Learn.md#your-records).** Method Pricing Test. Line, date, result.
-- **[Pipeline](../../frameworks/05_AI_Startup_Playbook.md#your-records).** Module 08's, or add one. A row per person sent and per payment, with offer, amount, in product or not, proof number, objections.
+- **[Pipeline](../../frameworks/05_AI_Startup_Playbook.md#your-records).** Yours, or add one. A row per person sent and per payment, with offer, amount, in product or not, proof number, objections.
 - **[KPI Tracker](../../frameworks/06_PMF_Measurement_Engine.md#your-records).** "Paying Customers" and "Revenue (€)" under M09.
 - **Read-out.** Facts, Numbers, Quotes, Images from these records.
 
@@ -78,11 +78,11 @@ In your records and your product.
 | Deep tech | A fixed-scope feasibility study at a list price, success criteria agreed, ordered by form. |
 | Hardware | Pre-orders or deposits at the real price, a refundable €50 counts. Materials are your floor. |
 
-## What Module 10 needs
+## What Product management (M10) needs
 
 Paying customers, your price test result, the path to paid, repeats or why not, unbuilt requests.
 
-## Pre-read for Module 10
+## Pre-read for Product management (M10)
 
 Read the [Tally case](../10-product-management/M10_Case_Tally.md) and prepare these questions.
 

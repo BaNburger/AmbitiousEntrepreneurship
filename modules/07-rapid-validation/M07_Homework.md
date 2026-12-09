@@ -1,8 +1,8 @@
 # Homework 07: The Kill Decision
 
-Updated: 2026-12-06.
+Updated: 2026-12-08.
 
-**Test your monkey with 10 people per student from your segment against a line logged first, decide Go, Pivot or Kill on your Kill Criteria Log and scorecard, and bring the verdict and your next offer to the Module 08 check-in.** The learning floor is the scored verdict and the offer per team and 5 such people per student.
+**Test your monkey with 10 people per student from your segment against a line logged first, decide Go, Pivot or Kill on your Kill Criteria Log and scorecard, and bring the verdict and your next offer to the Finding first users (M08) check-in.** The learning floor is the scored verdict and the offer per team and 5 such people per student.
 
 > Module 07 · The Kill Decision · Homework · [Goals M07-LG1 to LG4](README.md)
 
@@ -18,8 +18,8 @@ By the start of Module 08, your team has tested the riskiest assumption left in 
 
 | | Good | Weak |
 |---|---|---|
-| Monkey test | 22 recruiters asked for a €49-a-month pre-order, 7 signed | 3 friends said they'd pay |
-| Verdict | Go, confirmed against its line | "Still deciding" |
+| Monkey test | 4 of the first 10 recruiters signed a €49-a-month pre-order, 7 of 22 in all | 3 friends said they'd pay |
+| Verdict | Go, decided on the date, result next to its line | "Still deciding" |
 | Offer | €49 a month, 14 named recruiters | "Launch on Product Hunt" |
 
 Made up.
@@ -30,19 +30,19 @@ Made up.
 |---|---|---|
 | People from your segment tested | 5 | 10 |
 
-| Per team | By the Module 08 check-in |
+| Per team | By the Finding first users (M08) check-in |
 |---|---|
 | Go | Scored on artifacts, crossed lines answered, priced offer, 10 names |
 | Pivot | As Go, plus type, change, new line |
 | Kill | Crossed line or score under 9, Kill Ritual page, priced concierge offer, 10 names |
 
-Floor teams need their row. A person counts once, for the student who tested them. Friends, classmates and AI never count. A payment is never required.
+Floor teams need their row. A person counts once, for the student who tested them. Friends, classmates and AI never count. A payment is never required. Ten each is 2 a day each.
 
 ## Your kill line
 
-A kill line is a result you count, a date, and what you do if you cross it, written down before the data comes in. No line yet? Log this one.
+A kill line is your guess before the data: what you expect to count, and the date you sit down and decide. It is a tripwire, not a scoreboard. Results come late and in small numbers, so you cannot watch it in real time. Watch your pace every day. No line yet? Log this one.
 
-> If fewer than 3 of the first 10 people from our segment do what our monkey assumes by the Module 08 check-in, it is false. A Go becomes a Pivot, a Pivot a Kill, and a restart picks a new offer.
+> By the Finding first users (M08) check-in we expect 3 of the first 10 people from our segment to do what our monkey assumes. Under it, we sit down that day and decide: Go, Pivot or Kill.
 
 Count across the team.
 
@@ -52,7 +52,7 @@ Workshop done? Start at 4.
 
 1. **Write the obituary.** One year from now, your venture is dead. Each founder lists why, alone, beside the riskiest assumptions in your records. Each becomes an assumption about customer, solution or business.
 2. **Find the monkey.** Map them on critical and known (an artifact shows it). The monkey is the critical unknown, never a pedestal that just feels like progress.
-3. **Decide.** Crossed lines in your Kill Criteria Log decide, the [scorecard](../../frameworks/03_Build_Measure_Learn.md#go-pivot-or-kill) the rest. Pivot type 1 changes the solution, type 2 the problem.
+3. **Decide.** Crossed lines in your Kill Criteria Log speak first, the [scorecard](../../frameworks/03_Build_Measure_Learn.md#go-pivot-or-kill) scores the rest, the call is yours. Pivot type 1 changes the solution, type 2 the problem.
 4. **Run the cheapest test that could prove the monkey wrong,** people from your records first.
     - Watch out. "Would you pay?" is not a test. A signed pre-order is.
 5. **Killing?** Write the [Kill Ritual](../../frameworks/03_Build_Measure_Learn.md#go-pivot-or-kill) page, like the made-up [kill page](../../frameworks/03_Build_Measure_Learn.md#example-a-kill-page). Restart from your records with a concierge offer, the outcome by hand.
@@ -60,7 +60,7 @@ Workshop done? Start at 4.
 
 ## Midweek check
 
-Five each? Read the line. Behind? Look elsewhere. Crossed? Step down now. Earlier tests count.
+Five each? On pace. Behind? Look elsewhere today. Earlier tests count.
 
 ## Keep your records
 
@@ -83,11 +83,11 @@ Record only with consent covering the course staff.
 | Deep tech | A technical monkey? Test demand too, with a paid feasibility study. |
 | Hardware | Ask for a deposit, a refundable €50 counts. |
 
-## What Module 08 needs
+## What Finding first users (M08) needs
 
-Module 08 sells. Bring verdict, offer, names.
+Finding first users (M08) sells. Bring verdict, offer, names.
 
-## Pre-read for Module 08
+## Pre-read for Finding first users (M08)
 
 Read the [Tacto case](../08-first-users/M08_Case_Tacto.md) and prepare these questions.
 

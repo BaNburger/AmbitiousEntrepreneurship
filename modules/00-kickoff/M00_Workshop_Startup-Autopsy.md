@@ -1,6 +1,6 @@
 # Workshop 00: Startup Autopsy
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
 > Module 00 · Kickoff · Workshop · [Goals M00-LG1 to LG4](README.md)
 
@@ -57,7 +57,7 @@ Today starts your week of problem conversations. You leave with the first messag
 1. **Find (10′).** Pick named people, not personas. Try people you see every day, product reviewers and your research.
 2. **Reach out (15′).** Ask for a short talk about their work. Don't name your problem, and do NOT pitch. Send 5 messages, or call one now. Friends, family and classmates don't count. Their intros do.
 3. **Commit (10′).** Copy the bar. "Write 3 problem hypotheses and hold 15 problem conversations with named people, learning what the problem costs each of them today, and come back with 3 people who agreed to a next step. The learning floor is 3 hypotheses and 5 conversations with 1 next step." Pick floor or full bar and a midweek day. 15 a week is 3 a day.
-4. **Find teammates (5′).** Tell the room your problem space in one sentence and note who shares it. Teams commit in Module 01. Nobody found? We match you.
+4. **Find teammates (5′).** Tell the room your problem space in one sentence and note who shares it. Teams commit in Team foundations (M01). Nobody found? We match you.
 
 | Good | Weak |
 |---|---|

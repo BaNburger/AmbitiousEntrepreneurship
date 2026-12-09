@@ -1,10 +1,12 @@
 # Framework 01: The Mom Test
 
-Updated: 2026-11-29.
+Updated: 2026-12-08.
 
 **Ask about their life, not your idea, and about the last time, not the future. Then let your agent prepare, rehearse and log every conversation.**
 
-> Framework 01 · The Mom Test · Taught in [Finding ideas (M02)](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=67) and [The problem space (M03)](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=40) · Used in every module that talks to people
+It serves the course's first idea, be fast. In the problem phase your pace is 15 conversations a week, 3 a day.
+
+> Framework 01 · The Mom Test · Taught in [Finding ideas (M02)](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=70) and [Problem space (M03)](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=38) · Used in every module that talks to people
 
 ## What you learned
 
@@ -124,7 +126,7 @@ Your agent keeps both records in any spreadsheet, Notion table or file your team
 date,segment,person,led_by,last_time,quote,raised_unprompted,cost_today,workaround,next_step,recording
 ```
 
-From The solution space (M05) on, a guided demo is a row too. Its skill [log-demo](07_10x_Test.md#skill-log-demo) adds six optional columns, dummy, did_first, stuck_at, reaction, ask and ask_accepted.
+From Solution space (M05) on, a guided demo is a row too. Its skill [log-demo](07_10x_Test.md#skill-log-demo) adds six optional columns, dummy, did_first, stuck_at, reaction, ask and ask_accepted.
 
 **Pain Map.** One row per segment. Every cell is heard, with the interview it came from, or assumed. Commit to a segment on what you heard.
 
@@ -141,7 +143,7 @@ A made-up example. The HR row is the lectures' first segment, the recruiters are
 
 ## Run it with your agent
 
-Five skills run this framework. Each is one file in the open Agent Skills format. Save it as `SKILL.md` in a folder with the skill's name, for example `.claude/skills/log-interview/SKILL.md` for Claude Code, or paste it at the start of a chat in any other assistant. The [frameworks guide](README.md#run-the-frameworks-with-your-agent) shows how to install them in each tool and how to make them yours.
+Five skills run this framework. Each is one file in the open Agent Skills format. Save it as `SKILL.md` in a folder with the skill's name, for example `skills/log-interview/SKILL.md` in your project, or paste it at the start of a chat in any other assistant. The [frameworks guide](README.md#run-the-frameworks-with-your-agent) shows how to install them in each tool and how to make them yours.
 
 When an output is wrong, fix the skill, not the output. Add the rule it broke, so it never breaks it again.
 
@@ -158,6 +160,13 @@ description: Prepares one problem conversation in the style of The Mom Test. Res
 # interview-prep
 
 You prepare a founder for one problem conversation. You never pitch, and no question mentions the founder's idea.
+
+## Needs
+- **Folder.** `interviews/`, your notes so far.
+- **Reads.** Your notes and the person's public profile.
+- **Writes.** No record. It returns the plan for one conversation.
+- **Connections.** The web (read only).
+- Names come out before anything reaches an AI.
 
 ## Input
 - The segment as who and where.
@@ -200,6 +209,12 @@ description: Plays a critical customer so a founder can rehearse a Mom Test conv
 
 # critical-customer
 
+## Needs
+- **Folder.** None. A fresh chat without memory.
+- **Reads.** The segment and your planned questions.
+- **Writes.** Nothing. Rehearsal never goes into a record.
+- **Connections.** None.
+
 ## Input
 - The segment as who and where, for example "recruiters who fill engineering roles at 50-person firms". If the founder gives none, ask for it before you answer anything.
 - Optional: the founder's planned questions.
@@ -229,15 +244,22 @@ You are a critical customer from the segment the founder named, with long experi
 
 ### Skill: log-interview
 
-Turns a transcript into one Interview Log row. The lectures show it in [Team and foundations (M01)](../modules/01-team-foundations/M01_Lecture_Team-Foundations.pdf#page=75) and [The problem space (M03)](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=47). Ask it "Add this call to our Interview Log. Their exact words, no summary."
+Turns a transcript into one Interview Log row. The lectures show it in [Team foundations (M01)](../modules/01-team-foundations/M01_Lecture_Team-Foundations.pdf#page=79) and [Problem space (M03)](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=45). Ask it "Add this call to our Interview Log. Their exact words, no summary."
 
 ````markdown
 ---
 name: log-interview
-description: Adds one row to the team's Interview Log from a conversation transcript, with exact quotes, whether the problem was raised unprompted, the cost today and the agreed next step. Use after every problem conversation.
+description: Adds one row to the team's Interview Log from a conversation transcript, with exact quotes, whether the problem was raised unprompted, the cost today and the agreed next step, and drafts the follow-up for that step. Use after every problem conversation.
 ---
 
 # log-interview
+
+## Needs
+- **Folder.** `interviews/` for the transcript, `records/` for your records.
+- **Reads.** One transcript and who led the call.
+- **Writes.** One row of the Interview Log.
+- **Connections.** Your sheet (adds rows), your mail and calendar (drafts only, asks before sending).
+- Names come out before anything reaches an AI.
 
 ## Input
 A transcript or notes with names removed or swapped, and who led the call.
@@ -254,6 +276,7 @@ The Interview Log, one row per conversation.
 5. Write cost_today as hours or euros exactly as said. If nobody said a number, write "unknown".
 6. Write next_step only if they agreed to something that costs them time, reputation or money.
 7. Add the row. Then write three lines below it: what we learned, which assumption moved, what we still don't know.
+8. If they agreed to a next step, draft the follow-up mail and a calendar hold for it, with their words and the date they named. Send nothing. A founder reads it and sends it.
 
 ## Rules
 - Their words, never your summary, in the quote and the story.
@@ -268,6 +291,7 @@ The Interview Log, one row per conversation.
 - [ ] Is the quote word for word, with a timestamp?
 - [ ] Is "unprompted" backed by the timestamps?
 - [ ] Is every empty cell empty because nobody said it?
+- [ ] Is the follow-up for an agreed next step drafted, and nothing sent?
 ````
 
 ### Skill: interview-coach
@@ -281,6 +305,13 @@ description: Reviews a founder's problem conversation against the rules of The M
 ---
 
 # interview-coach
+
+## Needs
+- **Folder.** `interviews/`.
+- **Reads.** One transcript with timestamps, or a batch of five.
+- **Writes.** No record. A scorecard for the founder, and one proposed line for interview-prep.
+- **Connections.** None.
+- Names come out before anything reaches an AI.
 
 ## Steps
 1. Measure the founder's share of the words spoken. Over 30% means they were pitching or explaining.
@@ -304,7 +335,7 @@ description: Reviews a founder's problem conversation against the rules of The M
 
 ### Skill: pain-map
 
-Commits you to a segment on what you heard, from [The problem space (M03)](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=70). Ask it "Fill the Pain Map from these ten transcripts."
+Commits you to a segment on what you heard, from [Problem space (M03)](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=71). Ask it "Fill the Pain Map from these ten transcripts."
 
 ````markdown
 ---
@@ -313,6 +344,13 @@ description: Builds the team's Pain Map from conversation transcripts, one row p
 ---
 
 # pain-map
+
+## Needs
+- **Folder.** `interviews/` and `records/`.
+- **Reads.** Ten or more transcripts and the Interview Log.
+- **Writes.** The Pain Map.
+- **Connections.** Your sheet (edits the Pain Map).
+- Names come out before anything reaches an AI.
 
 ## Record
 The Pain Map, one row per segment. If it does not exist, create it with these columns, and write each cell as its value with "heard (interview numbers)" or "assumed".
@@ -341,14 +379,14 @@ The Pain Map, one row per segment. If it does not exist, create it with these co
 
 | Slide | What it shows | Where |
 |---|---|---|
-| The Mom Test | Talk about their life, the past, and less than 30% | [Finding ideas (M02), p. 68](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=68) |
-| Five questions | The story of the last time | [Finding ideas (M02), p. 69](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=69) |
-| Record it. Ask first | The consent sentence | [Finding ideas (M02), p. 71](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=71) |
-| Four tips | Last time, don't lead, never pitch, their words | [The problem space (M03), pp. 43 to 46](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=43) |
-| End with a next step | One conversation, start to finish | [The problem space (M03), p. 50](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=50) |
-| How many conversations | About 20 per segment | [The problem space (M03), p. 51](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=51) |
-| Rehearse with AI | The critical-customer skill, in four steps | [The problem space (M03), pp. 52 to 56](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=52) |
-| Your Pain Map | Commit on what you heard | [The problem space (M03), pp. 69 to 71](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=69) |
+| The Mom Test | Talk about their life, the past, and less than 30% | [Finding ideas (M02), p. 71](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=71) |
+| Five questions | The story of the last time | [Finding ideas (M02), p. 72](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=72) |
+| Record it. Ask first | The consent sentence | [Finding ideas (M02), p. 74](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=74) |
+| Four tips | Last time, don't lead, never pitch, their words | [Problem space (M03), pp. 41 to 44](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=41) |
+| End with a next step | One conversation, start to finish | [Problem space (M03), p. 50](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=50) |
+| How many conversations | About 20 per segment | [Problem space (M03), p. 51](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=51) |
+| Rehearse with AI | The critical-customer skill, in four steps | [Problem space (M03), pp. 54 to 58](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=54) |
+| Your Pain Map | Commit on what you heard | [Problem space (M03), pp. 70 to 74](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=70) |
 
 ## Go deeper
 

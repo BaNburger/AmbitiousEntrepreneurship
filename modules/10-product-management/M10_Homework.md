@@ -32,13 +32,13 @@ Made up, a recruiter tool.
 |---|---|---|
 | Revenue from outside your social graph, cumulative | €1,000 | €3,000 |
 
-Modules 08 and 09 count toward it. A company counts once. Friends, family, classmates and course teams never count. Who stays is not a bar row. Your kill line counts it.
+Revenue from Finding first users (M08) and Prototype to product (M09) counts toward it. A company counts once. Friends, family, classmates and course teams never count. Who stays is not a bar row. Your kill line counts it. Keep the pace, new names in your Pipeline every week, one bet per founder, and one founder selling every day.
 
 ## Your kill line
 
-A kill line is a result you count, a date, and what you do if you cross it, written down before the data comes in ([Kill Question](../../frameworks/02_Validation_Hierarchy.md)). No line yet? Log this one.
+A kill line is your guess before the data: what you expect to count, and the date you sit down and decide. It is a tripwire, not a scoreboard. Results come late and in small numbers, so you cannot watch it in real time. Watch your pace every day. No line yet? Log this one ([Kill Question](../../frameworks/02_Validation_Hierarchy.md)).
 
-> If fewer than half of our paying customers who paid 14 or more days ago used the outcome or paid again by [the day before Module 11], we build no new feature next week and fix the core with the ones who left.
+> By [the day before Founder health (M11)] we expect half of our paying customers who paid 14 or more days ago to have used the outcome or paid again. Under it, we sit down that day and decide whether to stop new features for a week and fix the core with those who left.
 
 Back means your records show they used the outcome or paid again. Lost means they cancelled or did nothing for 14 days after paying. Log the line before you open your records. Answers to the question never count.
 
@@ -65,7 +65,7 @@ In your records.
 
 - **[Pipeline](../../frameworks/05_AI_Startup_Playbook.md#your-records).** "Back on (used or paid, date)" and "Lost, reason in their words".
 - **[Bets](../../frameworks/06_PMF_Measurement_Engine.md#your-records).** One row per request, idea or fix, its expected effect written first, the result after.
-- **[KPI Tracker](../../frameworks/06_PMF_Measurement_Engine.md#your-records).** Your growth rate or margin on top, your drivers under it, in the Product management (M10) column, plus "Very disappointed, of n asked".
+- **[KPI Tracker](../../frameworks/06_PMF_Measurement_Engine.md#your-records).** Your growth rate or margin on top, your drivers under it, one column per Monday, plus "Very disappointed, of n asked".
 - **[Kill Criteria Log](../../frameworks/03_Build_Measure_Learn.md#your-records).** Line, date, result.
 - **Read-out.** Facts, Numbers, Quotes, Images from these.
 
@@ -78,11 +78,11 @@ In your records.
 | Deep tech | A paid pilot that becomes a follow-on order is "paid again". |
 | Hardware | Use after purchase from the device's own data, and the second order. |
 
-## What Module 11 needs
+## What Founder health (M11) needs
 
 Your KPI tree and its numbers, who stays and why, where your yeses went, your pipeline founder.
 
-## Pre-read for Module 11
+## Pre-read for Founder health (M11)
 
 Read the [Pitch case](../11-founder-health/M11_Case_Pitch.md) and prepare these questions.
 

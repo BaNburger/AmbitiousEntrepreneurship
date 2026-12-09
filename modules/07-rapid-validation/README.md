@@ -1,6 +1,6 @@
 # Module 07 — The Kill Decision
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
 > **Core question:** Why should this startup die?
 
@@ -15,7 +15,7 @@ Updated: 2026-11-17.
 
 **This week's goal.** By the start of Module 08, your team has tested the riskiest assumption left in your venture, decided Go, Pivot or Kill on criteria committed in advance, and holds the offer you will sell next, even after a kill.
 
-**This week's bar:** Test your monkey with 10 people per student from your segment against a line logged first, decide Go, Pivot or Kill on your Kill Criteria Log and scorecard, and bring the verdict and your next offer to the Module 08 check-in. The learning floor is the scored verdict and the offer per team and 5 such people per student.
+**This week's bar:** Test your monkey with 10 people per student from your segment against a line logged first, decide Go, Pivot or Kill on your Kill Criteria Log and scorecard, and bring the verdict and your next offer to the Finding first users (M08) check-in. The learning floor is the scored verdict and the offer per team and 5 such people per student.
 
 ## Materials
 

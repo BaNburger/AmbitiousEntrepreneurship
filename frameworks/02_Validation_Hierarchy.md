@@ -1,10 +1,12 @@
 # Framework 02: The Validation Hierarchy
 
-Updated: 2026-12-07.
+Updated: 2026-12-08.
 
 **Know what your evidence is worth. Climb from what people say to what they do to what they pay, one rung at a time, and let your agent place every result on the pyramid.**
 
-> Framework 02 · The validation hierarchy · Taught in [Validating problems (M04)](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=14) · The cornerstone of every module, from [Kickoff (M00)](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=51) to [Finding first users (M08)](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=112)
+It serves the course's third idea, get revenue. Only a paying customer measures. Everything below rung 6 is a signal.
+
+> Framework 02 · The validation hierarchy · Taught in [Validating problems (M04)](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=14) · The cornerstone of every module, from [Kickoff (M00)](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=53) to [Finding first users (M08)](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=123)
 
 ## What you learned
 
@@ -58,7 +60,7 @@ Does your solution solve it, and will someone pay?
 
 - **Counts.** A guided demo with a person from your segment that ends in an ask that costs them something, accepted or not.
 - **Build it.** A click dummy per founder in about four hours, three of them thinking. 7 demos per dummy.
-- **In the recruiting venture.** For the morning-alert dummy, 3 of the first 7 recruiters accepted the ask, a two-week trial, and 6 of 15 in all.
+- **In the recruiting venture.** For the morning-alert dummy, 3 of the first 7 recruiters accepted the ask, a two-week paid pilot, and 6 of 15 in all.
 
 **5. Functional prototype.** It works. A slice of the product solves the problem for real users, even if you run parts of it by hand.
 
@@ -101,9 +103,13 @@ If you leave Validating problems (M04) still without a number, something is wron
 
 ## The kill question
 
-At every rung, ask what result would make you stop, and write it down before the test runs. That is your kill line, a result you count, a date, and what you do if you cross it.
+At every rung, ask what result would make you stop, and write it down before the test runs. A kill line is your guess before the data: what you expect to count, and the date you sit down and decide. It is a tripwire, not a scoreboard. Results come late and in small numbers, so you cannot watch it in real time. Watch your pace every day.
 
-> If fewer than 3 of the first 10 new people we talk to raise this problem before we name it, we drop it and test the next one.
+Every line takes the same form.
+
+> By <date> we expect <count>. Under it, we sit down that day and decide: <switch segment, switch problem or kill>.
+
+> By 14 November we expect 3 of the first 10 new people we talk to to raise this problem before we name it. Under it, we sit down that day and decide: switch segment, switch problem or kill.
 
 Written after the data, a line is commentary. How to write one, and what to do when you cross it, is in [Build, measure, learn](03_Build_Measure_Learn.md#measure-with-a-line-before-the-data).
 
@@ -123,9 +129,9 @@ A made-up example.
 
 A made-up example, the one the lecture shows. Team TurbineTrack thinks owner-led companies that service wind turbines will want their inspection report done the day of the job.
 
-**The test card, logged the day before launch.** We believe owner-led turbine-service companies will request a demo when we promise "report done when the harness comes off". To verify, we publish the page and bring visitors through tagged links. We are right if at least 8% of visitors from our segment leave a work email by the end of the week. On a miss we change the promise, not the segment, because the segment evidence is strong.
+**The test card, logged the day before launch.** We believe owner-led turbine-service companies will request a demo when we promise "report done when the harness comes off". To verify, we publish the page and bring visitors through tagged links. We are right if at least 10% of visitors from our segment leave a work email by the end of the week. On a miss we change the promise, not the segment, because the segment evidence is strong.
 
-**The page.** The headline is a customer's own words, "Never match photos to turbine IDs on a Friday again." One button, "Get the 3-minute demo". Impressum and a privacy line.
+**The page.** The headline is a customer's own words, "Never match photos to turbine IDs on a Friday again." One button, "Get the 3-minute demo". A privacy line, because the page collects work emails. The imprint can wait for the first quick prototype.
 
 | Source | Visitors | From the segment? | Sign-ups | Share |
 |---|---|---|---|---|
@@ -134,9 +140,9 @@ A made-up example, the one the lecture shows. Team TurbineTrack thinks owner-led
 | €50 of search ads | 87 | Mixed | 2 | 2.3% |
 | Friends and university | 33 | No, left out | 5 | |
 
-**The read-out.** From the segment only, 11 of 85 visitors signed up, 12.9%, over the 8% line, so the test passed. The team reported the blended share too, 8.8% of all visitors, and said which one its line was written on. The ads converted at 2.3%, because the keyword brought operators searching for software plugins, so the team stopped them and doubled the outreach. It went on to the solution space with the same promise, and the 11 sign-ups became its first list of people to sell to.
+**The read-out.** From the segment only, 11 of 85 visitors signed up, 12.9%, over the 10% line, so the test passed. With 85 visitors the 95% range runs from 7.4% to 21.7% and holds the line, so it is a weak pass, not proof that the rate is above 10%. The team reported the blended share too, 8.8% of all visitors, and said which one its line was written on. The ads converted at 2.3%, because the keyword brought operators searching for software plugins, so the team stopped them and doubled the outreach, the best source for more visitors. It went on to the solution space with the same promise, and the 11 sign-ups became its first list of people to sell to.
 
-Why it is good. The line predates the data and is quoted word for word. Friends are left out without anyone asking. The blended and the segment number are both on the table.
+Why it is good. The line predates the data and is quoted word for word. Friends are left out without anyone asking. The blended and the segment number are both on the table, and so is the range.
 
 ## Your records
 
@@ -180,13 +186,13 @@ date,test,source,tagged_link,brought_by,from_segment,visitors,segment_signups,sh
 
 ## Run it with your agent
 
-Five skills run this framework. Each is one file in the open Agent Skills format. Save it as `SKILL.md` in a folder with the skill's name, for example `.claude/skills/test-card/SKILL.md` for Claude Code, or paste it at the start of a chat in any other assistant. The [frameworks guide](README.md#run-the-frameworks-with-your-agent) shows how to install them in each tool and how to make them yours.
+Five skills run this framework. Each is one file in the open Agent Skills format. Save it as `SKILL.md` in a folder with the skill's name, for example `skills/test-card/SKILL.md` in your project, or paste it at the start of a chat in any other assistant. The [frameworks guide](README.md#run-the-frameworks-with-your-agent) shows how to install them in each tool and how to make them yours.
 
 When an output is wrong, fix the skill, not the output. Add the rule it broke, so it never breaks it again.
 
 ### Skill: test-card
 
-Drafts the test card from your evidence and leaves the line to you, from [Validating problems (M04)](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=37). Ask it "Fill a test card from my Pain Map and notes. Leave the line empty, we set it."
+Drafts the test card from your evidence and leaves the line to you, from [Validating problems (M04)](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=33). Ask it "Fill a test card from my Pain Map and notes. Leave the line empty, we set it."
 
 ````markdown
 ---
@@ -195,6 +201,13 @@ description: Drafts a test card for one experiment from the team's Pain Map, int
 ---
 
 # test-card
+
+## Needs
+- **Folder.** `records/`.
+- **Reads.** The Pain Map, your notes and earlier results.
+- **Writes.** The Test card and one row of the Kill Criteria Log, once the founders set the line.
+- **Connections.** Your sheet (adds rows).
+- Names come out before anything reaches an AI.
 
 ## Input
 The Pain Map, notes or earlier results, with names removed, and the test the team wants to run.
@@ -229,7 +242,7 @@ The Test card record, one row per card, and the Kill Criteria Log, one row per t
 
 ### Skill: hero-copy
 
-Writes the top of your landing page from your customers' words, not from scratch. The lecture shows it as a prompt in [Validating problems (M04)](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=58). As a skill it keeps the seven page tips every time. Ask it "Write five hero sections from these interview notes."
+Writes the top of your landing page from your customers' words, not from scratch. The lecture shows it as a prompt in [Validating problems (M04)](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=59). As a skill it keeps the seven page tips every time. Ask it "Write five hero sections from these interview notes."
 
 ````markdown
 ---
@@ -238,6 +251,13 @@ description: Writes five variations of a landing page hero section (headline, su
 ---
 
 # hero-copy
+
+## Needs
+- **Folder.** `interviews/` and `docs/`.
+- **Reads.** Interview notes.
+- **Writes.** Drafts only, five hero sections for your page.
+- **Connections.** None. Your page builder stays yours.
+- Names come out before anything reaches an AI.
 
 ## Role
 You are a senior copywriter who never writes a line the customers didn't give you.
@@ -265,7 +285,7 @@ You are a senior copywriter who never writes a line the customers didn't give yo
 
 ### Skill: tag-links
 
-Gives every founder and channel its own link, so you can tell who converts, from [Validating problems (M04)](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=86). Ask it "One tagged link per student and channel. Campaign m04. We are Anna and Ben."
+Gives every founder and channel its own link, so you can tell who converts, from [Validating problems (M04)](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=82). Ask it "One tagged link per student and channel. Campaign m04. We are Anna and Ben."
 
 ````markdown
 ---
@@ -274,6 +294,12 @@ description: Creates one tagged link (utm parameters) per founder and channel fo
 ---
 
 # tag-links
+
+## Needs
+- **Folder.** `records/`.
+- **Reads.** The page address, the campaign, the founders and their channels.
+- **Writes.** Traffic Sources, one row per link.
+- **Connections.** Your sheet (adds rows).
 
 ## Input
 The page address, the campaign name, the founders, and the channels each will use.
@@ -302,7 +328,7 @@ The Traffic Sources record, one row per link.
 
 ### Skill: traffic-sources
 
-Counts your segment, source by source, from your analytics export, from [Validating problems (M04)](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=93). Ask it "Fill the Traffic Sources sheet from these exports, names removed. Count my segment only."
+Counts your segment, source by source, from your analytics export, from [Validating problems (M04)](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=91). Ask it "Fill the Traffic Sources sheet from these exports, names removed. Count my segment only."
 
 ````markdown
 ---
@@ -311,6 +337,13 @@ description: Fills the team's Traffic Sources record from an analytics export an
 ---
 
 # traffic-sources
+
+## Needs
+- **Folder.** `exports/` and `records/`.
+- **Reads.** The analytics export, the sign-up export and the test card.
+- **Writes.** Traffic Sources.
+- **Connections.** Your analytics (read only), your sheet (edits Traffic Sources).
+- Names come out of the sign-up export before it reaches an AI.
 
 ## Input
 An analytics export by source, the sign-ups with role or segment but without names, and the test card with its line.
@@ -324,20 +357,22 @@ The Traffic Sources record, one row per link. If it does not exist, create it wi
 2. For each row, set from_segment to yes, mixed or no from where the link was posted and from the sign-ups' roles.
 3. Count sign-ups from the segment per row. Friends, classmates and people outside the segment go into their own row and never into the total.
 4. Write the share per row. Under 20 visitors in a row, write the counts instead.
-5. Below the table, give the segment-only total ("11 of 85") next to the line, the blended total beside it, and say which one the line was written on.
+5. Below the table, give the segment-only total ("11 of 85") next to the line, the blended total beside it, and say which one the line was written on. Give the 95% range and say whether the line lies inside it.
 6. Name the source that converts best and the one to stop.
 
 ## Rules
 - Never move the line. If the copy changed during the test, note the date in the row.
 - A sign-up is signal, not validation. Say so if anyone calls it validated.
+- A range that holds the line is a weak pass or a weak miss. Say so, and name the source that brings more visitors fastest.
 
 ## Good and weak
-- Good: "Segment only, 11 of 85, 12.9%, over the 8% line. Blended 8.8%. Stop the ads, 2 of 87."
+- Good: "Segment only, 11 of 85, 12.9%, over the 10% line. Range 7.4% to 21.7%, so the line lies inside it, a weak pass. Blended 8.8%. Stop the ads, 2 of 87."
 - Weak: "Great traction, 18 sign-ups!"
 
 ## Check before you answer
 - [ ] Is every person outside the segment out of the total?
 - [ ] Is the result read against the line written before the test?
+- [ ] Is the 95% range given, and is it said whether the line lies inside it?
 ````
 
 ### Skill: climb-the-pyramid
@@ -351,6 +386,13 @@ description: Places a team's evidence on the course's hierarchy of evidence, nam
 ---
 
 # climb-the-pyramid
+
+## Needs
+- **Folder.** `records/`.
+- **Reads.** Every record and the claims in your pitch or read-out.
+- **Writes.** No record. A draft test card with the line left empty.
+- **Connections.** Your sheet (read only), the web (read only).
+- Names come out before anything reaches an AI.
 
 ## The rungs
 1 Anecdotal evidence (one person, or your own experience). 2 Qualitative interviews (conversations about the last time). 3 Quantitative evidence (a landing page that counts what people do, or a survey about past behaviour). 4 Wireframe mockup (people react, nothing works). 5 Functional prototype (it works for real users). 6 Paid prototype (a wallet opened, the first rung that validates). 7 Growing early product. 8 Net positive growth. 9 Positive margins.
@@ -374,7 +416,7 @@ The team's records with names removed: interview log, pain map, test cards, traf
 - Never round up. When in doubt, the lower rung.
 
 ## Good and weak
-- Good: "Top rung 4: 6 of 15 recruiters accepted a trial of the morning alert. It cannot show that anyone pays €49 a month. Cheapest next test: ask the 6 to pre-order at €49 by hand."
+- Good: "Top rung 4: 6 of 15 recruiters booked a paid pilot of the morning alert, 1 paid a deposit. It cannot show that anyone pays €49 a month. Cheapest next test: ask the 6 to pre-order at €49 by hand."
 - Weak: "You have validated demand."
 
 ## Check before you answer
@@ -387,21 +429,21 @@ The team's records with names removed: interview log, pain map, test cards, traf
 
 | Slide | What it shows | Where |
 |---|---|---|
-| It's a signal until somebody pays | The pyramid as the course's cornerstone | [Kickoff (M00), p. 51](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=51) |
-| AI critics are not on the pyramid | What doesn't count | [Finding ideas (M02), p. 61](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=61) |
-| From today you stand on rung two | Interviews | [The problem space (M03), p. 41](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=41) |
+| It's a signal until somebody pays | The pyramid as the course's cornerstone | [Kickoff (M00), p. 53](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=53) |
+| AI critics are not on the pyramid | What doesn't count | [Finding ideas (M02), p. 64](../modules/02-finding-ideas/M02_Lecture_Finding-Ideas.pdf#page=64) |
+| From today you stand on rung two | Interviews | [Problem space (M03), p. 39](../modules/03-problem-space/M03_Lecture_Problem-Space.pdf#page=39) |
 | Climb from what they say to what they pay | Every rung, explained | [Validating problems (M04), pp. 16 to 18](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=16) |
-| A survey counts only when it asks about the past | The survey rule and a four-step how-to | [Validating problems (M04), pp. 19 to 23](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=19) |
-| Real validation comes through the credit card | Sign-ups and users are signal | [Validating problems (M04), p. 24](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=24) |
-| Write the test before the page exists | The test card and the test-card skill | [Validating problems (M04), pp. 35 to 37](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=35) |
+| A survey counts only when it asks about the past | The survey rule and a four-step how-to | [Validating problems (M04), p. 19](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=19) and [pp. 117 to 120](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=117) |
+| Real validation comes through the credit card | Sign-ups and users are signal | [Validating problems (M04), p. 20](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=20) |
+| Write the test before the page exists | The test card and the test-card skill | [Validating problems (M04), pp. 31 to 33](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=31) |
 | Missed the line? Move inside the problem space | The next segment or problem | [Validating problems (M04), p. 38](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=38) |
-| A page in their words, one button | Anatomy, seven tips and the hero-copy skill | [Validating problems (M04), pp. 48 to 58](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=48) |
-| A sign-up is only a signal | 59 of 64 never pay | [Validating problems (M04), p. 76](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=76) |
-| Tag every link | Tagged links and the tag-links skill | [Validating problems (M04), pp. 85 and 86](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=85) |
-| Find where your segment converts | The TurbineTrack example and the traffic-sources skill | [Validating problems (M04), pp. 92 and 93](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=92) |
+| A page in their words, one button | Anatomy, seven tips and the hero-copy skill | [Validating problems (M04), pp. 48 to 59](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=48) |
+| A sign-up is only a signal | 59 of 64 never pay | [Validating problems (M04), p. 72](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=72) |
+| Tag every link | Tagged links and the tag-links skill | [Validating problems (M04), pp. 81 and 82](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=81) |
+| Find where your segment converts | The TurbineTrack example and the traffic-sources skill | [Validating problems (M04), pp. 90 and 91](../modules/04-validating-problems/M04_Lecture_Validating-Problems.pdf#page=90) |
 | Every prototype answers one question | Rungs 3 to 6, module by module | [Prototyping (M06), p. 20](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=20) |
-| Will they pay? Then ask for money | Rung six | [The kill decision (M07), p. 38](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=38) |
-| From today you climb to the wallet | Rung six, in practice | [Finding first users (M08), p. 112](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=112) |
+| Will they pay? Then ask for money | Rung six | [The kill decision (M07), p. 43](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=43) |
+| From today you climb to the wallet | Rung six, in practice | [Finding first users (M08), p. 123](../modules/08-first-users/M08_Lecture_Finding-First-Users.pdf#page=123) |
 
 ## Go deeper
 

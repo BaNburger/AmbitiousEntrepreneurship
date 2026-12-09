@@ -1,6 +1,6 @@
 # Photo credits
 
-Updated: 2026-11-26.
+Updated: 2026-12-08.
 
 Stock photos in this folder come from Pexels under the [Pexels License](https://www.pexels.com/license/) or from Pixabay under the [Pixabay Content License](https://pixabay.com/service/license-summary/). They keep their own licence and are not covered by the course's CC BY-NC-SA licence. The slide that shows a photo credits it in its source line.
 
@@ -28,3 +28,9 @@ Stock photos in this folder come from Pexels under the [Pexels License](https://
 | `m05-music-player.jpg` | [Pixabay 1428165](https://pixabay.com/photos/ipod-music-mp3-player-songs-1428165/) | [mikefoster](https://pixabay.com/users/mikefoster-424423/) | 2026-11-02 | A classic pocket music player with a click wheel |
 | `m05-coffee.jpg` | [Pixabay 3941624](https://pixabay.com/photos/pedestrian-heaven-holiday-city-3941624/) | [t_watanabe](https://pixabay.com/users/t_watanabe-8471648/) | 2026-11-02 | A hand holding a takeaway coffee cup in a busy street |
 | `m05-two-at-laptop.jpg` | [Pixabay 594090](https://pixabay.com/photos/startup-meeting-brainstorming-594090/) | [StartupStockPhotos](https://pixabay.com/users/StartupStockPhotos-690514/) | 2026-11-02 | Two people at a table with a laptop and notes |
+| `m05-wish-rocket.jpg` | [Pixabay 67643](https://pixabay.com/photos/rocket-launch-rocket-take-off-67643/) | [WikiImages](https://pixabay.com/users/WikiImages-1897/) | 2026-12-08 | A rocket lifting off from its launch pad |
+| `m05-wish-city.jpg` | [Pixabay 1990268](https://pixabay.com/photos/hong-kong-city-traffic-lights-1990268/) | [12019](https://pixabay.com/users/12019-12019/) | 2026-12-08 | City traffic at night, lights blurred |
+| `m05-wish-taxi.jpg` | [Pixabay 4048056](https://pixabay.com/photos/taxi-passengers-city-automobile-4048056/) | [scholty1970](https://pixabay.com/users/scholty1970-7596740/) | 2026-12-08 | A taxi with passengers in the city, cropped above the grille so no brand shows |
+| `m05-wish-home.jpg` | [Pixabay 2155376](https://pixabay.com/photos/living-room-chair-sofa-couch-home-2155376/) | [ErikaWittlieb](https://pixabay.com/users/ErikaWittlieb-427626/) | 2026-12-08 | A tidy living room |
+| `m05-wish-cleaner.jpg` | [Pixabay 5928692](https://pixabay.com/photos/blinds-hands-cleaning-female-clean-5928692/) | [19934763](https://pixabay.com/users/19934763-19934763/) | 2026-12-08 | Hands cleaning a window |
+| `m05-wish-broker.jpg` | [Pixabay 620817](https://pixabay.com/photos/office-notes-notepad-entrepreneur-620817/) | [Firmbee](https://pixabay.com/users/Firmbee-663163/) | 2026-12-08 | A person at a desk on the phone with a laptop |

@@ -1,6 +1,6 @@
 # Workshop 11: The Energy Audit
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
 > Module 11 · Founder Health · Workshop · [Goals M11-LG2 to LG4](README.md)
 
@@ -38,7 +38,7 @@ By the start of Module 12, each of you knows what drains you and what gives you 
 
 **Goal.** Every founder says how they are, and the team agrees one change.
 
-1. **Open your Module 01 agreement (3′)** in the Team sheet.
+1. **Open your team agreement (3′)** in the Team sheet.
 2. **Go round once (12′).** Each founder says how they really are, plus one thing from their map. Listen, don't fix. Anyone may pass.
 3. **Talk through five things (15′).** Needs, values, expectations, communication style, energy. What changed?
 4. **Agree one change (7′)** until your next big deadline. Add an Agreement row "How we look after each other", with a revisit date.
@@ -68,7 +68,7 @@ By the start of Module 12, each of you knows what drains you and what gives you 
 
 ## Arrived empty-handed?
 
-No Module 01 agreement? Write its Time and Feedback rows first. Solo? Hold Step 2 with a peer founder or mentor.
+No team agreement? Write its Time and Feedback rows first. Solo? Hold Step 2 with a peer founder or mentor.
 
 ## Bring and use
 

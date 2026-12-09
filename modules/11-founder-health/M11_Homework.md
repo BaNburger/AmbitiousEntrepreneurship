@@ -1,6 +1,6 @@
 # Homework 11: Founder Health
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
 **Reach €5,000 cumulative revenue from outside your social graph, keep the private maps you chose, of what drains and energises you, for seven days, and hold one honest co-founder conversation that ends in one agreed change in your Team sheet, with a revisit date.** The learning floor is €2,000 cumulative and the conversation with its written change.
 
@@ -22,7 +22,7 @@ By the start of Module 12, each of you knows what drains you and what gives you 
 |---|---|---|
 | Map | Seven days. Late payers drain, customer calls energise | Dropped on day two |
 | Talk | Both said how they are. Sunday off, revisit in four weeks | "All good?" "All good." |
-| Pace | Scary bits first. €2,600 so far | Selling paused "for now" |
+| Pace | Scary bits first. €5,200 with proof, still selling | Selling paused "for now" |
 
 Made up.
 
@@ -54,7 +54,7 @@ A bad week is normal. More? Talk to someone outside the team. Your doctor, unive
 
 1. **Start or continue your map today,** on paper or in a note only you see. Each stressful moment and its source, then what energises you.
 2. **Keep one practice** that research backs. Sleep, exercise, an evening note or gratitude. Not all four.
-3. **Pack the scary bits first,** what must happen before Demo Day. Your pipeline founder from Module 10 keeps selling every day.
+3. **Pack the scary bits first,** what must happen before Demo Day. Your pipeline founder keeps selling daily.
 4. **Ask AI for a blind read of your pipeline,** raw notes without names or your hypothesis. Say where it disagrees.
     - Watch out. Your map never goes into an AI tool or a shared file.
 5. **Read your map on day seven.** Your three strongest drains, and why? Tell your team "yes, seven days" or "no".
@@ -72,11 +72,11 @@ In your records, except your map.
 - **[Pipeline](../../frameworks/05_AI_Startup_Playbook.md#your-records).** Each payment with its proof.
 - **Read-out.** Your venture's Facts, Numbers, Quotes, Images. Not how you are.
 
-## What Module 12 needs
+## What Fundraising and Demo Day (M12) needs
 
 Your revenue with proof, your pace and the ugly pitch.
 
-## Pre-read for Module 12
+## Pre-read for Fundraising and Demo Day (M12)
 
 Read the [Personio case](../12-fundraising-demo-day/M12_Case_Personio.md) and prepare these questions.
 

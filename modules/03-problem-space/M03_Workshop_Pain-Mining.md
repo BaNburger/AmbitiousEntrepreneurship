@@ -1,6 +1,6 @@
 # Workshop 03: Pain Mining
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
 > Module 03 · The Problem Space · Workshop · [Goals M03-LG1 to LG4](README.md)
 
@@ -8,7 +8,7 @@ Updated: 2026-11-17.
 |---|---|
 | Step 1 fills the left side only. | Step 2 asks these, in order. |
 
-By the start of Module 04, your team knows whether your problem is expensive enough to fix and for whom, and has named people in that segment who agreed to a next step, your first prospects. The examples are made up.
+By the start of Validating problems (M04), your team knows whether your problem is expensive enough to fix and for whom, and has named people in that segment who agreed to a next step, your first prospects. The examples are made up.
 
 ## The 90 minutes
 
@@ -25,7 +25,7 @@ By the start of Module 04, your team knows whether your problem is expensive eno
 1. **Name the segment, trigger and fail state.** Who suffers most, when, at what cost in euros or hours? "Junior HR managers when a candidate ghosts them", not "companies".
 2. **Fill the Pain Map** like the [example](../../frameworks/01_Mom_Test.md#your-records), each cell heard or assumed. Star the worst segment, your hair-on-fire candidate.
 3. **Write their job** below it. "When [situation], I want to [motivation], so I can [outcome]." Add the obstacle and the limits any fix must meet.
-4. **Log a [kill line](../../frameworks/02_Validation_Hierarchy.md)** in the Kill Criteria Log before any talk. A kill line is a result you count, a date, and what you do if you cross it, written down before the data comes in. The homework has a default.
+4. **Log a [kill line](../../frameworks/02_Validation_Hierarchy.md)** in the Kill Criteria Log before any talk. A kill line is your guess before the data: what you expect to count, and the date you sit down and decide. It is a tripwire, not a scoreboard. Results come late and in small numbers, so you cannot watch it in real time. Watch your pace every day. The homework has a default.
 
 | Good | Weak |
 |---|---|

@@ -20,7 +20,7 @@ By the start of Module 11, your team knows which customers your product keeps an
 
 **Goal.** Who came back, from your product's records.
 
-1. **Log your line first (3′)** in the Kill Criteria Log, before you open your records. A kill line is a result you count, a date, and what you do if you cross it, written down before the data comes in. Or adopt the homework's.
+1. **Log your line first (3′)** in the Kill Criteria Log, before you open your records. A kill line is your guess before the data: what you expect to count, and the date you sit down and decide. It is a tripwire, not a scoreboard. Results come late and in small numbers, so you cannot watch it in real time. Watch your pace every day. Or adopt the homework's.
 2. **List every paying customer (7′)** with their first payment date. Add activated users who haven't paid.
 3. **Mark who came back (10′)** from your database and payment rows, with dates. Used it again, paid again, or gone? Under 20, write counts.
 4. **Send the question (5′)** to whoever used the core twice in the past two weeks. "How would you feel if you could no longer use [product]?" Very, somewhat or not disappointed. Add "What's the main benefit?" Answers are a compass, coming back is the verdict.
@@ -65,7 +65,7 @@ By the start of Module 11, your team knows which customers your product keeps an
 
 ## Arrived empty-handed?
 
-No paying customers yet? Use your activated users from the Use Log. No product records? Mark from your payment dashboard and add the outcome row this week.
+No paying customers yet? Use your activated users from the Use Log. No product records? Mark from your payment dashboard and add the outcome row from today.
 
 ## Bring and use
 

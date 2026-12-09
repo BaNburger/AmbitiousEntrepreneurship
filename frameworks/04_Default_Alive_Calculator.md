@@ -1,10 +1,10 @@
 # Framework 04: Default Alive or Default Dead?
 
-Updated: 2026-12-06.
+Updated: 2026-12-08.
 
 **Will revenue cover your costs before the cash runs out? Work it out month by month, with the pay each founder needs, and look at the answer every month.**
 
-> Framework 04 · Default alive · Taught in [Fundraising and Demo Day (M12)](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=35) · Read every month from your first revenue on
+> Framework 04 · Default alive · Taught in [Fundraising and Demo Day (M12)](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=38) · Read every month from your first revenue on
 
 ## What you learned
 
@@ -82,13 +82,13 @@ A made-up example from the recruiter tool, with €20,000 cash today.
 
 ## Run it with your agent
 
-One skill runs this framework. Save it as `SKILL.md` in a folder named `default-alive`, for example `.claude/skills/default-alive/SKILL.md` for Claude Code, or paste it at the start of a chat in any other assistant. The [frameworks guide](README.md#run-the-frameworks-with-your-agent) shows how to install it in each tool and how to make it yours.
+One skill runs this framework. Save it as `SKILL.md` in a folder named `default-alive`, for example `skills/default-alive/SKILL.md` in your project, or paste it at the start of a chat in any other assistant. The [frameworks guide](README.md#run-the-frameworks-with-your-agent) shows how to install it in each tool and how to make it yours.
 
 When an output is wrong, fix the skill, not the output. Add the rule it broke, so it never breaks it again.
 
 ### Skill: default-alive
 
-Works out default alive from your bank export, as in [Fundraising and Demo Day (M12)](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=37). Ask it "Work out default alive from these, names removed. Costs with the pay we need, cash today, revenue and its growth."
+Works out default alive from your bank export, as in [Fundraising and Demo Day (M12)](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=40). Ask it "Work out default alive from these, names removed. Costs with the pay we need, cash today, revenue and its growth."
 
 ````markdown
 ---
@@ -97,6 +97,13 @@ description: Works out whether the startup is default alive or default dead, mon
 ---
 
 # default-alive
+
+## Needs
+- **Folder.** `exports/` and `records/`.
+- **Reads.** A bank or payment export and the pay each founder needs.
+- **Writes.** The burn, cash and runway rows of the KPI Tracker.
+- **Connections.** Your bank and payment provider (read only), your sheet (writes three rows).
+- Names come out before anything reaches an AI.
 
 ## Input
 A bank or payment export with names removed, and the pay each founder needs to work on the venture full time.
@@ -135,11 +142,11 @@ The KPI Tracker from framework 06, one row per metric and one column per date. T
 | Slide | What it shows | Where |
 |---|---|---|
 | The cash constraint | Your startup is a loop that runs while cash is above zero | [Kickoff (M00), p. 40](../modules/00-kickoff/M00_Lecture_No-Bullshit-Entrepreneurship.pdf#page=40) |
-| The first question | Default alive or default dead? | [Fundraising and Demo Day (M12), p. 36](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=36) |
-| Work out yours | Three numbers, one answer, month by month | [Fundraising and Demo Day (M12), pp. 37 to 38](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=37) |
-| Unit economics | A customer who pays back three times what they cost | [Fundraising and Demo Day (M12), p. 39](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=39) |
-| Sources of money | Raise from strength, never to survive | [Fundraising and Demo Day (M12), p. 43](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=43) |
-| Transfer question | Profitable in month six, out of cash in month four | [Fundraising and Demo Day (M12), pp. 51 to 52](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=51) |
+| The first question | Default alive or default dead? | [Fundraising and Demo Day (M12), p. 39](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=39) |
+| Work out yours | Three numbers, one answer, month by month | [Fundraising and Demo Day (M12), pp. 40 to 41](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=40) |
+| Unit economics | A customer who pays back three times what they cost | [Fundraising and Demo Day (M12), p. 47](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=47) |
+| Sources of money | Raise from strength, never to survive | [Fundraising and Demo Day (M12), p. 51](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=51) |
+| Transfer question | Profitable in month six, out of cash in month four | [Fundraising and Demo Day (M12), pp. 58 to 59](../modules/12-fundraising-demo-day/M12_Lecture_Fundraising-Demo-Day.pdf#page=58) |
 
 ## Go deeper
 

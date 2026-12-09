@@ -1,6 +1,6 @@
 # Homework 02: Finding Ideas
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
 **Hold 15 problem conversations per student about the problem behind your chosen idea.** The learning floor is 5 conversations per student.
 
@@ -10,11 +10,11 @@ Updated: 2026-11-17.
 
 ![Founder-problem fit](media/fig-problem-you-want.png "Your pitch is the star. Sharpen it after every 3 talks.")
 
-![Problem space](media/fig-evidence-pyramid-ideation.png "This week, the bottom steps.")
+![Problem space](media/fig-evidence-pyramid-ideation.png "From today, the bottom steps.")
 
 ## What you come back with
 
-By the start of Module 03, your team has picked one idea, knows why you are the team for its problem, and has heard named people describe the last time it hit them, the first names on your prospect list. Pick on evidence now, not after months of building for nobody.
+By the start of Problem space (M03), your team has picked one idea, knows why you are the team for its problem, and has heard named people describe the last time it hit them, the first names on your prospect list. Pick on evidence now, not after months of building for nobody.
 
 | | Good | Weak |
 |---|---|---|
@@ -32,20 +32,22 @@ The examples follow the made-up team from the workshop.
 
 A conversation counts once held, with a named person and one exact quote in your log, for whoever led it, each person once per team this week. Talks about a dropped idea count. Friends, family and classmates don't count, but their intros do.
 
+That is about 3 talks a day each, 45 stories for a team of three.
+
 ## Your kill line
 
-A [kill line](../../frameworks/02_Validation_Hierarchy.md#the-kill-question) is a result you count, a date, and what you do if you cross it, written down before the data comes in. No line yet? Log this one today, to check midweek.
+A [kill line](../../frameworks/02_Validation_Hierarchy.md#the-kill-question) is your guess before the data: what you expect to count, and the date you sit down and decide. It is a tripwire, not a scoreboard. Results come late and in small numbers, so you cannot watch it in real time. Watch your pace every day. Log your kill line before your first conversation. No line yet? Take this one.
 
-> If fewer than 3 of the first 10 new people we talk to raise this problem before we name it and tell us about the last time it hit them, we drop the idea and test the next one on our list.
+> By our midweek day, or at the 10th new person if later, we expect at least 3 of our first 10 new people to raise this problem before we name it and tell us about the last time it hit them. Under it, we sit down that day and decide whether to drop the idea and test the next one on our list.
 
-Count it across the team. New means they never discussed this problem with you. Check it midweek, or at the 10th new person if later. Switched? Log a new line first.
+Count it across the team. New means they never discussed this problem with you. Switched? Log a new line first.
 
 ## How to do it
 
 1. **Start close.** Your Interview Log, intros, people you see every day. AI deep research and review sites like G2 show where the rest talk.
 2. **Open on their day,** let them raise it, then ask about the [last time](M02_Workshop_Idea-Stress-Test.md). Never pitch.
     - Watch out. Name the problem first, and it isn't unprompted.
-3. **Change the idea on what you hear.** Rescore every 3 talks, and switch the day your kill line is crossed.
+3. **Change the idea on what you hear.** Rescore every 3 talks. On your kill-line date, sit down and decide.
 4. **End with an ask,** a second call or an intro. Each yes is a first prospect.
 5. **Record with the consent sentence** in [The Mom Test](../../frameworks/01_Mom_Test.md#how-to-run-one).
 6. **Get a blind second opinion.** Give an AI your raw notes, minus your idea and personal data. Ask what people raised on their own, and note where it disagrees.
@@ -53,7 +55,7 @@ Count it across the team. New means they never discussed this problem with you. 
 
 ## Midweek check
 
-Check your kill line first, then your pace. The full bar is about 3 talks a day. Behind? Change the channel, the people or your opener, not just the volume.
+Watch your pace every day. Behind? Change the channel, the people or your opener, not just the volume. On your kill-line date, sit down with it and decide.
 
 ## Keep your records
 
@@ -72,11 +74,11 @@ It all lives in your team's own records.
 | Marketplace | Two sides. Talk to both, supply first, with a kill line per side. |
 | Deep tech | Write the problem your technology solves. Talk to people who'd pay for that outcome. |
 
-## What Module 03 needs
+## What Problem space (M03) needs
 
-One idea, its problem and your Interview Log. Module 03 turns them into a segment and a Pain Map.
+One idea, its problem and your Interview Log. Problem space (M03) turns them into a segment and a Pain Map.
 
-## Pre-read for Module 03
+## Pre-read for Problem space (M03)
 
 Read the [Konux case](../03-problem-space/M03_Case_Konux.md) and prepare these questions.
 

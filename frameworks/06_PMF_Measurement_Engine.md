@@ -4,7 +4,7 @@ Updated: 2026-12-08.
 
 **Ask who would miss you, then count who came back. What people say points the way, what they do decides. Build only what makes paying customers stay.**
 
-> Framework 06 · Product-market fit · Taught in [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=16) · Records start in [Prototyping (M06)](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=91)
+> Framework 06 · Product-market fit · Taught in [Product management (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=16) · Records start in [Prototyping (M06)](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=96)
 
 ## What you learned
 
@@ -41,7 +41,7 @@ Superhuman shows the move ([Vohra, 2018](https://review.firstround.com/how-super
 1. **Put your number on top.** The growth rate for a startup, the profit margin for a small business, as you chose in Team foundations (M01). What customers get is a driver under engagement: "Finalists nudged who replied, per week" for the recruiter tool, not sign-ups or page views.
 2. **Draw the KPI tree.** Under the top, new customers, retention and engagement, each driver with one owner and one lever.
 3. **Count active by the outcome.** "Reached the outcome in the last 7 days", not "5 minutes on the site". Your product already writes a row each time.
-4. **Write every request as a bet** before you build it. Who asked, do they pay, which branch of your tree it moves and the driver it changes (no branch, no bet), the effect you expect by when. Afterwards, the result.
+4. **Write every request as a bet** before you build it. In Prototype to product (M09) it starts as a user story with a test for done, ranked by reach among payers. From Product management (M10) on it becomes a bet. Who asked, do they pay, which branch of your tree it moves and the driver it changes (no branch, no bet), the effect you expect by when. Afterwards, the result.
 5. **Keep what payers need, bury the rest.** A bet survives if a paying customer asked and it deepens their outcome, or if it fixes why someone left.
 6. **Rank the keepers with RICE,** reach × impact × confidence ÷ effort ([McBride, Intercom](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/)). The score sorts the list, it doesn't decide. A fix for why customers leave can jump the queue.
 7. **Say no kindly,** even to a customer who pays. Say why, and give them a way to get the job done today.
@@ -79,7 +79,7 @@ A made-up example from the recruiter tool.
 
 Your agent keeps these records in any spreadsheet, Notion table or file your team works in. If a record doesn't exist yet, the skill creates it with these columns. Retention itself is read from the Back on and Lost columns of your [Pipeline](05_AI_Startup_Playbook.md#your-records), one row per paying customer.
 
-**Use Log.** One row per user of your prototype or product, from [Prototyping (M06)](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=91) on. Only people from your segment count toward a bar.
+**Use Log.** One row per user of your prototype or product, from [Prototyping (M06)](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=96) on. Only people from your segment count toward a bar.
 
 | Column | What goes in |
 |---|---|
@@ -99,7 +99,7 @@ Your agent keeps these records in any spreadsheet, Notion table or file your tea
 date_first_used,user,role_segment,in_segment,brought_by,came_from,without_help,reached_outcome,came_back,what_stopped_them,fix_shipped,asked_to_pay
 ```
 
-**KPI Tracker.** One row per metric, one column per module or Monday. The top of your tree and its drivers sit first.
+**KPI Tracker.** One row per metric, one column per Monday. The top of your tree and its drivers sit first.
 
 | Row | What goes in |
 |---|---|
@@ -117,7 +117,27 @@ date_first_used,user,role_segment,in_segment,brought_by,came_from,without_help,r
 metric,owner,lever,<date>,<date>,…
 ```
 
-One date column per Monday, or per module if you fill it weekly by module.
+One date column per Monday.
+
+**Stories.** One row per job a user asked for, from Prototype to product (M09) on, written before anyone builds it. It is the list behind your board.
+
+| Column | What goes in |
+|---|---|
+| Date | When the first request came in |
+| Story | As a [who], I want [what], so that [why]. The job, not the feature they named |
+| Who asked | Names, from the Pipeline, everyone who asked for the same job |
+| Pays? | Yes or no, for each of them |
+| Branch | The branch of your KPI tree it moves, new customers, retention or engagement |
+| Done when | A test a founder can run on the live product |
+| Tested by | The founder who runs it |
+| Reach, impact, confidence, effort, score | RICE, reach in paying customers |
+| Now, Next or Later | One Now story per founder who builds |
+| Founder | Who owns it |
+| Status | Open, in progress, done or told no |
+
+```csv
+date,story,who_asked,pays,branch,done_when,tested_by,reach,impact,confidence,effort,score,now_next_later,founder,status
+```
 
 **Bets.** One row per request, idea or fix, the expected effect written before anyone builds.
 
@@ -143,13 +163,13 @@ date_written,bet,who_asked,pays,driver,expected_effect,reach,impact,confidence,e
 
 ## Run it with your agent
 
-Seven skills run this framework. Each is one file in the open Agent Skills format. Save it as `SKILL.md` in a folder with the skill's name, for example `.claude/skills/log-session/SKILL.md` for Claude Code, or paste it at the start of a chat in any other assistant. The [frameworks guide](README.md#run-the-frameworks-with-your-agent) shows how to install them in each tool and how to make them yours.
+Nine skills run this framework. Each is one file in the open Agent Skills format. Save it as `SKILL.md` in a folder with the skill's name, for example `skills/log-session/SKILL.md` in your project, or paste it at the start of a chat in any other assistant. The [frameworks guide](README.md#run-the-frameworks-with-your-agent) shows how to install them in each tool and how to make them yours.
 
-When an output is wrong, fix the skill, not the output. Add the rule it broke, so it never breaks it again. The lecture shows exactly that, a muted call that counts as without help becomes rule 4 of log-session.
+When an output is wrong, fix the skill, not the output. Add the rule it broke, so it never breaks it again. The lecture shows exactly that, a muted call that counts as without help becomes step 4 of log-session.
 
 ### Skill: log-session
 
-Turns a session recording into one Use Log row, from [Prototyping (M06)](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=92). Ask it "Three sessions, consent given. One row per user in the Use Log. What you can't see stays open."
+Turns a session recording into one Use Log row, from [Prototyping (M06)](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=97). Ask it "Three sessions, names removed. One row per user. Leave open what you can't see."
 
 ````markdown
 ---
@@ -158,6 +178,13 @@ description: Adds one row per user to the team's Use Log from session recordings
 ---
 
 # log-session
+
+## Needs
+- **Folder.** `interviews/`, `exports/` and `records/`.
+- **Reads.** Session recordings with consent, analytics exports, notes.
+- **Writes.** The Use Log.
+- **Connections.** Your analytics (read only), your sheet (edits the Use Log).
+- Names come out before anything reaches an AI.
 
 ## Input
 Session recordings or transcripts with consent, analytics exports, notes. Names removed.
@@ -187,9 +214,106 @@ The Use Log, one row per user.
 - [ ] Every open cell is open because nothing showed it.
 ````
 
+### Skill: write-user-story
+
+Turns a request from a paying user into a user story with a test for done, from [Prototype to product (M09)](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=101). Ask it "Turn the Slack requests into one user story with a test for done."
+
+````markdown
+---
+name: write-user-story
+description: Turns a request from a user into one user story (as a who, I want what, so that why), with everyone who asked, whether they pay, the branch of the KPI tree it moves and a test for done, and adds it to the team's Stories record. Use whenever a user asks for something, before anyone builds it.
+---
+
+# write-user-story
+
+## Needs
+- **Folder.** `records/`, and the requests from your inbox or `calls/`, names removed.
+- **Reads.** The request, the Pipeline for who pays, the stories already in the Stories record.
+- **Writes.** One row of the Stories record, the test for done as a draft until a founder confirms it.
+- **Connections.** Your mail and chat (read only), your sheet (adds rows), your board (adds a card, asks first).
+- Names come out before a request reaches an AI.
+
+## Record
+The Stories record, one row per story. If it does not exist, create it with these columns.
+`date,story,who_asked,pays,branch,done_when,tested_by,reach,impact,confidence,effort,score,now_next_later,founder,status`
+
+## Steps
+1. Open the Stories record. If it does not exist, create it with the columns under Record.
+2. If a story already covers the same job, add the new person to who_asked and stop.
+3. Find the job behind the request. Write the card as "As a [who], I want [what], so that [why]", with the job they want done, not the feature they named.
+4. Fill who_asked from the request and the Pipeline, everyone who asked for the same job, and pays with yes or no for each.
+5. Name the branch of the KPI tree it moves, new customers, retention or engagement. If it moves none, say so and suggest a kind no.
+6. Draft done_when as a test a founder can run on the live product, and ask who tests it. Leave tested_by empty until a founder names themselves.
+7. Set status to open. Reply with the story, its askers and the test for done.
+
+## Rules
+- The job, never the feature. "Dark mode" is a feature, "read it at night without a headache" is a job.
+- Who asked and whether they pay come from records, never from a guess.
+- A story without a test for done is not finished. "Works well" is not a test.
+- Never rank or build. The team ranks the stories with score-stories.
+
+## Good and weak
+Made-up examples from the recruiting venture.
+- Good: "As a recruiter at an agency, I want the quiet-finalist alert in our Slack, so that I see it where my team already works. Asked by Lena, Mira and Tom, all paying. Engagement. Done when a finalist quiet for 3 days shows up in the agency's Slack with a draft nudge, and nothing is sent without a click. Tester: for you to name."
+- Weak: "Slack integration. High priority."
+
+## Check before you answer
+- [ ] The card names a who, a what and a why, and the what is a job.
+- [ ] Every person who asked is in the row, each marked paying or not.
+- [ ] The test for done can be run on the live product.
+````
+
+### Skill: score-stories
+
+Ranks the stories by the payers they reach, from [Prototype to product (M09)](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=108). Ask it "Score these stories with RICE. Reach from the Pipeline, paying agencies only. Ask us for impact and confidence."
+
+````markdown
+---
+name: score-stories
+description: Ranks the open stories in the team's Stories record by the branch of the KPI tree each moves and by RICE (reach × impact × confidence ÷ effort), with reach counted in paying customers from the Pipeline and impact, confidence and effort from the founders. Proposes one Now story per founder who builds. Use when the Stories record holds more than the team can build in a week, and every Monday.
+---
+
+# score-stories
+
+## Needs
+- **Folder.** `records/`.
+- **Reads.** The Stories record and the Pipeline.
+- **Writes.** reach and score in the Stories record, and a proposed Now, Next and Later that the founders confirm.
+- **Connections.** Your sheet (writes two columns), your board (read only, moves a card only when a founder says so).
+
+## Record
+The Stories record. This skill fills reach and score, and only copies impact, confidence and effort from the founders.
+`date,story,who_asked,pays,branch,done_when,tested_by,reach,impact,confidence,effort,score,now_next_later,founder,status`
+
+## Steps
+1. Take the open stories. Put every story that names no branch of the KPI tree on a separate list for a kind no, and say why.
+2. Count reach from the Pipeline, the paying customers the story touches. People who do not pay count 0.
+3. Ask the founders for impact (0.25, 0.5, 1, 2 or 3), confidence (a percentage) and effort (in person-weeks). Never fill them yourself.
+4. Score each story, reach × impact × confidence ÷ effort, and show the arithmetic.
+5. Sort by score, with the branch each story moves next to it.
+6. Flag every bug that makes payers leave. It jumps the queue whatever its score.
+7. Propose a Now column with at most one story per founder who builds, and put the rest into Next and Later.
+
+## Rules
+- The score sorts the list. The founders decide.
+- Reach counts payers, not voices. Fourteen trial users asking is reach 0.
+- One Now story per founder. A founder who sells may hold none.
+
+## Good and weak
+Made-up examples, with the scores the lecture shows.
+- Good: "Slack alert, engagement, 6 × 2 × 0.8 ÷ 1 = 9.6. CSV export, engagement, 2 × 1 × 1.0 ÷ 0.5 = 4.0. ATS sync, retention, 1 × 2 × 0.5 ÷ 4 = 0.25. Dark mode reaches no payer, 0. Proposed Now, Jonas the Slack alert, Mia the CSV export, Ana sells. You decide."
+- Weak: "Dark mode first, fourteen people asked for it."
+
+## Check before you answer
+- [ ] Impact, confidence and effort came from the founders.
+- [ ] Every score shows its arithmetic and its branch.
+- [ ] Reach counts paying customers only.
+- [ ] The Now column holds at most one story per founder.
+````
+
 ### Skill: count-keepers
 
-Reads who came back, per cohort and in counts, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=25). Ask it "Fill the Pipeline from these rows and my call with Agency 2. Counts, not percentages."
+Reads who came back, per cohort and in counts, from [Product management (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=25). Ask it "Fill the Pipeline from these rows and my call with Agency 2. Counts, not percentages."
 
 ````markdown
 ---
@@ -198,6 +322,13 @@ description: Reads payment and event rows from the product and fills the Back on
 ---
 
 # count-keepers
+
+## Needs
+- **Folder.** `exports/`, `calls/` and `records/`.
+- **Reads.** Payment and event rows, notes from calls with customers who left.
+- **Writes.** Back on and Lost in the Pipeline.
+- **Connections.** Your payment provider and your product's database (read only), your sheet (writes two columns).
+- Names come out before anything reaches an AI.
 
 ## Input
 Payment rows, outcome events, the team's definition of "came back" and its window, call notes about customers who left.
@@ -208,28 +339,29 @@ The Pipeline, one row per person asked, then per payment. This skill writes back
 
 ## Steps
 1. Group paying customers into cohorts by the week of their first payment.
-2. For each customer, write Back on with the date and the reason (the outcome used again, or a second payment) if it happened within the window.
-3. For each customer who left, write Lost with the reason in their own words, from call notes or emails. If nobody asked them, write "not asked".
-4. Mark customers whose window has not closed as too new.
-5. Report per cohort: back, lost, too new, as counts.
+2. For each customer, write Back on with the date and the reason (the outcome used again, or a second payment) as soon as it happens within the window.
+3. Write Lost only once a customer's window has closed without them coming back, with the reason in their own words, from call notes or emails. If nobody asked them, write "not asked".
+4. Count only customers whose window has closed, the way the team's line counts them, for example "paid 14 or more days ago". Everyone else is too new, even if they already came back.
+5. Report per cohort: back and lost among the closed windows, as counts, and the too new by name.
 
 ## Rules
 - Count from product and payment records only, never from the inbox.
 - Under 20 people, write "4 of 5", never a percentage.
+- Back is written as soon as it happens, lost only after the window closes. The count holds only closed windows, so early returns never flatter it.
 - Too-new customers are left out of the count, not counted as lost.
 
 ## Good and weak
-- Good: "4 of 5 back within 14 days. Agency 2 lost, 'We only hire in spring'. Agency 6 too new."
+- Good: "2 of 3 who paid 14 or more days ago came back. Agency 2 lost, 'We only hire in spring'. Agencies 4 and 5 are back already but too new to count, Agency 6 too new."
 - Weak: "Retention 80%."
 
 ## Check before you answer
 - [ ] Every Back on has a date from the records.
-- [ ] Every count excludes the too new.
+- [ ] Every count holds only customers whose window has closed.
 ````
 
 ### Skill: fill-tracker
 
-Fills the KPI Tracker every Monday, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=50). Ask it "Fill today's column from the records. Flag every driver that did not move."
+Fills the KPI Tracker every Monday, from [Product management (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=54). Ask it "Fill today's column from the records. Flag every driver that did not move."
 
 ````markdown
 ---
@@ -238,6 +370,12 @@ description: Fills this week's column of the team's KPI Tracker from the product
 ---
 
 # fill-tracker
+
+## Needs
+- **Folder.** `records/` and `exports/`.
+- **Reads.** Event and payment records, the Use Log, the Pipeline and the bank export.
+- **Writes.** Today's column of the KPI Tracker.
+- **Connections.** Your product's database, payment provider and bank (read only), your sheet (writes one column).
 
 ## Record
 The KPI Tracker, one row per metric and one column per Monday.
@@ -266,7 +404,7 @@ The KPI Tracker, one row per metric and one column per Monday.
 
 ### Skill: write-bet
 
-Turns a request into a bet before anyone builds, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=65). Ask it "Turn Lena's message into a bet. Who asked, do they pay, which branch?"
+Turns a request into a bet before anyone builds, from [Product management (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=71). Ask it "Turn Lena's message into a bet. Who asked, do they pay, which branch?"
 
 ````markdown
 ---
@@ -275,6 +413,13 @@ description: Turns a customer request, an idea or a fix into one row of the team
 ---
 
 # write-bet
+
+## Needs
+- **Folder.** `records/`.
+- **Reads.** The request and the Pipeline.
+- **Writes.** One row of Bets, the expected effect left empty.
+- **Connections.** Your mail and chat (read only), your sheet (adds rows).
+- Names come out before anything reaches an AI.
 
 ## Record
 Bets, one row per request, idea or fix.
@@ -305,7 +450,7 @@ Bets, one row per request, idea or fix.
 
 ### Skill: score-bets
 
-Ranks the keepers with RICE, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=68). Ask it "Score these bets with RICE. Reach from the Pipeline. Ask us for impact and confidence."
+Ranks the keepers with RICE, from [Product management (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=77). Ask it "Score these bets with RICE. Reach from the Pipeline. Ask us for impact and confidence."
 
 ````markdown
 ---
@@ -314,6 +459,12 @@ description: Scores the kept bets in the team's Bets record with RICE (reach × 
 ---
 
 # score-bets
+
+## Needs
+- **Folder.** `records/`.
+- **Reads.** Bets and the Pipeline.
+- **Writes.** Reach and score in Bets.
+- **Connections.** Your sheet (writes two columns).
 
 ## Record
 Bets. This skill fills reach and score, and only copies impact, confidence and effort from the founders.
@@ -342,7 +493,7 @@ Bets. This skill fills reach and score, and only copies impact, confidence and e
 
 ### Skill: kind-no
 
-Drafts the no to a request you buried, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=71). Ask it "Draft the no to Lena on the ATS sync. Say why, and give her a way to get the job done today."
+Drafts the no to a request you buried, from [Product management (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=80). Ask it "Draft the no to Lena on the ATS sync. Say why, and give her a way to get the job done today."
 
 ````markdown
 ---
@@ -351,6 +502,12 @@ description: Drafts a short, kind no to a customer whose request the team buried
 ---
 
 # kind-no
+
+## Needs
+- **Folder.** `records/`.
+- **Reads.** The request and its row in Bets.
+- **Writes.** A draft of the no, and the date once a founder sent it.
+- **Connections.** Your mail (drafts only, never sends), your sheet (writes one cell).
 
 ## Record
 Bets. This skill fills told_no_on once a founder has sent the no.
@@ -378,7 +535,7 @@ Bets. This skill fills told_no_on once a founder has sent the no.
 
 ### Skill: monday-review
 
-Prepares the weekly meeting, from [Product management and growth (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=89). Ask it "Prepare the Monday review from the KPI Tracker, the board and the Pipeline."
+Prepares the weekly meeting, from [Product management (M10)](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=102). Ask it "Prepare the Monday review from the KPI Tracker, the board and the Pipeline."
 
 ````markdown
 ---
@@ -387,6 +544,12 @@ description: Prepares the team's weekly Monday review in four items from the KPI
 ---
 
 # monday-review
+
+## Needs
+- **Folder.** `records/` and `docs/`.
+- **Reads.** The KPI Tracker, the board, Bets and the Pipeline.
+- **Writes.** One page in `docs/`.
+- **Connections.** Your sheet and board (read only).
 
 ## Steps
 1. The tree. The top of the tree and every driver against the week before, with owners. Name what did not move.
@@ -413,17 +576,17 @@ description: Prepares the team's weekly Monday review in four items from the KPI
 
 | Slide | What it shows | Where |
 |---|---|---|
-| Two questions per user | The Use Log and the log-session skill | [Prototyping (M06), pp. 92 to 93](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=92) |
-| Churn | Your mathematical limit to growth | [Product management and growth (M10), pp. 18 to 20](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=18) |
-| Retention and cohorts | Count from records, per cohort, in counts | [Product management and growth (M10), pp. 22 to 25](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=22) |
-| The Sean Ellis question | A compass, with its 95% range | [Product management and growth (M10), p. 27](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=27) |
-| Compass and verdict | What they say points, what they do decides | [Product management and growth (M10), p. 28](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=28) |
-| Ideal customer | Superhuman from 22% to 58% | [Product management and growth (M10), pp. 29 to 30](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=29) |
-| KPI tree | Growth or margin on top, an owner per driver, active by outcome | [Product management and growth (M10), pp. 39 to 51](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=39) |
-| User stories, RICE, Now, Next, Later | Rank the requests of paying users | [Prototype to product (M09), pp. 74 to 81](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=74) |
-| Bets and the filter | Build less, refuse more | [Product management and growth (M10), pp. 60 to 68](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=60) |
-| Saying no | A no with a workaround keeps the customer | [Product management and growth (M10), pp. 70 to 71](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=70) |
-| Your yeses and the Monday review | The tree decides where they go, the week runs on one meeting | [Product management and growth (M10), pp. 84 to 90](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=84) |
+| Two questions per user | The Use Log and the log-session skill | [Prototyping (M06), pp. 97 to 98](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=97) |
+| Churn | Your mathematical limit to growth | [Product management (M10), pp. 18 to 20](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=18) |
+| Retention and cohorts | Count from records, per cohort, in counts | [Product management (M10), pp. 22 to 25](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=22) |
+| The Sean Ellis question | A compass, with its 95% range | [Product management (M10), p. 29](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=29) |
+| Compass and verdict | What they say points, what they do decides | [Product management (M10), p. 30](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=30) |
+| Ideal customer | Superhuman from 22% to 58% | [Product management (M10), pp. 31 to 32](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=31) |
+| KPI tree | Growth or margin on top, an owner per driver, active by outcome | [Product management (M10), pp. 41 to 56](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=41) |
+| User stories, RICE, Now, Next, Later | Rank the requests of paying users, the write-user-story and score-stories skills | [Prototype to product (M09), pp. 101 to 112](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=101) |
+| Bets and the filter | Build less, refuse more | [Product management (M10), pp. 65 to 77](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=65) |
+| Saying no | A no with a workaround keeps the customer | [Product management (M10), pp. 79 to 80](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=79) |
+| Your yeses and the Monday review | The tree decides where they go, the week runs on one meeting | [Product management (M10), pp. 97 to 105](../modules/10-product-management/M10_Lecture_Product-Management.pdf#page=97) |
 
 ## Go deeper
 

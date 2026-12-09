@@ -1,6 +1,6 @@
 # Workshop 07: Kill Your Darlings
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
 > Module 07 · The Kill Decision · Workshop · [Goals M07-LG1 to LG4](README.md)
 
@@ -21,7 +21,7 @@ By the start of Module 08, your team has tested the riskiest assumption left in 
 **Goal.** Find what can still kill your venture.
 
 1. **Imagine it dead (5′),** one year from now. Each founder lists why, alone.
-2. **Add your old guesses (3′),** the riskiest assumptions in your records since Module 00.
+2. **Add your old guesses (3′),** the riskiest assumptions in your records since Kickoff (M00).
 3. **Turn each cause into an assumption (5′)** about the customer, the solution or the business.
 4. **Check each against your records (7′).** Ruled out, or standing?
 
@@ -50,11 +50,11 @@ By the start of Module 08, your team has tested the riskiest assumption left in 
 
 **Goal.** A verdict on criteria set before, and a week that tests it.
 
-1. **Read your Kill Criteria Log (5′).** A kill line is a result you count, a date, and what you do if you cross it, written down before the data comes in. A crossed line decides. Override only with evidence, out loud.
+1. **Read your Kill Criteria Log (5′).** A crossed line means you sit down and decide, weighing everything you know, out loud. The [homework](M07_Homework.md#your-kill-line) defines the kill line.
 2. **Score the rest (10′)** on the [scorecard](../../frameworks/03_Build_Measure_Learn.md#go-pivot-or-kill), 0 to 2 per question, each with its artifact.
 3. **Get challenged (8′).** A team attacks your weakest score, or an AI reads your raw records, minus names.
 4. **Announce, then kill something (10′).** Go, Pivot type 1 (new solution) or 2 (back to the problem), or Kill, provisional. Write the [Kill Ritual](../../frameworks/03_Build_Measure_Learn.md#go-pivot-or-kill) page for what it drops.
-5. **Commit (7′).** Log the monkey line with its effect on your verdict, or take the homework's default. Then copy the bar. "Test your monkey with 10 people per student from your segment against a line logged first, decide Go, Pivot or Kill on your Kill Criteria Log and scorecard, and bring the verdict and your next offer to the Module 08 check-in. The learning floor is the scored verdict and the offer per team and 5 such people per student." Each student picks floor or full bar. Set your midweek day.
+5. **Commit (7′).** Log the monkey line, the count you expect and the date you sit down and decide, or take the homework's default. Then copy the bar. "Test your monkey with 10 people per student from your segment against a line logged first, decide Go, Pivot or Kill on your Kill Criteria Log and scorecard, and bring the verdict and your next offer to the Finding first users (M08) check-in. The learning floor is the scored verdict and the offer per team and 5 such people per student." Each student picks floor or full bar. Set your midweek day.
 6. **Send the first asks (5′)** to two named people each.
 
 | Good | Weak |

@@ -1,8 +1,10 @@
 # Homework 04: Validating Problems
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
 **Publish one landing page per team, log its pass or fail line before the first visitor arrives, and bring 100 visitors per student from your segment to it.** The learning floor is the live page, the logged line and 30 visitors per student from your segment.
+
+About 15 a day each, a verdict within 7 days.
 
 > Module 04 · Validating Problems · Homework · [Goals M04-LG1 to LG4](README.md)
 
@@ -22,7 +24,7 @@ By the start of Module 05, your team knows whether people in your segment act on
 |---|---|---|
 | Line | 10%, logged before launch | Written after the first numbers |
 | Traffic | 140 tagged visitors from two recruiter groups | 400 visitors, mostly friends |
-| Result | 9 of 140, under the line, segment switched | "Lots of interest!" |
+| Result | 9 of 140, 6.4%. Under the line, so they sat down that day. Segment switched | "Lots of interest!" |
 
 Made up, as in the workshop.
 
@@ -36,15 +38,15 @@ A visitor counts when your tagged (UTM) link brought them from people or places 
 
 ## Your kill line
 
-A kill line is a result you count, a date, and what you do if you cross it, written down before the data comes in. No line yet? Log this one before sharing.
+A kill line is your guess before the data: what you expect to count, and the date you sit down and decide. It is a tripwire, not a scoreboard. Results come late and in small numbers, so you cannot watch it in real time. Watch your pace every day. No line yet? Log this one before sharing.
 
-> If, by the start of Module 05, fewer than 10% of visitors from our segment take the page's one action, we switch segment or problem.
+> By the start of Solution space (M05) we expect 10% or more of visitors from our segment to take the page's one action. Under it, we sit down that day and decide: switch segment or switch problem.
 
 Count it across the team, on visitors from your tagged links. Ads and sign-ups outside your segment stay out.
 
 ## How to do it
 
-1. **Start with your Module 03 prospects.** They get the link first, with a personal note.
+1. **Start with your Problem space (M03) prospects.** They get the link first, with a personal note.
 2. **Go where your segment is.** Communities, groups, newsletters. AI search finds them, open every source. Ads are optional.
     - Watch out. Startup groups bring classmates, not your segment.
 3. **Tag every link** per student and channel.
@@ -75,11 +77,11 @@ It lives in your team's own records.
 | Deep tech | A technical one-pager and outcome video to 20 named industry contacts per student, floor 6. Count meeting requests. |
 | Hardware | A pre-order button at the real price. Your guide's 2% replaces the 10%. |
 
-## What Module 05 needs
+## What Solution space (M05) needs
 
-Module 05 opens with your line next to your number. Bring your sources and sign-ups, your first testers.
+Solution space (M05) opens with your line next to your number. Bring your sources and sign-ups, your first testers.
 
-## Pre-read for Module 05
+## Pre-read for Solution space (M05)
 
 Read the [Freeletics case](../05-solution-space/M05_Case_Freeletics.md) and prepare these questions.
 

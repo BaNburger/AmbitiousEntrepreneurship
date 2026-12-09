@@ -1,10 +1,12 @@
 # Framework 07: The 10x Test
 
-Updated: 2026-12-06.
+Updated: 2026-12-08.
 
 **If your customers won't buy your crappy first version, it isn't 10x. Find the one thing that is ten times better than what they use today, never the price, and let your agent check the claim against what people did.**
 
-> Framework 07 · The 10x test · Taught in [The solution space (M05)](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=35) · Checked again in Prototyping (M06), The kill decision (M07) and From prototype to product (M09)
+It serves the course's second idea, think big. Ten times better for a whole market, built small.
+
+> Framework 07 · The 10x test · Taught in [Solution space (M05)](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=39) · Checked again in Prototyping (M06), The kill decision (M07) and Prototype to product (M09)
 
 ## What you learned
 
@@ -36,9 +38,9 @@ You hear 10x before you measure it. People say "Why haven't we always done it li
 4. **Put a number on one dimension.** Same task, same unit, today against yours. A week of 40 working hours against one hour is 40 times, well past ten. Mark the proof heard, measured or assumed, and claim only what you compared.
 5. **Cut to the killer use case.** Build the one feature that delivers the 10x and do the rest by hand. No login, no dashboard, no settings. Offensively ugly and slow is fine.
 6. **Show it in 60 seconds.** Let them drive your click dummy or prototype while you stay quiet. If it needs a tutorial, your 10x isn't visible yet.
-7. **Ask for something that costs them.** A trial slot, a deposit, a pre-order. This is the crappy-version test. Count what they did, never what they said they would do.
+7. **Ask for something that costs them.** A paid pilot, a deposit, a pre-order. This is the crappy-version test. Count what they did, never what they said they would do.
 8. **Listen for the sentence.** Log their exact reaction. One "Why haven't we always done it like this?" outweighs ten "nice".
-9. **Decide against a line you wrote before the demos.** The Solution space (M05) homework sets it as fewer than 2 of the first 7 people from your segment accepting a dummy's ask, and that dummy goes.
+9. **Decide against a line you wrote before the demos.** The Solution space (M05) homework sets it as at least 2 of the first 7 people from your segment accepting a dummy's ask by its seventh demo. Under it, the team sits down that day and decides.
 
 ## Read the result
 
@@ -59,33 +61,33 @@ Run the test again before every build, in your verdict and whenever you feel com
 | 10x line | "Know within an hour that a finalist went quiet." | "An AI-powered platform to optimise hiring workflows" |
 | Against | A spreadsheet and a Friday check, 2 hours a week | "Other recruiting tools" |
 | Dimension | Speed, one hour against one working week | Faster, cheaper and easier |
-| Proof | Heard in 9 demos, to be timed in the first trials | "Everyone loved it" |
-| The ask | 8 trials booked, 1 deposit | "Keep me posted" |
+| Proof | Heard in 9 demos, to be timed in the first pilots | "Everyone loved it" |
+| The ask | 8 pilots booked, 1 deposit paid | "Keep me posted" |
 | Reaction | "Why didn't our ATS ever do this?" (Lena, 12:40) | "Sounds useful" |
 
 A made-up example.
 
 ![An hour, not a week](media/tenx-hour-not-week.png "One dimension, to scale, a week counted as 40 working hours. Early in the demos, heard from 4.")
 
-**Three dummies, fifteen demos each.** The recruiting venture from the [Mom Test](01_Mom_Test.md#a-sample-conversation) went wide on one problem, finalists go quiet and recruiters notice too late. Each of its three founders built one click dummy in 4 hours and showed it to 15 recruiters, each demo ending in an ask, a two-week trial. The line was fewer than 2 of the first 7 accepting the ask, and that dummy goes.
+**Three dummies, fifteen demos each.** The recruiting venture from the [Mom Test](01_Mom_Test.md#a-sample-conversation) went wide on one problem, finalists go quiet and recruiters notice too late. Each of its three founders built one click dummy in 4 hours and showed it to 15 recruiters, each demo ending in an ask, a two-week paid pilot at €290. Their line said that by the seventh demo of each dummy, at least 2 of 7 accept. Under it, the team sits down that day and decides.
 
 | Dummy | Asks accepted | What they did | What they said | Verdict |
 |---|---|---|---|---|
-| A, the morning alert that flags a finalist who went quiet | 3 of the first 7, 6 of 15 in all, one with a deposit | Clicked the alert first | "Why haven't we always done it like this?" | 10x on speed. Build only the alert |
-| B, the dashboard of every candidate | 0 of the first 7, 1 of 15 in all | Scrolled, then asked for the alert | "Nice overview" | Under the line. Killed, with a [kill page](03_Build_Measure_Learn.md#example-a-kill-page) |
+| A, the morning alert that flags a finalist who went quiet | 3 of the first 7, 6 of 15 in all, one deposit paid | Clicked the alert first | "Why haven't we always done it like this?" | 10x on speed. Build only the alert |
+| B, a recruiter who calls every finalist on day 2 | 0 of the first 7, 1 of 15 in all | Would not hand finalists to a stranger | "They are my candidates." | Under the line. Killed, with a [kill page](03_Build_Measure_Learn.md#example-a-kill-page) |
 | C, a daily check-in sent by message | 1 of the first 7, 1 of 15 in all | Most scrolled past | "Interesting" | Under the line. Dropped |
 
-A made-up example, with the counts the lectures use. 45 demos, 8 trials booked, 1 deposit. The morning alert won on what people did, not on what the team liked.
+A made-up example, with the counts the lectures use. 45 demos, 8 pilots booked, 1 deposit paid. The €290 is made up too. The morning alert won on what people did, not on what the team liked.
 
 ## Run it with your agent
 
-Four skills run this framework. Each is one file in the open Agent Skills format. Save it as `SKILL.md` in a folder with the skill's name, for example `.claude/skills/ten-x-check/SKILL.md` for Claude Code, or paste it at the start of a chat in any other assistant. The [frameworks guide](README.md#run-the-frameworks-with-your-agent) shows how to install them and make them yours.
+Four skills run this framework. Each is one file in the open Agent Skills format. Save it as `SKILL.md` in a folder with the skill's name, for example `skills/ten-x-check/SKILL.md` in your project, or paste it at the start of a chat in any other assistant. The [frameworks guide](README.md#run-the-frameworks-with-your-agent) shows how to install them and make them yours.
 
 Use AI to go wide and to check, never to decide. Your segment decides, by what it does. When an output is wrong, fix the skill, not the output.
 
 ### Skill: go-wide
 
-Three solutions that differ in kind, from [The solution space (M05)](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=21). Ask it "Go wide on this problem. Finalists go quiet and recruiters notice too late."
+Three solutions that differ in kind, from [Solution space (M05)](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=21). Ask it "Go wide on this problem. Finalists go quiet and recruiters notice too late."
 
 ````markdown
 ---
@@ -94,6 +96,13 @@ description: Generates three solutions to one tested problem that differ in kind
 ---
 
 # go-wide
+
+## Needs
+- **Folder.** `interviews/`.
+- **Reads.** The tested problem and the notes behind it.
+- **Writes.** No record. Three solutions.
+- **Connections.** The web (read only).
+- Names come out before anything reaches an AI.
 
 ## Input
 The tested problem in the segment's words, and the conversation notes behind it, names removed.
@@ -123,7 +132,7 @@ The tested problem in the segment's words, and the conversation notes behind it,
 
 ### Skill: fill-canvas
 
-Fills the value proposition canvas from your calls, from [The solution space (M05)](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=47). Your problem space already fills three of the four boxes. Ask it "Fill the four boxes from these calls. Name who told us. Mark everything nobody said as assumed."
+Fills the value proposition canvas from your calls, from [Solution space (M05)](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=47). Your problem space already fills three of the four boxes. Ask it "Fill the four boxes from these calls. Name who told us. Mark everything nobody said as assumed."
 
 ````markdown
 ---
@@ -132,6 +141,13 @@ description: Fills the four boxes of the value proposition canvas (customer segm
 ---
 
 # fill-canvas
+
+## Needs
+- **Folder.** `interviews/`, `records/` and `docs/`.
+- **Reads.** Transcripts, the Pain Map and the Interview Log.
+- **Writes.** The four boxes of the canvas, in `docs/`.
+- **Connections.** Your sheet (read only).
+- Names come out before anything reaches an AI.
 
 ## Input
 Transcripts or notes, names swapped, plus the team's Pain Map and Interview Log if they exist.
@@ -159,18 +175,25 @@ Transcripts or notes, names swapped, plus the team's Pain Map and Interview Log 
 
 ### Skill: log-demo
 
-Logs every demo as a row in your [Interview Log](01_Mom_Test.md#your-records), from [The solution space (M05)](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=107). Ask it "Log this demo. Write what she did, not what she said she would do. Mark the ask as accepted or not."
+Logs every demo as a row in your [Interview Log](01_Mom_Test.md#your-records), from [Solution space (M05)](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=107). Ask it "Log this demo. Write what she did, not what she said she would do. Mark the ask as accepted or not."
 
 ````markdown
 ---
 name: log-demo
-description: Adds one row per guided demo to the team's Interview Log, with the dummy shown, what the person did, their exact reaction and whether they accepted the ask, then counts accepted asks per dummy against the team's line. Use after every demo of a click dummy or prototype.
+description: Adds one row per guided demo to the team's Interview Log, with the dummy shown, what the person did, their exact reaction and whether they accepted the ask, then counts accepted asks per dummy against the team's line and drafts the follow-up for an accepted ask. Use after every demo of a click dummy or prototype.
 ---
 
 # log-demo
 
+## Needs
+- **Folder.** `interviews/` and `records/`.
+- **Reads.** The demo transcript or notes, which dummy, who led it, and the line.
+- **Writes.** One row of the Interview Log, with the demo columns.
+- **Connections.** Your sheet (adds rows), your mail and calendar (drafts only, asks before sending).
+- Names come out before anything reaches an AI.
+
 ## Input
-The demo transcript or recording notes, names swapped, which dummy was shown, who led it, and the team's line (for example "fewer than 2 of the first 7 accept the ask, and the dummy goes").
+The demo transcript or recording notes, names swapped, which dummy was shown, who led it, and the team's line (for example "by the seventh demo of each dummy, at least 2 of 7 accept. Under it, we sit down that day and decide").
 
 ## Record
 The Interview Log, one row per demo, with the six optional demo columns at the end, as framework 01 lists them.
@@ -181,7 +204,8 @@ The Interview Log, one row per demo, with the six optional demo columns at the e
 2. Write what the person did, in order. What they clicked first, where they got stuck, whether they reached the outcome.
 3. Copy their strongest reaction word for word, with its timestamp.
 4. Write the ask and whether they accepted it. Accepted means they committed time, reputation or money, with a date.
-5. Count accepted asks for this dummy among its first seven demos and compare with the line. Say whether the dummy stays or goes.
+5. Count accepted asks for this dummy among its first seven demos. At demo seven, say whether the dummy is under the line. The team decides.
+6. If the ask was accepted, draft the follow-up mail with the date they agreed to and, for a paid pilot or a deposit, the payment link. Send nothing. A founder sends it.
 
 ## Rules
 - What they did, never what they said they would do. "She loved it" is not a row.
@@ -189,7 +213,7 @@ The Interview Log, one row per demo, with the six optional demo columns at the e
 - Only people from the segment count toward the line.
 
 ## Good and weak
-- Good: "Lena R., app dummy. Clicked the alert first. Ask accepted, trial on Wednesday at 14:00. 2 of 7 so far, the line is 2, it stays."
+- Good: "Lena R., app dummy. Clicked the alert first. Ask accepted, paid pilot from Wednesday. 2 accepted of 4 so far. The line is read at demo 7, and the team decides."
 - Weak: "Great demo, Lena was very excited and will probably sign up."
 
 ## Check before you answer
@@ -210,6 +234,13 @@ description: Tests a startup's 10x claim against the evidence. Checks the 10x li
 
 # ten-x-check
 
+## Needs
+- **Folder.** `interviews/` and `records/`.
+- **Reads.** The 10x line, the Interview Log, the Use Log, payments and transcripts.
+- **Writes.** No record. A verdict in one line.
+- **Connections.** Your sheet and payment provider (read only).
+- Names come out before anything reaches an AI.
+
 ## Input
 The team's 10x line, its Interview Log with demo rows, its Use Log and payment records if they exist, and the transcripts behind them, names swapped.
 
@@ -228,7 +259,7 @@ The team's 10x line, its Interview Log with demo rows, its Use Log and payment r
 - Report counts, not percentages, under 20 people.
 
 ## Good and weak
-- Good: "Speed, 1 hour against 40, heard in 9 demos, not yet measured. Morning alert 6 of 15 asks, 1 deposit, one 'why haven't we'. Verdict: 10x on speed, heard. Next: build only the alert and time the first trials."
+- Good: "Speed, 1 hour against 40, heard in 9 demos, not yet measured. Morning alert 6 of 15 asks, 1 deposit paid, one 'why haven't we'. Verdict: 10x on speed, heard. Next: build only the alert and time the first pilots."
 - Weak: "Users seem to really like the product. Strong product-market fit potential."
 
 ## Check before you answer
@@ -241,18 +272,18 @@ The team's 10x line, its Interview Log with demo rows, its Use Log and payment r
 
 | Slide | What it shows | Where |
 |---|---|---|
-| Go wide before you go deep | Three solutions, the go-wide skill | [The solution space (M05), pp. 18 to 22](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=18) |
-| 10 times better | Better than what users have now | [The solution space (M05), p. 38](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=38) |
-| PayPal was 10 times better than a check | The author's example | [The solution space (M05), p. 39](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=39) |
-| A loss weighs about twice as much as a gain | Why ten times | [The solution space (M05), p. 40](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=40) |
-| Value proposition canvas | Four boxes, filled from your problem space and your calls | [The solution space (M05), pp. 41 to 47](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=41) |
-| The 10x test | One dimension, never on cost | [The solution space (M05), p. 48](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=48) |
-| The killer use case | OpenClaw, and "Why haven't we always done it like this?" | [The solution space (M05), pp. 49 to 51](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=49) |
-| Cut it | Your first dummy is smaller than you think | [The solution space (M05), pp. 56 to 59](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=56) |
-| Every demo lands in your log | The log-demo skill | [The solution space (M05), p. 107](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=107) |
-| Four questions before you build again | For whom is it 10x better? | [Prototyping (M06), p. 94](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=94) |
-| Score nine questions on artifacts | Question 5, ten times better | [The kill decision (M07), p. 50](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=50) |
-| Price the outcome, not your effort | They get 5 to 10 times what they pay | [From prototype to product (M09), p. 18](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=18) |
+| Go wide before you go deep | Three solutions, the go-wide skill | [Solution space (M05), pp. 18 to 22](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=18) |
+| Value proposition canvas | Four boxes, filled from your problem space and your calls | [Solution space (M05), pp. 41 to 49](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=41) |
+| 10 times better | Better than what users have now | [Solution space (M05), p. 50](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=50) |
+| PayPal was 10 times better than a check | The author's example | [Solution space (M05), p. 51](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=51) |
+| A loss weighs about twice as much as a gain | Why ten times | [Solution space (M05), p. 52](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=52) |
+| The 10x test | One dimension, never on cost | [Solution space (M05), p. 53](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=53) |
+| The killer use case | OpenClaw, and "Why haven't we always done it like this?" | [Solution space (M05), pp. 55 to 57](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=55) |
+| Cut it | Your first dummy is smaller than you think | [Solution space (M05), pp. 62 to 65](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=62) |
+| Every demo lands in your log | The log-demo skill | [Solution space (M05), p. 107](../modules/05-solution-space/M05_Lecture_Solution-Space.pdf#page=107) |
+| Four questions before you build again | For whom is it 10x better? | [Prototyping (M06), p. 101](../modules/06-prototyping/M06_Lecture_Prototyping.pdf#page=101) |
+| Score nine questions on artifacts | Question 5, ten times better | [The kill decision (M07), p. 57](../modules/07-rapid-validation/M07_Lecture_Rapid-Validation.pdf#page=57) |
+| Price the outcome, not your effort | They get 5 to 10 times what they pay | [Prototype to product (M09), p. 31](../modules/09-prototype-to-product/M09_Lecture_Prototype-to-Product.pdf#page=31) |
 
 ## Go deeper
 

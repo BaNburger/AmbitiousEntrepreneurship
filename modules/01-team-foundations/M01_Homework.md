@@ -1,10 +1,12 @@
-# Homework 01: Team & Foundations
+# Homework 01: Team foundations
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
 **Hold 10 conversations per student in your team's shared problem space, each with a named person and one verbatim quote, and end the week with a team agreement every founder confirmed after your end-of-week feedback round.** The learning floor is 5 conversations per student and the confirmed agreement.
 
-> Module 01 · Team & Foundations · Homework · [Goals M01-LG1 to LG4](README.md)
+Ten a week is 2 a day, a pace you can watch daily. Results come late, your pace shows today.
+
+> Module 01 · Team foundations · Homework · [Goals M01-LG1 to LG4](README.md)
 
 ## What you learned
 
@@ -37,7 +39,7 @@ A talk counts once held, named and quoted in your log, for whoever led it, each 
 1. **Answer the full [Co-Founder Assessment](../../frameworks/09_Co-Founder_Assessment.xlsx) alone,** then talk through every gap.
 2. **Use the week as your trial.** Fit shows under load, not over coffee. Hold at least two talks with a co-founder listening, then swap.
     - Watch out. Two builders and nobody selling? Give selling an owner by your midweek day, or recruit one.
-3. **Find your people.** Start with Module 00 contacts and their intros, people you see daily and where the work happens. Review sites and AI deep research show where they complain.
+3. **Find your people.** Start with Kickoff (M00) contacts and their intros, people you see daily and where the work happens. Review sites and AI deep research show where they complain.
 4. **Stay in the problem.** Ask about the last time it happened and what it cost. Don't pitch. Log every problem, unranked.
 5. **Record with the consent sentence** in [The Mom Test](../../frameworks/01_Mom_Test.md#how-to-run-one).
 6. **Get a blind second opinion.** Give an AI your raw notes, minus personal data and your favourite idea. Ask which problems came up most. Note where it disagrees.
@@ -47,7 +49,7 @@ A talk counts once held, named and quoted in your log, for whoever led it, each 
 
 ## Midweek check
 
-10 a week is 2 a day. Behind? Change who you ask or where, not just how many. A dealbreaker came up? Talk now. Can't confirm? Part as friends while it is cheap. Your talks still count, and anyone still alone gets matched.
+Behind? Change who you ask or where, not just how many. A dealbreaker came up? Talk now. Can't confirm? Part as friends while it is cheap. Your talks still count, and anyone still alone gets matched.
 
 ## Keep your records
 
@@ -65,11 +67,11 @@ It all lives in your team's own records.
 | Marketplace | Talk to both sides, supply first. |
 | Deep tech | Talk to outcome owners, not only researchers. Name which founder sells. |
 
-## What Module 02 needs
+## What Finding ideas (M02) needs
 
 Your team, your skill bars, one problem space and every problem you heard.
 
-## Pre-read for Module 02
+## Pre-read for Finding ideas (M02)
 
 Read the [Flixbus case](../02-finding-ideas/M02_Case_Flixbus.md) and prepare these questions.
 

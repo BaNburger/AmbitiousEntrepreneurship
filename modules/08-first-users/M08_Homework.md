@@ -1,6 +1,6 @@
 # Homework 08: Finding First Users
 
-Updated: 2026-11-17.
+Updated: 2026-12-08.
 
 **Ask named people from your segment to pay for your offer at its price, and win 3 paying users from outside your social graph, shown in your payment dashboard or on a numbered invoice.** The learning floor is your first € from outside your social graph.
 
@@ -8,11 +8,11 @@ Updated: 2026-11-17.
 
 ## What you learned
 
-![Funnel](media/funnel-numbers-go-brrr.png "Friends bring clicks, never customers."){: style="max-height: 65mm" }
+![Funnel](media/funnel-numbers-go-brrr.png "Friends bring clicks, never customers."){: style="max-height: 57mm" }
 
-![Pyramid](media/evidence-pyramid-paid.png "Rung six. Only a payment validates.")
+![Pyramid](media/evidence-pyramid-paid.png "Rung six. Only a payment validates."){: style="max-height: 57mm" }
 
-![Invoice](media/invoice-example.png "Made up. Above €250, add your tax number."){: style="max-height: 60mm" }
+![Invoice](media/invoice-example.png "Made up. Above €250, add your tax number."){: style="max-height: 59mm" }
 
 ## What you come back with
 
@@ -34,16 +34,18 @@ Made up.
 
 Any amount counts, deposits and earlier payments too, one per company. People you met through this venture count. Anyone you knew before and course teams never do. An unpaid pilot is signal.
 
+Ask 10 people to pay by midweek and add new names every week.
+
 ## Your kill line
 
-A kill line is a result you count, a date, and what you do if you cross it, written down before the data comes in ([Validation Hierarchy](../../frameworks/02_Validation_Hierarchy.md)). No line yet? Log this one first, counted across the team.
+A kill line is your guess before the data: what you expect to count, and the date you sit down and decide. It is a tripwire, not a scoreboard. Results come late and in small numbers, so you cannot watch it in real time. Watch your pace every day. No line yet? Log this one first, counted across the team ([Validation Hierarchy](../../frameworks/02_Validation_Hierarchy.md)).
 
-> If none of the first 10 people from our segment we ask to pay says yes by [midweek date], we change the offer or the segment before the next ask. No yes from fewer than 10 asks crosses it too.
+> By [midweek date] we expect at least 1 yes from the first 10 people from our segment we ask to pay. Under it, we sit down that day and decide: change the offer or the segment. No yes from fewer than 10 asks crosses it too.
 
 ## How to do it
 
 1. **Set up a way to get paid** first, a team payment link ([your stack](../../frameworks/05_AI_Startup_Playbook.md#your-stack)) or an invoice from 001.
-2. **Start in your records,** Module 07's ten first. Ask every buyer and every no for names. Then your segment's groups, found by AI research.
+2. **Start in your records,** the ten from The kill decision (M07) first. Ask every buyer and every no for names. Then your segment's groups, found by AI research.
 3. **Write in their words.** Their quote, your offer, its price, one next step, never just a link.
 4. **Get them on a call.** Listen 80% of the time. Record only with consent.
 5. **Ask for the money there,** at your price. Send the link while you talk.
@@ -76,11 +78,11 @@ In your records.
 | Deep tech | A paid feasibility study counts, a letter of intent doesn't. |
 | Hardware | Sell deposits, a refundable €50 counts. Deliver by hand. |
 
-## What Module 09 needs
+## What Prototype to product (M09) needs
 
-Module 09 tests your price and takes you out of the sale. Bring customers, objections, funnel, price.
+Prototype to product (M09) tests your price and takes you out of the sale. Bring customers, objections, funnel, price.
 
-## Pre-read for Module 09
+## Pre-read for Prototype to product (M09)
 
 Read the [tado° case](../09-prototype-to-product/M09_Case_tado.md) and prepare these questions.
 

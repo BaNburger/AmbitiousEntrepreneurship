@@ -1,4 +1,4 @@
-<!-- Updated: 2026-11-29 -->
+<!-- Updated: 2026-12-08 -->
 
 ![Ambitious Entrepreneurship — Big ambition. Real evidence. An open course for building a startup in the age of AI.](media/front-page/header.png)
 
@@ -47,6 +47,22 @@ Created and taught by [Dr. Bastian Burger](https://burgerconsult.com).
 
 **The outcome:** a venture you have tested, a repeatable way to test the next idea, and the judgment to tell traction from noise.
 
+### Be Fast. Think Big. Get Revenue.
+
+Three ideas run through every module.
+
+- **Be fast.** Speed is your one edge over a big company, and the kind of speed changes as you go.
+- **Think big.** Aim one order of magnitude outside your comfort zone, and build small.
+- **Get revenue.** Only a paying customer measures. Everything before is a signal.
+
+| Phase | Kind of speed | Your pace, today | Shows up later |
+|---|---|---|---|
+| Problem phase | Speed of learning | 15 conversations a week | A pattern, after about 20 per segment |
+| Solution phase | Speed of iteration | 2 loops a week, 4 hours a build | A version people come back to and pay for |
+| Growth phase | Speed of growth | New names every week, one bet per founder | 5 to 7% growth a week |
+
+You control your pace today. The result shows up later, so watch the pace.
+
 ## Look Inside
 
 Real slides from the course. Click a preview to open its module and get the lecture PDF, workshop, case and homework.
@@ -77,6 +93,8 @@ On a phone? Open the slides at full size: [Problem space](media/front-page/previ
 | **Download the whole course** | Click **[Download everything (.zip)](https://github.com/BaNburger/AmbitiousEntrepreneurship/archive/refs/heads/main.zip)**. Open your Downloads folder, then unzip the file: double-click on Mac, or right-click → **Extract All…** on Windows. Open the `modules` folder and begin with `00-kickoff`. |
 | **Save one PDF or spreadsheet** | Open the file from a module guide, then click **Download raw file** (the downward arrow near the top right of the file view). PDFs open in your usual reader; `.xlsx` templates open in Excel or can be imported into Google Sheets. |
 | **Present the slides** | Download and unzip the whole course, then open a lecture’s `.html` file in your browser. Each lecture is one file that needs only the `media` folder next to it. For reading, use the lecture PDF. |
+
+The lecture `.html` files are more than slides. Click a chart to explore it, flip a card to see your agent's desk behind a sheet (its folder, its connections, the prompt and the skill, ready to copy), answer the questions at the end of each unit and see your score on the last slide, and write your own notes on the slides. A chart that rests on a formula shows its maths in short form, and the full derivation sits in the appendix.
 
 You can also download the ZIP from the green **Code** button near the top of the repository → **Download ZIP**. Re-download when you want the latest materials; saved copies do not update automatically.
 
@@ -149,6 +167,8 @@ On your own, the input session and the homework push you furthest toward a real 
 
 Don't do it alone. Form an accountability group of 3 to 7 teams at your pace, the way Y Combinator groups its batches. Share your numbers every week, 3 minutes per team or a short written post. Every two weeks, meet for 45 minutes at most. Each team reports its last goal against the actual and says candidly why. Then it sets one goal for the next two weeks, and the group tests it: does it teach you something about customers, bring revenue closer, build a lasting business? Hit every goal, and your goals were too small. Run the group with [framework 10](frameworks/10_Accountability_Groups.md) and its [tracker](frameworks/10_Accountability_Group_Tracker.xlsx), and run the workshops together. A room of peers who see your numbers is the cheapest accountability you will ever get.
 
+**Back after a year?** Ask three questions. What is your pace? What is your 10×? Who paid? Then open the module where your answer is weakest.
+
 Every module folder holds exactly what you need: `README` (start here) · lecture slides · workshop · case study · homework.
 
 ---
@@ -175,7 +195,7 @@ Every module folder holds exactly what you need: `README` (start here) · lectur
 
 ## The Frameworks
 
-Ten tools in [`frameworks/`](frameworks/), each built to change one decision. Every framework teaches you the method, shows what good looks like and gives your agent the skills to run it with you, ready to copy. Each links to the lecture slides that teach it.
+Ten frameworks in [`frameworks/`](frameworks/), each because you need it that week. No busy work. Each is built to change one decision. Every framework teaches you the method, shows what good looks like and gives your agent the skills to run it with you, ready to copy. Each links to the lecture slides that teach it.
 
 - [**The Mom Test**](frameworks/01_Mom_Test.md) — ask about their life and the last time, not your idea, with a sample interview
 - [**The Validation Hierarchy**](frameworks/02_Validation_Hierarchy.md) — the course pyramid, from anecdotes and interviews to a payment, and how to climb it
